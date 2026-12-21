@@ -1,0 +1,513 @@
+;------
+
+;END OF STD POWERPLANTS
+[;
+BASC - thrust_capacity = 500
+STD - thrust_capacity = 1000
+ADV - thrust_capacity = 1500
+EL - thrust_capacity = 2000
+
+FIGHTER2
+BASC - thrust_capacity = 1000
+STD - thrust_capacity = 2000
+ADV - thrust_capacity = 3000
+EL - thrust_capacity = 4000
+
+[Power]
+nickname = rh_power_01
+ids_name = 263815
+ids_info = 273815
+volume = 0
+mass = 5
+DA_archetype = Equipment\models\hardware\rh_he4_fusion_reactor.3db
+material_library = Equipment\models\hardware.mat
+; hp_type = hp_fighter_power_special_1
+hit_pts = 2000
+capacity = 3000
+charge_rate = 450
+thrust_capacity = 1000
+thrust_charge_rate = 80
+
+[Power]
+nickname = rh_power_02
+inherit = rh_power_01
+ids_name = 263816
+ids_info = 273816
+volume = 0
+mass = 5
+; hp_type = hp_fighter_power_special_1
+capacity = 6000
+charge_rate = 900
+thrust_capacity = 1000
+thrust_charge_rate = 80
+
+[Power]
+nickname = rh_power_03
+inherit = rh_power_01
+ids_name = 263817
+ids_info = 273817
+volume = 0
+mass = 5
+; hp_type = hp_fighter_power_special_2
+capacity = 9000
+charge_rate = 1350
+thrust_capacity = 1000
+thrust_charge_rate = 80
+
+[Power]
+nickname = rh_power_04
+inherit = rh_power_01
+ids_name = 263818
+ids_info = 273818
+volume = 0
+mass = 5
+; hp_type = hp_fighter_power_special_3
+capacity = 12000
+charge_rate = 1800
+thrust_capacity = 1000
+thrust_charge_rate = 80
+
+[Power]
+nickname = li_power_01
+ids_name = 263819
+ids_info = 273819
+volume = 5
+mass = 5
+DA_archetype = equipment\models\hardware\li_fusion_reactor.3db
+material_library = equipment\models\hardware.mat
+; hp_type = hp_fighter_power_special_1
+hit_pts = 2000
+capacity = 2500
+charge_rate = 475
+thrust_capacity = 1500
+thrust_charge_rate = 80
+
+[Power]
+nickname = li_power_02
+inherit = li_power_01
+ids_name = 263820
+ids_info = 273820
+volume = 5
+mass = 5
+; hp_type = hp_fighter_power_special_1
+capacity = 5000
+charge_rate = 950
+thrust_capacity = 1500
+thrust_charge_rate = 80
+
+[Power]
+nickname = li_power_03
+inherit = li_power_01
+ids_name = 263821
+ids_info = 273821
+volume = 5
+mass = 5
+; hp_type = hp_fighter_power_special_2
+capacity = 7500
+charge_rate = 1425
+thrust_capacity = 1500
+thrust_charge_rate = 80
+
+[Power]
+nickname = li_power_04
+inherit = li_power_01
+ids_name = 263822
+ids_info = 273822
+volume = 5
+mass = 5
+; hp_type = hp_fighter_power_special_3
+capacity = 10000
+charge_rate = 1900
+thrust_capacity = 1500
+thrust_charge_rate = 80
+
+[Power]
+nickname = br_power_01
+ids_name = 263823
+ids_info = 273823
+volume = 0
+mass = 5
+DA_archetype = Equipment\models\hardware\br_fission_generator.3db
+material_library = Equipment\models\hardware.mat
+; hp_type = hp_fighter_power_special_1
+hit_pts = 2000
+capacity = 2750
+charge_rate = 525
+thrust_capacity = 500
+thrust_charge_rate = 80
+
+[Power]
+nickname = br_power_02
+inherit = br_power_01
+ids_name = 263824
+ids_info = 273824
+volume = 0
+mass = 5
+; hp_type = hp_fighter_power_special_1
+capacity = 5500
+charge_rate = 1050
+thrust_capacity = 500
+thrust_charge_rate = 80
+
+[Power]
+nickname = br_power_03
+inherit = br_power_01
+ids_name = 263825
+ids_info = 273825
+volume = 0
+mass = 5
+; hp_type = hp_fighter_power_special_2
+capacity = 8250
+charge_rate = 1575
+thrust_capacity = 500
+thrust_charge_rate = 80
+
+[Power]
+nickname = br_power_04
+inherit = br_power_01
+ids_name = 263826
+ids_info = 273826
+volume = 0
+mass = 5
+; hp_type = hp_fighter_power_special_3
+capacity = 11000
+charge_rate = 2100
+thrust_capacity = 500
+thrust_charge_rate = 80
+
+[Power]
+nickname = ku_power_01
+ids_name = 263827
+ids_info = 273827
+volume = 0
+mass = 5
+DA_archetype = Equipment\models\hardware\ku_phase_wave_generator.3db
+material_library = Equipment\models\hardware.mat
+; hp_type = hp_fighter_power_special_1
+hit_pts = 2000
+capacity = 2000
+charge_rate = 550
+thrust_capacity = 1000
+thrust_charge_rate = 80
+
+[Power]
+nickname = ku_power_02
+inherit = ku_power_01
+ids_name = 263828
+ids_info = 273828
+volume = 0
+mass = 5
+; hp_type = hp_fighter_power_special_1
+capacity = 4000
+charge_rate = 1100
+thrust_capacity = 1000
+thrust_charge_rate = 80
+
+[Power]
+nickname = ku_power_03
+inherit = ku_power_01
+ids_name = 263829
+ids_info = 273829
+volume = 0
+mass = 5
+; hp_type = hp_fighter_power_special_2
+capacity = 6000
+charge_rate = 1650
+thrust_capacity = 1000
+thrust_charge_rate = 80
+
+[Power]
+nickname = ku_power_04
+inherit = ku_power_01
+ids_name = 263830
+ids_info = 273830
+volume = 0
+mass = 5
+; hp_type = hp_fighter_power_special_3
+capacity = 8000
+charge_rate = 2200
+thrust_capacity = 1000
+thrust_charge_rate = 80
+
+[Power]
+nickname = co_power_01
+ids_name = 263831
+ids_info = 273831
+volume = 0
+mass = 5
+DA_archetype = Equipment\models\hardware\ge_high_temp_nuclear_core.3db
+material_library = Equipment\models\hardware.mat
+; hp_type = hp_fighter_power_special_1
+hit_pts = 2000
+capacity = 2250
+charge_rate = 475
+thrust_capacity = 1000
+thrust_charge_rate = 100
+
+[Power]
+nickname = co_power_02
+inherit = co_power_01
+ids_name = 263832
+ids_info = 273832
+volume = 0
+mass = 5
+; hp_type = hp_fighter_power_special_1
+capacity = 4500
+charge_rate = 950
+thrust_capacity = 1000
+thrust_charge_rate = 100
+
+[Power]
+nickname = co_power_03
+inherit = co_power_01
+ids_name = 263833
+ids_info = 273833
+volume = 0
+mass = 5
+; hp_type = hp_fighter_power_special_2
+capacity = 6750
+charge_rate = 1425
+thrust_capacity = 1000
+thrust_charge_rate = 100
+
+[Power]
+nickname = co_power_04
+inherit = co_power_01
+ids_name = 263834
+ids_info = 273834
+volume = 0
+mass = 5
+; hp_type = hp_fighter_power_special_3
+capacity = 9000
+charge_rate = 1900
+thrust_capacity = 1000
+thrust_charge_rate = 100
+
+
+
+[Scanner]
+nickname = scanner01
+ids_name = 263552
+ids_info = 264230
+volume = 0
+mass = 1
+range = 2500
+cargo_scan_range = 1000
+lootable = false
+power_usage = 200
+DA_archetype = Equipment\models\hardware\br_radar_jammer1.cmp
+material_library = Equipment\models\hardware.mat
+hit_pts = 500
+valuable_detection_range = 15000
+
+[Scanner] ;;; cargo
+nickname = scanner02
+ids_name = 263553
+ids_info = 264231
+volume = 0
+mass = 1
+range = 2500
+cargo_scan_range = 1250
+lootable = false
+power_usage = 100
+DA_archetype = Equipment\models\hardware\br_radar_jammer1.cmp
+material_library = Equipment\models\hardware.mat
+hit_pts = 500
+valuable_detection_range = 15000
+
+[Scanner] ;;; range
+nickname = scanner03
+ids_name = 263554
+ids_info = 264232
+volume = 0
+mass = 1
+range = 4000
+cargo_scan_range = 500
+lootable = false
+power_usage = 200
+DA_archetype = Equipment\models\hardware\co_radar_jammer2.cmp
+material_library = Equipment\models\hardware.mat
+hit_pts = 500
+valuable_detection_range = 15000
+
+[Scanner]
+nickname = scanner_capital
+ids_name = 263569
+ids_info = 264247
+volume = 5.000000
+mass = 1
+range = 5000
+cargo_scan_range = 1500
+lootable = false
+
+[Scanner]
+nickname = scanner_capital_super
+ids_name = 263569
+ids_info = 264247
+volume = 5.000000
+mass = 1
+range = 50000
+cargo_scan_range = 50000
+lootable = false
+
+[Scanner]
+nickname = scanner_npc
+ids_name = 263554
+ids_info = 264751
+volume = 0.000000
+mass = 1
+range = 10000
+valuable_detection_range = 15000
+cargo_scan_range = 2500
+lootable = false
+
+[Scanner]
+nickname = scanner_npc_lair
+ids_name = 263554
+ids_info = 264751
+volume = 0.000000
+mass = 1
+range = 100000
+cargo_scan_range = 3500
+lootable = false
+
+[Scanner]
+nickname = scanner_auto_infocard
+ids_name = 263554
+ids_info = 264751
+volume = 0.000000
+mass = 1
+range = 2500
+cargo_scan_range = 1
+lootable = false
+
+; [Scanner]
+; nickname = scanner_capital
+; ids_name = 263569
+; ids_info = 264289
+; volume = 0.000000
+; mass = 1
+; range = 12000
+; cargo_scan_range = 5000
+; lootable = false
+
+[Tractor]
+nickname = tractor01
+magnet_force = 200
+magnet_operating_sound = tractor_operating_low
+magnet_mode = attract
+magnet_offset = 0, 0, -80
+magnet_beam_offset = 0, 0, 0
+magnet_beam_cockpit_offset = 0, -12, 0
+magnet_range = 0
+magnet_break_range = 0
+magnet_softening = 50
+magnet_falloff = 0
+magnet_damping = 2
+magnet_angular_damping = 1
+magnet_turn_speed = 90
+magnet_turn_acceleration = 360
+magnet_turn_torque = 50000
+magnet_turn_power = 0
+magnet_max_speed = 150
+magnet_max_mass = 0
+magnet_dead_zone = 1
+magnet_power_usage = 0 ;; 2
+magnet_move_power = 0 ;; 20
+magnet_effect = lapa_flash
+magnet_effect_scale = 0.25
+magnet_effect_interval = 0.25
+ids_name = 263555
+ids_info = 264233
+volume = 0
+mass = 1
+max_length = 1500
+reach_speed = 2000
+color = 125, 125, 125
+operating_effect = tractor_beam
+tractor_complete_snd = tractor_complete
+lootable = false
+DA_archetype = Equipment\models\hardware\ge_tractor_beam.3db
+material_library = Equipment\models\hardware.mat
+hit_pts = 500
+
+[Tractor] ;;; range
+nickname = tractor02
+ids_name = 263556
+ids_info = 264234
+volume = 0
+mass = 1
+max_length = 750
+reach_speed = 150
+color = 200, 200, 255
+operating_effect = tractor_beam
+tractor_complete_snd = tractor_complete
+lootable = false
+DA_archetype = Equipment\models\hardware\ge_tractor_beam.3db
+material_library = Equipment\models\hardware.mat
+hit_pts = 500
+
+[Tractor] ;;; speed
+nickname = tractor03
+ids_name = 263557
+ids_info = 264235
+volume = 0
+mass = 1
+max_length = 400
+reach_speed = 400
+color = 255, 200, 200
+operating_effect = tractor_beam
+tractor_complete_snd = tractor_complete
+lootable = false
+DA_archetype = Equipment\models\hardware\ge_tractor_beam.3db
+material_library = Equipment\models\hardware.mat
+hit_pts = 500
+
+[Tractor]
+nickname = tractor_capital
+ids_name = 263570
+ids_info = 264290
+volume = 0.000000
+mass = 1
+max_length = 1500
+reach_speed = 1000
+color = 255.000000, 255.000000, 255.000000
+operating_effect = tractor_beam
+tractor_complete_snd = tractor_complete
+lootable = false
+
+[Tractor]
+nickname = tractor_npc
+ids_name = 263555
+ids_info = 264233
+volume = 0
+mass = 1
+max_length = 250
+reach_speed = 50
+color = 125, 125, 125
+operating_effect = tractor_beam
+tractor_complete_snd = tractor_complete
+lootable = false
+DA_archetype = Equipment\models\hardware\ge_tractor_beam.3db
+material_library = Equipment\models\hardware.mat
+hit_pts = 500
+
+
+
+
+[Power]
+nickname = tst_power_01
+ids_name = 263831
+ids_info = 273831
+volume = 0.000000
+mass = 5
+DA_archetype = Equipment\models\hardware\ge_high_temp_nuclear_core.3db
+material_library = Equipment\models\hardware.mat
+; hp_type = hp_fighter_power_special_1
+hit_pts = 2000
+capacity = 2250
+charge_rate = 475
+thrust_capacity = 2000
+thrust_charge_rate = 50
+
+
