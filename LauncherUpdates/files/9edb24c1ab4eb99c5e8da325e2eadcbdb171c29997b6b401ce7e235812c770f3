@@ -1,0 +1,6086 @@
+[SystemInfo]
+name = li_cal
+;space_color = 10, 50, 60
+space_color = 10, 50, 60
+local_faction = li_grp
+
+[TexturePanels]
+file = universe\heavens\shapes.ini
+
+[Dust]
+spacedust = Dust
+
+[;SpaceHaze]
+; Cheap world-anchored gas at three distances (one fullscreen pass): air and parallax in open space.
+; The crow exterior's teal ([Exterior] color 80, 170, 180), darkened: dark gas against the bright
+; nebulae reads in flight. Even light (ambient 1, no forward glow) and thinned toward the sun.
+color = 40, 90, 100
+color_b = 22, 55, 75
+alpha = 0.22
+shell = 2500, 2000
+shell = 9000, 6000
+shell = 30000, 18000
+coverage = 0.55
+softness = 0.2
+detail = 0.35
+ambient = 1
+forward = 0
+sun_clear = 0.9
+sun_clear_power = 3
+; Flicker as the light cloud's puffs: lightning_color, intensity, gap, duration of its [Clouds].
+flash = 1
+flash_color = 150, 230, 255
+flash_size = 0.5
+flash_density = 0.4
+flash_gap = 3
+flash_duration = 0.5
+
+[SpaceLayer]
+; Far veils: huge, faint, world-anchored -- air and parallax between the ship and the sky.
+shapes = solar\nebula\crow_shapes.ini
+shape = crow_exterior1
+shape = crow_exterior2
+shape = crow_exterior3
+shape = crow_exterior4
+color = 70, 140, 180
+color_b = 40, 90, 140
+alpha = 0.08
+size = 800, 1800
+near_distance = 8000
+far_distance = 40000
+density = 1.2
+clump_size = 15000
+clump_coverage = 0.5
+forward = 2
+spin = 0.5
+count = 40
+
+[SpaceLayer]
+; Mid wisps: closer and smaller, they stream past when flying.
+shapes = solar\nebula\crow_shapes.ini
+shape = crow_cloud1
+shape = crow_cloud2
+shape = crow_cloud3
+shape = crow_cloud4
+color = 90, 160, 200
+alpha = 0.08
+size = 120, 300
+near_distance = 1000
+far_distance = 7000
+density = 1
+clump_size = 3500
+clump_coverage = 0.5
+spin = 1.5
+count = 50
+
+[SpaceLayer]
+; Near stars: soft points between the ship and the star sphere, a faint parallax when flying.
+shapes = solar\stararch.ini
+shape = glow2
+color = 200, 225, 255
+color_b = 255, 245, 230
+alpha = 0.5
+size = 30, 90
+near_distance = 15000
+far_distance = 45000
+density = 0.6
+clump_size = 30000
+clump_coverage = 0.3
+blend = additive
+lit = 0
+spin = 0
+count = 300
+
+[Music]
+space = music_li_space
+danger = music_li_danger
+battle = music_li_battle
+
+[Ambient]
+;color = 5, 25, 30
+color = 30, 80, 100
+
+[Background]
+nebulae = solar\stars_mod\li_cal_nebula.cmp
+complex_stars = solar\stars_mod\new_generic.cmp
+basic_stars = solar\stars_mod\new_generic.cmp
+
+[zone]
+nickname = zone_li_cal_system_status
+pos = 0, 0, 0
+shape = SPHERE
+size = 100000
+property_flags = 512 ;lava - MILITARY
+;property_flags = 256 ;ice - TRADING
+;property_flags = 2048 ;crystal - GASMINING
+
+[LightSource]
+nickname = Li_Cal_system_light
+pos = -31, 0, -48
+color = 236, 241, 255
+range = 100000
+type = DIRECTIONAL
+atten_curve = DYNAMIC_DIRECTION
+
+
+[EncounterParameters]
+nickname = main_defend
+filename = missions\NPC\GENERIC\main_defend.ini
+
+[EncounterParameters]
+nickname = main_patrol
+filename = missions\NPC\GENERIC\main_patrol.ini
+
+[EncounterParameters]
+nickname = main_scout
+filename = missions\NPC\GENERIC\main_scout.ini
+
+[EncounterParameters]
+nickname = main_trade
+filename = missions\NPC\GENERIC\main_trade.ini
+
+[EncounterParameters]
+nickname = main_trade_tlr
+filename = missions\NPC\GENERIC\main_trade_tlr.ini
+
+[EncounterParameters]
+nickname = area_xscout
+filename = missions\NPC\area_rebels.ini
+
+[EncounterParameters]
+nickname = corp_lifter
+filename = missions\npc\lifter.ini
+
+[EncounterParameters]
+nickname = patrol_police
+filename = missions\NPC\patrol_police.ini
+
+[EncounterParameters]
+nickname = li_grp_main_cruiser
+filename = missions\npc\li\li_grp_main_cruiser.ini
+
+[EncounterParameters]
+nickname = bh_patrol
+filename = missions\npc\generic\bh_patrol.ini
+
+[EncounterParameters]
+nickname = tr_grp_li_transport
+filename = missions\npc\li\tr_grp_li_transport.ini
+
+[EncounterParameters]
+nickname = tr_grp_li_transport_tlr
+filename = missions\npc\li\tr_grp_li_transport_tlr.ini
+
+[EncounterParameters]
+nickname = bh_trade
+filename = missions\npc\generic\bh_trade.ini
+
+[EncounterParameters]
+nickname = bh_trade_tlr
+filename = missions\npc\generic\bh_trade_tlr.ini
+
+[EncounterParameters]
+nickname = patrol_tlr
+filename = missions\NPC\patrol_tlr.ini
+
+[Asteroids]
+file = solar\ASTEROIDS_MOD\GENERATED\li_cal_ast1_asteroids.ini
+zone = Zone_li_cal_ast1_asteroids
+
+[Asteroids]
+file = solar\ASTEROIDS_MOD\GENERATED\li_cal_ast2_asteroids.ini
+zone = Zone_li_cal_ast2_asteroids
+
+[Asteroids]
+file = solar\ASTEROIDS_MOD\GENERATED\li_cal_ast3_asteroids.ini
+zone = Zone_li_cal_ast3_asteroids
+
+[Asteroids]
+file = solar\ASTEROIDS_MOD\GENERATED\li_cal_pocket1_asteroids.ini
+zone = Zone_li_cal_pocket1_asteroids
+
+[Nebula]
+file = solar\NEBULA_MOD\GENERATED\gen_li_cal_neb1_nebula.ini
+zone = Zone_li_cal_neb1_nebula
+
+[Nebula]
+file = solar\NEBULA_MOD\GENERATED\gen_li_cal_neb2_nebula.ini
+zone = Zone_li_cal_neb2_nebula
+
+[Nebula]
+file = solar\NEBULA_MOD\GENERATED\gen_li_cal_neb3_nebula.ini
+zone = Zone_li_cal_neb3_nebula
+
+[Nebula]
+file = solar\NEBULA_MOD\GENERATED\gen_li_cal_neb4_nebula.ini
+zone = Zone_li_cal_neb4_nebula
+
+[Nebula]
+file = solar\NEBULA_MOD\GENERATED\gen_li_cal_neb5_nebula.ini
+zone = Zone_li_cal_neb5_nebula
+
+[Object]
+nickname = li_cal_sun_1
+pos = 0.0, 0.0, 0.0
+rotate = 0, 0, 0
+archetype = sun_2000
+loadout = small_blue_sun_fx
+
+ring = Zone_li_cal_sun_1_llight_cloud, solar\nebula_mod\li_cal_light_cloud.ini
+star = Li02_Sun
+atmosphere_range = 12000
+ids_name = 160350
+ids_info = 160351
+
+[Object]
+nickname = li_cal_61
+pos = 35000.0, 0.0, 48000.0
+rotate = 0, 0, 0
+archetype = Roid_Miner2
+loadout = roid_miner_li_cal
+ids_name = 68571
+ids_info = 68572
+dock_with = li_cal_61_base
+reputation = li_grp
+behavior = NOTHING
+base = li_cal_61_base
+voice = atc_leg_f01a_new
+space_costume = , robot_body_E
+
+[Object]
+nickname = li_cal_61_ast
+pos = 35000.0, 5.0, 47765.0
+rotate = 145, -30, 34
+archetype = li_cal_mining_asteroid
+visit = 128
+
+[Object]
+nickname = li_cal_62
+pos = 35000.0, 0.0, 31000.0
+rotate = 0, 0, 0
+archetype = Roid_Miner2
+loadout = roid_miner_li_cal
+ids_name = 68574
+ids_info = 68575
+dock_with = li_cal_62_base
+reputation = li_grp
+behavior = NOTHING
+base = li_cal_62_base
+voice = atc_leg_f01a_new
+space_costume = , robot_body_D
+
+[Object]
+nickname = li_cal_62_ast
+pos = 35000.0, 5.0, 30765.0
+rotate = 145, -30, 34
+archetype = li_cal_mining_asteroid
+visit = 128
+
+[Object]
+nickname = li_cal_63
+pos = 20000.0, 0.0, 36000.0
+rotate = 0, 0, 0
+archetype = Roid_Miner2
+loadout = roid_miner_li_cal
+ids_name = 68577
+ids_info = 68578
+dock_with = li_cal_63_base
+reputation = li_grp
+behavior = NOTHING
+base = li_cal_63_base
+voice = atc_leg_f01a_new
+space_costume = , robot_body_A
+
+[Object]
+nickname = li_cal_63_ast
+pos = 20000.0, 5.0, 35765.0
+rotate = 145, -30, 34
+archetype = li_cal_mining_asteroid
+visit = 128
+
+[Object]
+nickname = li_cal_64
+pos = 50000.0, 0.0, 43000.0
+rotate = 0, 0, 0
+archetype = Roid_Miner2
+loadout = roid_miner_li_cal
+ids_name = 68580
+ids_info = 68581
+dock_with = li_cal_64_base
+reputation = li_grp
+behavior = NOTHING
+base = li_cal_64_base
+voice = atc_leg_f01a_new
+space_costume = , robot_body_B
+
+[Object]
+nickname = li_cal_64_ast
+pos = 50000.0, 5.0, 42765.0
+rotate = 145, -30, 34
+archetype = li_cal_mining_asteroid
+visit = 128
+
+[Object]
+nickname = li_cal_65
+pos = 50000.0, 0.0, 28000.0
+rotate = 0, 0, 0
+archetype = Roid_Miner2
+loadout = roid_miner_li_cal
+ids_name = 68583
+ids_info = 68584
+dock_with = li_cal_65_base
+reputation = li_grp
+behavior = NOTHING
+base = li_cal_65_base
+voice = atc_leg_f01a_new
+space_costume = , robot_body_B
+
+[Object]
+nickname = li_cal_65_ast
+pos = 50000.0, 5.0, 27765.0
+rotate = 145, -30, 34
+archetype = li_cal_mining_asteroid
+visit = 128
+
+[Object]
+nickname = li_cal_66
+pos = -20000.0, 0.0, 47000.0
+rotate = 0, 0, 0
+archetype = Roid_Miner2
+loadout = roid_miner_li_cal
+ids_name = 68586
+ids_info = 68587
+dock_with = li_cal_66_base
+reputation = li_grp
+behavior = NOTHING
+base = li_cal_66_base
+voice = atc_leg_f01a_new
+space_costume = , robot_body_B
+
+[Object]
+nickname = li_cal_66_ast
+pos = -20000.0, 5.0, 46765.0
+rotate = 145, -30, 34
+archetype = li_cal_mining_asteroid
+visit = 128
+
+[Object]
+nickname = li_cal_67
+pos = -35000.0, 0.0, 35000.0
+rotate = 0, 0, 0
+archetype = Roid_Miner2
+loadout = roid_miner_li_cal
+ids_name = 68589
+ids_info = 68590
+dock_with = li_cal_67_base
+reputation = li_grp
+behavior = NOTHING
+base = li_cal_67_base
+voice = atc_leg_f01a_new
+space_costume = , robot_body_A
+
+[Object]
+nickname = li_cal_67_ast
+pos = -35000.0, 5.0, 34765.0
+rotate = 145, -30, 34
+archetype = li_cal_mining_asteroid
+visit = 128
+
+[Object]
+nickname = li_cal_68
+pos = -48000.0, 0.0, 40000.0
+rotate = 0, 0, 0
+archetype = Roid_Miner2
+loadout = roid_miner_li_cal
+ids_name = 68592
+ids_info = 68593
+dock_with = li_cal_68_base
+reputation = li_grp
+behavior = NOTHING
+base = li_cal_68_base
+voice = atc_leg_f01a_new
+space_costume = , robot_body_E
+
+[Object]
+nickname = li_cal_68_ast
+pos = -48000.0, 5.0, 39765.0
+rotate = 145, -30, 34
+archetype = li_cal_mining_asteroid
+visit = 128
+
+[Object]
+nickname = li_cal_69
+pos = -42000.0, 0.0, 50000.0
+rotate = 0, 0, 0
+archetype = Roid_Miner2
+loadout = roid_miner_li_cal
+ids_name = 68595
+ids_info = 68596
+dock_with = li_cal_69_base
+reputation = li_grp
+behavior = NOTHING
+base = li_cal_69_base
+voice = atc_leg_f01a_new
+space_costume = , robot_body_B
+
+[Object]
+nickname = li_cal_69_ast
+pos = -42000.0, 5.0, 49765.0
+rotate = 145, -30, 34
+archetype = li_cal_mining_asteroid
+visit = 128
+
+[Object]
+nickname = li_cal_jg_to_sig13
+pos = 76000.0, 0.0, -5000.0
+rotate = 0, 90, 0
+archetype = jumpgate
+loadout = jumpgate_rh
+
+ids_name = 70029
+ids_info = 238153
+jump_effect = jump_effect_crow
+reputation = li_grp
+goto = sig13, sig13_jg_to_li_cal, gate_tunnel_crow
+msg_id_prefix = gcs_refer_system_sig13
+
+[Object]
+nickname = li_cal_jg_to_sig22
+pos = -65000.0, 0.0, 15000.0
+rotate = 0, -90, 0
+archetype = jumpgate
+loadout = jumpgate_rh
+
+ids_name = 70030
+ids_info = 238153
+jump_effect = jump_effect_crow
+reputation = li_grp
+goto = sig22, sig22_jg_to_li_cal, gate_tunnel_crow
+msg_id_prefix = gcs_refer_system_sig22
+
+[Object]
+nickname = li_cal_01
+pos = -12741.0, 0.0, -32574.0
+rotate = 0, 0, 0
+archetype = dock_ring
+ids_name = 68602
+ids_info = 68603
+dock_with = li_cal_01_base
+reputation = li_grp
+behavior = NOTHING
+space_costume = pl_female6_head, li_female_guard_body
+voice = atc_leg_f01_new
+
+[Object]
+nickname = li_cal_01_docking_fixture_1
+ids_name = 253953
+pos = -12741.0, 350.0, -32574.0
+rotate = 0, 0, 0
+archetype = docking_fixture
+ids_info = 238152
+dock_with = li_cal_01_base
+reputation = li_grp
+behavior = NOTHING
+
+
+[Object]
+nickname = li_cal_01_tr_point1
+pos = -12241.0000000, 200.0000000, -32424.0000000 
+rotate = 0, 0, 0
+archetype = depot_terminal_A
+ids_name = 160333
+ids_info = 160334
+behavior = NOTHING
+reputation = li_grp
+dock_with = li_cal_01_base
+
+
+[Object]
+nickname = li_cal_01_tr_point2
+pos = -13241.0000000, 200.0000000, -32424.0000000 
+rotate = 0, 0, 0
+archetype = depot_terminal_B
+ids_name = 160333
+ids_info = 160334
+behavior = NOTHING
+reputation = li_grp
+dock_with = li_cal_01_base
+
+
+[Object]
+nickname = li_cal_01_tr_point3
+pos = -12241.0000000, -200.0000000, -32424.0000000 
+rotate = 0, 0, 0
+archetype = depot_terminal_C
+ids_name = 160333
+ids_info = 160334
+behavior = NOTHING
+reputation = li_grp
+dock_with = li_cal_01_base
+
+
+[Object]
+nickname = li_cal_01_tr_point4
+pos = -13241.0000000, -200.0000000, -32424.0000000 
+rotate = 0, 0, 0
+archetype = depot_terminal_D
+ids_name = 160333
+ids_info = 160334
+behavior = NOTHING
+reputation = li_grp
+dock_with = li_cal_01_base
+
+
+[Object]
+nickname = li_cal_02
+pos = -33000.00000, 0.00000, 3000.00000
+rotate = 0, 0, 0
+archetype = space_mining01
+ids_name = 68605
+ids_info = 68606
+dock_with = li_cal_02_base
+reputation = li_grp
+behavior = NOTHING
+base = li_cal_02_base
+space_costume = li_rockford_head, li_male_guard_body
+voice = atc_leg_m01_new
+
+[Object]
+nickname = li_cal_02_research01
+pos = -32780.00000, -380.00000, 3373.00000
+rotate = 0, 0, 0
+archetype = space_research
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_research02
+pos = -33220.00000, -380.00000, 3373.00000
+rotate = 0, 0, 0
+archetype = space_research
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_girder01
+pos = -32865.00000, -235.00000, 3373.00000
+rotate = 45, 90, 0
+archetype = space_girder
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_girder02
+pos = -33135.00000, -235.00000, 3373.00000
+rotate = -45, 90, 0
+archetype = space_girder
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_industrial01
+pos = -32350.00000, -380.00000, 3373.00000
+rotate = 0, -90, 0
+archetype = space_industrial
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_industrial02
+pos = -33650.00000, -380.00000, 3373.00000
+rotate = 0, 90, 0
+archetype = space_industrial
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_industrial03
+pos = -32350.00000, -380.00000, 5173.00000
+rotate = 0, -90, 0
+archetype = space_industrial
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_industrial04
+pos = -33650.00000, -380.00000, 5173.00000
+rotate = 0, 90, 0
+archetype = space_industrial
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_shipyard01
+pos = -33000.00000, -550.00000, 3750.00000
+rotate = 0, 90, 0
+archetype = shipyard
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_shipyard02
+pos = -33000.00000, -550.00000, 4300.00000
+rotate = 0, -90, 0
+archetype = shipyard
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_shipyard03
+pos = -33000.00000, -550.00000, 4850.00000
+rotate = 0, 90, 0
+archetype = shipyard
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_panel01
+pos = -33220.00000, -360.00000, 3675.00000
+rotate = 0, 45, 0
+archetype = space_solar_pnl
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_panel02
+pos = -32780.00000, -360.00000, 4075.00000
+rotate = 0, 45, 0
+archetype = space_solar_pnl
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_panel03
+pos = -33220.00000, -360.00000, 4475.00000
+rotate = 0, 45, 0
+archetype = space_solar_pnl
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_panel04
+pos = -32780.00000, -360.00000, 4875.00000
+rotate = 0, 45, 0
+archetype = space_solar_pnl
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_tankl01
+pos = -32780.00000, -360.00000, 3675.00000
+rotate = 180, 0, 0
+archetype = space_tankl4
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_tankl02
+pos = -33220.00000, -360.00000, 4075.00000
+rotate = 180, 0, 0
+archetype = space_tankl4
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_tankl03
+pos = -32780.00000, -360.00000, 4475.00000
+rotate = 180, 0, 0
+archetype = space_tankl4
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_tankl04
+pos = -33220.00000, -360.00000, 4875.00000
+rotate = 180, 0, 0
+archetype = space_tankl4
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_habitat01
+pos = -32350.00000, -135.00000, 3373.00000
+rotate = 0, 0, 0
+archetype = space_habitat_tall
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_habitat02
+pos = -33650.00000, -70.00000, 3373.00000
+rotate = 0, 0, 0
+archetype = space_habitat_tall
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_habitat03
+pos = -32350.00000, -100.00000, 5173.00000
+rotate = 0, 0, 0
+archetype = space_habitat_tall
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_habitat04
+pos = -33650.00000, -160.00000, 5173.00000
+rotate = 0, 0, 0
+archetype = space_habitat_tall
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_habitat05
+pos = -32350.00000, -235.00000, 3373.00000
+rotate = 0, 0, 0
+archetype = space_habitat_wide
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_habitat06
+pos = -33650.00000, -235.00000, 3373.00000
+rotate = 0, 0, 0
+archetype = space_habitat_wide
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_habitat07
+pos = -32350.00000, -235.00000, 5173.00000
+rotate = 0, 0, 0
+archetype = space_habitat_wide
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_habitat08
+pos = -33650.00000, -235.00000, 5173.00000
+rotate = 0, 0, 0
+archetype = space_habitat_wide
+parent = li_cal_02
+
+[Object]
+nickname = li_cal_02_tr_point1
+pos = -33707.11, -1000.00, 3707.11 
+rotate = 0, -45, 0
+archetype = depot_terminal_A
+ids_name = 160333
+ids_info = 160334
+behavior = NOTHING
+reputation = li_grp
+dock_with = li_cal_02_base
+
+
+[Object]
+nickname = li_cal_02_tr_point2
+pos = -32292.89, -1000.00, 2292.89 
+rotate = 0, -225, 0
+archetype = depot_terminal_B
+ids_name = 160333
+ids_info = 160334
+behavior = NOTHING
+reputation = li_grp
+dock_with = li_cal_02_base
+
+
+[Object]
+nickname = li_cal_03
+pos = -25000.00000, 0.00000, 40000.00000
+rotate = 0, -90, 0
+archetype = space_police01
+ids_name = 68608
+ids_info = 68609
+dock_with = li_cal_03_base
+reputation = li_grp
+behavior = NOTHING
+base = li_cal_03_base
+space_costume = br_newscaster_head_gen, li_female_guard_body
+voice = atc_leg_f01_new
+
+[Object]
+nickname = li_cal_03_MAIN_space_ind01
+pos = -25000.00000, -580.00000, 40000.00000
+rotate = 90, 0, 0
+archetype = space_industrial02a
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_girder01
+pos = -25000.00000, -230.00000, 40000.00000
+rotate = 90, 0, 0
+archetype = space_girder
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_habitat01
+pos = -25000.00000, -340.00000, 40000.00000
+rotate = 0, 0, 0
+archetype = space_habitat_wide
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_habitat02
+pos = -24940.00000, -810.00000, 40000.00000
+rotate = 0, 0, 0
+archetype = space_habitat_wide
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_habitat02
+pos = -25000.00000, -810.00000, 39940.00000
+rotate = 0, 0, 0
+archetype = space_habitat_wide
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_habitat02
+pos = -25000.00000, -810.00000, 40060.00000
+rotate = 0, 0, 0
+archetype = space_habitat_wide
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_habitat02
+pos = -25060.00000, -810.00000, 40000.00000
+rotate = 0, 0, 0
+archetype = space_habitat_wide
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_ctrl_twr02
+pos = -25000.00000, -440.00000, 39995.00000
+rotate = 0, 180, 0
+archetype = space_control_tower
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_ctrl_twr02
+pos = -25000.00000, -725.00000, 39995.00000
+rotate = 0, 180, 0
+archetype = space_control_tower
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_ctrl_twr03
+pos = -25000.00000, -910.00000, 39995.00000
+rotate = 0, 180, 0
+archetype = space_medium_control_tower
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_ctrl_twr02
+pos = -25000.00000, -980.00000, 40000.00000
+rotate = 0, 0, 0
+archetype = space_tanklx4
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_ctrl_twr02
+pos = -25000.00000, -1030.00000, 40000.00000
+rotate = 0, 0, 0
+archetype = space_tanklx4
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel01
+pos = -25250.00000, -510.00000, 40000.00000
+rotate = 0, 0, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel02
+pos = -25180.00000, -510.00000, 40175.00000
+rotate = 0, 45, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel03
+pos = -25000.00000, -510.00000, 40250.00000
+rotate = 0, 90, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel04
+pos = -24820.00000, -510.00000, 40175.00000
+rotate = 0, 130, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel05
+pos = -24750.00000, -510.00000, 40000.00000
+rotate = 0, 180, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel06
+pos = -24820.00000, -510.00000, 39825.00000
+rotate = 0, -135, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel07
+pos = -25000.00000, -510.00000, 39750.00000
+rotate = 0, -90, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel08
+pos = -25180.00000, -510.00000, 39825.00000
+rotate = 0, -45, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel09
+pos = -25250.00000, -650.00000, 40000.00000
+rotate = 180, 0, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel10
+pos = -25180.00000, -650.00000, 40175.00000
+rotate = 180, 45, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel11
+pos = -25000.00000, -650.00000, 40250.00000
+rotate = 180, 90, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel12
+pos = -24820.00000, -650.00000, 40175.00000
+rotate = 180, 130, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel13
+pos = -24750.00000, -650.00000, 40000.00000
+rotate = 180, 180, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel14
+pos = -24820.00000, -650.00000, 39825.00000
+rotate = 180, -135, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel15
+pos = -25000.00000, -650.00000, 39750.00000
+rotate = 180, -90, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_MAIN_panel16
+pos = -25180.00000, -650.00000, 39825.00000
+rotate = 180, -45, 0
+archetype = space_panel45
+parent = li_cal_03
+
+[Object]
+nickname = li_cal_03_tr_point1
+pos = -25707.11, -500.00, 39292.89 
+rotate = 0, -135, 0
+archetype = depot_terminal_A
+ids_name = 160333
+ids_info = 160334
+behavior = NOTHING
+reputation = li_grp
+dock_with = li_cal_03_base
+
+
+[Object]
+nickname = li_cal_04
+pos = 45000.0, 0.0, 5000.0
+rotate = 0.0, 0.0, 0.0
+archetype = l_dreadnought
+loadout = li_dreadnought_station
+ids_name = 68611
+ids_info = 68612
+dock_with = li_cal_04_base
+reputation = li_grp
+behavior = NOTHING
+base = li_cal_04_base
+space_costume = rh_sales_head, li_male_elite_body, prop_hat_male_li_elite
+voice = atc_leg_m01_new
+
+[Object]
+nickname = li_cal_05
+pos = 33000.00000, 0.00000, -22315.00000
+rotate = 0, 0, 0
+archetype = losangeles_two_docks
+ids_name = 68614
+ids_info = 68615
+dock_with = li_cal_05_base
+reputation = li_grp
+behavior = NOTHING
+base = li_cal_05_base
+space_costume = br_captain_head, li_male_guard_body, prop_hat_male_li_elite_visor
+voice = atc_leg_m01_new
+
+[Object]
+nickname = li_cal_05_shipyard01
+pos = 33725.00000, 232.50000, -22315.00000
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_shipyard03
+pos = 32275.00000, 232.50000, -22315.00000
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_airlock01
+pos = 33000.00000, 325.00000, -22315.00000
+rotate = 90, 45, 0
+archetype = space_airlock_dummy
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_airlock02
+pos = 33000.00000, 0.00000, -22615.00000
+rotate = 0, 0, 0
+archetype = space_airlock_dummy
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_airlock03
+pos = 33000.00000, 0.00000, -22015.00000
+rotate = 0, 180, 0
+archetype = space_airlock_dummy
+parent = li_cal_05
+
+
+
+[Object]
+nickname = li_cal_05_col_structure1_collision00
+pos = 33200.00005, -285.81317, -22393.57023
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision00
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision01
+pos = 33200.00005, -285.81329, -22338.62244
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision01
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision02
+pos = 33200.00007, -287.50402, -22244.41317
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision02
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision03
+pos = 33200.00005, -290.38324, -22236.73525
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision03
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision04
+pos = 33065.00005, -285.81317, -22393.57023
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision04
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision05
+pos = 33065.00005, -285.81329, -22338.62244
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision05
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision06
+pos = 33065.00006, -287.50402, -22244.41317
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision06
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision07
+pos = 33065.00005, -290.38324, -22236.73525
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision07
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision08
+pos = 33126.66420, 179.64920, -22314.29899
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision08
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision09
+pos = 33126.66420, -180.35080, -22314.29899
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision09
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision10
+pos = 33126.66420, -0.70101, -22495.35080
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision10
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision11
+pos = 33126.66420, -0.70101, -22135.35080
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision11
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision12
+pos = 33126.66420, -90.53806, -22470.13075
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision12
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision13
+pos = 33126.66420, 89.84989, -22470.50962
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision13
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision14
+pos = 33126.66420, 89.46194, -22160.13075
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision14
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision15
+pos = 33126.66420, -90.15011, -22160.50962
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision15
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision16
+pos = 33126.66420, -154.86925, -22225.53806
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision16
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision17
+pos = 33126.66420, 155.13075, -22405.53806
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision17
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision18
+pos = 33126.66420, 154.49038, -22224.84989
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision18
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision19
+pos = 33126.66420, -155.50962, -22404.84989
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision19
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision20
+pos = 33186.35928, 125.22250, -22315.01276
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision20
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision21
+pos = 33126.66420, -225.35080, -22314.29899
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision21
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision22
+pos = 33082.14999, 0.01431, -22314.93202
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision22
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision23
+pos = 33082.14999, 0.01431, -22314.93201
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision23
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision24
+pos = 33165.14999, 0.01431, -22314.93202
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision24
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision25
+pos = 33165.14999, 0.01431, -22314.93201
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision25
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision26
+pos = 33245.14999, -0.01431, -22315.06799
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision26
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision27
+pos = 33245.14999, -0.01431, -22315.06798
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision27
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision28
+pos = 32999.93487, 688.14999, -22314.96898
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision28
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision29
+pos = 32999.93487, 688.14999, -22251.11424
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision29
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision30
+pos = 33040.08107, -63.05627, -22314.98848
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision30
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure1_collision31
+pos = 33773.17262, 336.71788, -22314.90803
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure1_collision31
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision00
+pos = 32935.00005, -285.81317, -22393.57023
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision00
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision01
+pos = 32935.00005, -285.81329, -22338.62244
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision01
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision02
+pos = 32935.00006, -287.50402, -22244.41317
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision02
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision03
+pos = 32935.00005, -290.38324, -22236.73525
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision03
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision04
+pos = 32800.00005, -285.81317, -22393.57023
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision04
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision05
+pos = 32800.00005, -285.81329, -22338.62244
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision05
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision06
+pos = 32800.00007, -287.50402, -22244.41317
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision06
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision07
+pos = 32800.00005, -290.38324, -22236.73525
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision07
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision08
+pos = 32876.66420, 179.64920, -22314.29899
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision08
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision09
+pos = 32876.66420, -180.35080, -22314.29899
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision09
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision10
+pos = 32876.66420, -0.70101, -22495.35080
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision10
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision11
+pos = 32876.66420, -0.70101, -22135.35080
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision11
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision12
+pos = 32876.66420, -90.53806, -22470.13075
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision12
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision13
+pos = 32876.66420, 89.84989, -22470.50962
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision13
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision14
+pos = 32876.66420, 89.46194, -22160.13075
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision14
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision15
+pos = 32876.66420, -90.15011, -22160.50962
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision15
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision16
+pos = 32876.66420, -154.86925, -22225.53806
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision16
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision17
+pos = 32876.66420, 155.13075, -22405.53806
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision17
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision18
+pos = 32876.66420, 154.49038, -22224.84989
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision18
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision19
+pos = 32876.66420, -155.50962, -22404.84989
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision19
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision20
+pos = 32999.98723, 396.76408, -22315.22250
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision20
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision21
+pos = 32908.27431, 432.96926, -22315.10689
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision21
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision22
+pos = 32876.66420, -225.35080, -22314.29899
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision22
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision23
+pos = 32998.14999, 0.01431, -22314.93202
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision23
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision24
+pos = 32998.14999, 0.01431, -22314.93201
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision24
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision25
+pos = 32916.14999, 0.01431, -22314.93202
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision25
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision26
+pos = 32916.14999, 0.01431, -22314.93201
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision26
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision27
+pos = 32835.14999, 0.01431, -22314.93202
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision27
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision28
+pos = 32835.14999, 0.01431, -22314.93201
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision28
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision29
+pos = 32755.14999, 0.01431, -22314.93202
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision29
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision30
+pos = 32755.14999, 0.01431, -22314.93201
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision30
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision31
+pos = 32999.95649, 209.85001, -22314.99085
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision31
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision32
+pos = 33006.79902, 209.85001, -22314.99085
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision32
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision33
+pos = 32999.95649, -0.00916, -22525.14999
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision33
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision34
+pos = 33006.79902, -0.00916, -22525.14999
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision34
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision35
+pos = 32999.95649, -0.00916, -22105.14999
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision35
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision36
+pos = 33006.79902, -0.00916, -22105.14999
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision36
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision37
+pos = 32999.93201, 519.85001, -22314.98569
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision37
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision38
+pos = 32999.93202, 519.85001, -22314.98569
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision38
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision39
+pos = 32959.92445, -63.05627, -22314.98848
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision39
+parent = li_cal_05
+
+[Object]
+nickname = li_cal_05_col_structure0_collision40
+pos = 32208.61802, 336.67538, -22314.90803
+rotate = 0, 0, 0
+archetype = batch_californi_18ddf783_structure0_collision40
+parent = li_cal_05
+
+
+[Object]
+nickname = li_cal_05_tr_point1
+pos = 32292.89, -500.00, -21292.89 
+rotate = 0, -45, 0
+archetype = depot_terminal_A
+ids_name = 160333
+ids_info = 160334
+behavior = NOTHING
+reputation = li_grp
+dock_with = li_cal_05_base
+
+
+[Object]
+nickname = li_cal_05_tr_point2
+pos = 32292.89, -500.00, -22707.11 
+rotate = 0, -135, 0
+archetype = depot_terminal_B
+ids_name = 160333
+ids_info = 160334
+behavior = NOTHING
+reputation = li_grp
+dock_with = li_cal_05_base
+
+
+[Object]
+nickname = li_cal_05_tr_point3
+pos = 33707.11, -500.00, -22707.11 
+rotate = 0, -225, 0
+archetype = depot_terminal_C
+ids_name = 160333
+ids_info = 160334
+behavior = NOTHING
+reputation = li_grp
+dock_with = li_cal_05_base
+
+
+[Object]
+nickname = li_cal_05_tr_point4
+pos = 33707.11, -500.00, -21292.89 
+rotate = 0, -315, 0
+archetype = depot_terminal_D
+ids_name = 160333
+ids_info = 160334
+behavior = NOTHING
+reputation = li_grp
+dock_with = li_cal_05_base
+
+
+[Object]
+nickname = li_cal_06
+pos = -55000.00000, 0.00000, -15000.00000
+rotate = 0, -90, 0
+archetype = miningbase_FragA
+ids_name = 68617
+ids_info = 68618
+dock_with = li_cal_06_base
+reputation = hack_grp
+behavior = NOTHING
+base = li_cal_06_base
+space_costume = pi_pirate3_head, pi_pirate8_body
+voice = atc_leg_m01_new
+
+[Object]
+nickname = li_cal_06_hand01
+pos = -54930.00000, 45.00000, -15040.00000
+rotate = 0, 10, 60
+archetype = space_hand
+parent = li_cal_06
+
+[Object]
+nickname = li_cal_06_hand02
+pos = -54930.00000, 45.00000, -15000.00000
+rotate = 0, 10, 60
+archetype = space_hand
+parent = li_cal_06
+
+[Object]
+nickname = li_cal_06_transport01
+pos = -54860.00000, 0.00000, -15025.00000
+rotate = 0, 0, -30
+archetype = suprise_transport
+parent = li_cal_06
+
+[Object]
+nickname = li_cal_06_ctrl_twr01
+pos = -54900.00000, 50.00000, -15020.00000
+rotate = 0, 0, 0
+archetype = space_small_control_tower
+parent = li_cal_06
+
+[Object]
+nickname = li_cal_06_pad01
+pos = -54882.00000, -45.00000, -15000.00000
+rotate = 0, 0, 0
+archetype = space_small_pad
+parent = li_cal_06
+
+[Object]
+nickname = li_cal_06_pad02
+pos = -54882.00000, -45.00000, -15040.00000
+rotate = 0, 0, 0
+archetype = space_small_pad
+parent = li_cal_06
+
+[Object]
+nickname = li_cal_06_hangar01
+pos = -54925.00000, -45.00000, -15000.00000
+rotate = 0, 90, 0
+archetype = space_hangar
+parent = li_cal_06
+
+[Object]
+nickname = li_cal_06_hangar02
+pos = -54925.00000, -45.00000, -15040.00000
+rotate = 0, 90, 0
+archetype = space_hangar
+parent = li_cal_06
+
+[Object]
+nickname = li_cal_07
+pos = 57000.00000, 0.00000, -32000.00000
+rotate = 0, 0, 0
+archetype = space_police01
+ids_name = 68620
+ids_info = 68621
+dock_with = li_cal_07_base
+reputation = pi_grp_li
+behavior = NOTHING
+base = li_cal_07_base
+space_costume = syd_head, pi_pirate1_body
+voice = atc_leg_m01_new
+
+[Object]
+nickname = li_cal_07_industrial01
+pos = 57000.00000, -400.00000, -32000.00000
+rotate = 0, 0, 0
+archetype = space_industrial02a
+parent = li_cal_07
+
+[Object]
+nickname = li_cal_07_industrial02
+pos = 57250.00000, -400.00000, -32000.00000
+rotate = 0, 0, 0
+archetype = space_industriala
+parent = li_cal_07
+
+[Object]
+nickname = li_cal_07_industrial03
+pos = 56750.00000, -400.00000, -32000.00000
+rotate = 0, 0, 0
+archetype = space_industriala
+parent = li_cal_07
+
+[Object]
+nickname = li_cal_07_industrial04
+pos = 57000.00000, -650.00000, -32000.00000
+rotate = 0, 0, 0
+archetype = space_industriala
+parent = li_cal_07
+
+[Object]
+nickname = li_cal_07_ctrl_twr01
+pos = 57000.00000, -200.00000, -32000.00000
+rotate = 0, 0, 0
+archetype = space_small_control_tower
+parent = li_cal_07
+
+[Object]
+nickname = li_cal_07_girder01
+pos = 57000.00000, -230.00000, -32000.00000
+rotate = 90, 0, 0
+archetype = space_girder
+parent = li_cal_07
+
+[Object]
+nickname = li_cal_07_girder02
+pos = 57000.00000, -400.00000, -32000.00000
+rotate = 0, 90, 0
+archetype = space_girder
+parent = li_cal_07
+
+[Object]
+nickname = li_cal_07_girder03
+pos = 57000.00000, -550.00000, -32000.00000
+rotate = 90, 0, 0
+archetype = space_girderc
+parent = li_cal_07
+
+[Object]
+nickname = li_cal_07_tanks01
+pos = 57000.00000, -850.00000, -32000.00000
+rotate = 90, 0, 0
+archetype = space_tankl4x4
+parent = li_cal_07
+
+[Object]
+nickname = li_cal_ruins_1
+pos = 10000.00000, 0.00000, -60000.00000
+rotate = 0, 0, 0
+archetype = space_industriala_base_root
+ids_name = 68623
+ids_info = 68624
+
+[Object]
+nickname = li_cal_ruins_1_ctrl_twr01
+pos = 10000.00000, 80.00000, -60000.00000
+rotate = 0, 0, 5
+archetype = space_medium_control_tower
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_ctrl_twr02
+pos = 10000.00000, 110.00000, -60000.00000
+rotate = 0, 0, 10
+archetype = space_control_tower
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_ctrl_twr03
+pos = 10000.00000, 275.00000, -60000.00000
+rotate = 0, 0, 10
+archetype = space_small_control_tower
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_industrial01
+pos = 10000.00000, 0.00000, -60220.00000
+rotate = 0, 0, 0
+archetype = space_industriala
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_industrial02
+pos = 10000.00000, 0.00000, -59780.00000
+rotate = 0, 0, 0
+archetype = space_industriala
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_industrial03
+pos = 9875.00000, 0.00000, -60000.00000
+rotate = 0, 0, 0
+archetype = space_industriala
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_industrial04
+pos = 10180.00000, 0.00000, -60020.00000
+rotate = 0, 30, 0
+archetype = space_industrial_dmg
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_industrial05
+pos = 10000.00000, -150.00000, -60000.00000
+rotate = -10, 0, 0
+archetype = space_industriala
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_tunnel01
+pos = 10000.00000, 0.00000, -60423.00000
+rotate = 0, 0, 0
+archetype = space_tunnel
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_tunnel02
+pos = 10000.00000, 0.00000, -59580.00000
+rotate = 0, 180, 0
+archetype = space_tunnel
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_girder01
+pos = 10000.00000, 200.00000, -60120.00000
+rotate = -55, 0, 0
+archetype = space_girderc
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_girder02
+pos = 10000.00000, 200.00000, -59880.00000
+rotate = 55, 0, 0
+archetype = space_girderc
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_girder03
+pos = 9880.00000, 200.00000, -60000.00000
+rotate = 140, 90, 0
+archetype = space_beaml_dmg
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_girder04
+pos = 10120.00000, 210.00000, -60000.00000
+rotate = 55, 90, 0
+archetype = space_girderc
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_girder05
+pos = 10000.00000, 200.00000, -60000.00000
+rotate = 90, 0, 0
+archetype = space_girderc
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_girder07
+pos = 10000.00000, -90.00000, -59828.00000
+rotate = -35, 0, 0
+archetype = space_girderc
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_girder08
+pos = 9910.00000, 0.00000, -60172.00000
+rotate = 0, -35, 0
+archetype = space_girderc
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_girder10
+pos = 9910.00000, 0.00000, -59828.00000
+rotate = 0, 35, 0
+archetype = space_girderc
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_habitat01
+pos = 10000.00000, 360.00000, -60000.00000
+rotate = 180, 0, 0
+archetype = space_habitat_dmg
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_shipyard01
+pos = 9400.00000, -50.00000, -60000.00000
+rotate = 0, 30, 0
+archetype = shipyard_dmgA
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_shipyard02
+pos = 10300.00000, -250.00000, -60300.00000
+rotate = -30, 0, 0
+archetype = shipyard_dmgB
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_mining01
+pos = 10300.00000, 100.00000, -59500.00000
+rotate = -20, 60, 0
+archetype = mining_debris_satellite_non_targetable
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_ruins_1_broken_dock01
+pos = 9700.00000, -100.00000, -60500.00000
+rotate = 20, -60, -50
+archetype = space_police_dmg
+parent = li_cal_ruins_1
+
+[Object]
+nickname = li_cal_51
+pos = 9980.0, 600.0, -60000.0
+rotate = 0, 0, 18.5
+archetype = space_police01
+ids_name = 68625
+ids_info = 68626
+dock_with = li_cal_51_base
+reputation = fc_uk_grp
+behavior = NOTHING
+base = li_cal_51_base
+voice = atc_leg_f01a_new
+space_costume = , robot_body_D
+
+[Object]
+nickname = li_cal_51_base_hacker_panel
+pos = 10020.0, 647.5, -60000.0
+rotate = 0, 0, 0
+archetype = hacker_plate
+reputation = fc_uk_grp
+behavior = NOTHING
+
+[Object]
+nickname = li_cal_51_base_hacker_panel_layer_1
+pos = 10020.0, 642.5, -60000.0
+rotate = 0, 0, 0
+archetype = hacker_03_layer_01
+reputation = fc_uk_grp
+
+[Object]
+nickname = li_cal_51_base_hacker_panel_layer_2
+pos = 10020.0, 640.5, -60000.0
+rotate = 0, 0, 0
+archetype = hacker_03_layer_02
+reputation = fc_uk_grp
+
+[Object]
+nickname = li_cal_51_base_hacker_panel_layer_3
+pos = 10020.0, 638.5, -60000.0
+rotate = 0, 0, 0
+archetype = hacker_03_layer_03
+reputation = fc_uk_grp
+
+[Object]
+nickname = li_cal_51_base_hacker_panel_layer_valid
+pos = 10020.0, 636.5, -60000.0
+rotate = 0, 0, 0
+archetype = hacker_03_valid
+visit = 128
+loadout = li_cal_51_base_hacker_panel
+
+[Object]
+nickname = li_cal_52
+pos = 9800.0, -300.0, -59300.0
+rotate = 90, 108.5, 90
+archetype = space_police01
+ids_name = 68628
+ids_info = 68629
+dock_with = li_cal_52_base
+reputation = fc_uk_grp
+behavior = NOTHING
+base = li_cal_52_base
+voice = atc_leg_f01a_new
+space_costume = , robot_body_B
+
+[Object]
+nickname = li_cal_52_base_hacker_panel
+pos = 9800.0, -252.5, -59260.0
+rotate = 0, 0, 0
+archetype = hacker_plate
+reputation = fc_uk_grp
+behavior = NOTHING
+
+[Object]
+nickname = li_cal_52_base_hacker_panel_layer_1
+pos = 9800.0, -257.5, -59260.0
+rotate = 0, 0, 0
+archetype = hacker_03_layer_01
+reputation = fc_uk_grp
+
+[Object]
+nickname = li_cal_52_base_hacker_panel_layer_2
+pos = 9800.0, -259.5, -59260.0
+rotate = 0, 0, 0
+archetype = hacker_03_layer_02
+reputation = fc_uk_grp
+
+[Object]
+nickname = li_cal_52_base_hacker_panel_layer_3
+pos = 9800.0, -261.5, -59260.0
+rotate = 0, 0, 0
+archetype = hacker_03_layer_03
+reputation = fc_uk_grp
+
+[Object]
+nickname = li_cal_52_base_hacker_panel_layer_valid
+pos = 9800.0, -263.5, -59260.0
+rotate = 0, 0, 0
+archetype = hacker_03_valid
+visit = 128
+loadout = li_cal_52_base_hacker_panel
+
+[Object]
+nickname = li_cal_planet_1
+pos = -12741.0, 0.0, -35874.0
+rotate = 0, 0, 0
+archetype = planet_earth_3000
+
+atmosphere_range = 3350
+spin = 0, 0.01, 0
+ids_name = 68631
+ids_info = 68632
+base = li_cal_01_base
+reputation = li_grp
+behavior = NOTHING
+
+[Object]
+nickname = li_cal_planet_1_planet_circle
+pos = -12741.0, 10.0, -35874.0
+rotate = 0, 30, 0
+archetype = planet_3000_circle
+spin = 0, 0.01, 0
+parent = li_cal_planet_1
+
+[Object]
+nickname = li_cal_planet_2
+pos = -8516.0, 0.0, -28461.0
+rotate = 0, 0, 0
+archetype = planet_ice_blue_1000
+
+atmosphere_range = 1350
+spin = 0, 0.01, 0
+ids_name = 68633
+ids_info = 68634
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_1
+pos = 33129.00000, 0.00000, 46281.00000
+rotate = 80, 141, 176
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_2
+pos = 33116.00000, 0.00000, 47295.00000
+rotate = 77, -33, 132
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_3
+pos = 33043.00000, 0.00000, 48638.00000
+rotate = -22, -25, -159
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_4
+pos = 33299.00000, 0.00000, 49928.00000
+rotate = -175, -3, 9
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_5
+pos = 34560.00000, 0.00000, 46060.00000
+rotate = -17, -151, 159
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_6
+pos = 34280.00000, 0.00000, 47354.00000
+rotate = 49, 71, 51
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_61_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_7
+pos = 34455.00000, 0.00000, 48497.00000
+rotate = 178, 54, 77
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_8
+pos = 34432.00000, 0.00000, 49921.00000
+rotate = -78, -155, 140
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_9
+pos = 35571.00000, 0.00000, 46296.00000
+rotate = 44, 74, 101
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_10
+pos = 35423.00000, 0.00000, 47230.00000
+rotate = 22, 114, -112
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_11
+pos = 35756.00000, 0.00000, 48457.00000
+rotate = 60, 111, -95
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_61_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_12
+pos = 35593.00000, 0.00000, 49830.00000
+rotate = -64, 86, 70
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_13
+pos = 36735.00000, 0.00000, 46141.00000
+rotate = -173, -106, 86
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_14
+pos = 36882.00000, 0.00000, 47324.00000
+rotate = 159, -120, -85
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_15
+pos = 36749.00000, 0.00000, 48713.00000
+rotate = 131, -80, 128
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner1_reward_field_asteroid_16
+pos = 36692.00000, 0.00000, 49704.00000
+rotate = 97, 133, -173
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_1
+pos = 33141.00000, 0.00000, 29181.00000
+rotate = 136, -65, -123
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_2
+pos = 33113.00000, 0.00000, 30285.00000
+rotate = -62, -158, 21
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_3
+pos = 33131.00000, 0.00000, 31694.00000
+rotate = -16, 135, -20
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_4
+pos = 33246.00000, 0.00000, 32915.00000
+rotate = 147, 48, -107
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_5
+pos = 34339.00000, 0.00000, 29044.00000
+rotate = 9, -7, -19
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_6
+pos = 34344.00000, 0.00000, 30512.00000
+rotate = -58, 124, 147
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_62_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_7
+pos = 34342.00000, 0.00000, 31773.00000
+rotate = 157, 163, -84
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_8
+pos = 34316.00000, 0.00000, 32677.00000
+rotate = 70, 121, 14
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_9
+pos = 35563.00000, 0.00000, 29289.00000
+rotate = 161, 158, 13
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_10
+pos = 35665.00000, 0.00000, 30492.00000
+rotate = -13, 75, -147
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_11
+pos = 35549.00000, 0.00000, 31567.00000
+rotate = -169, -102, -38
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_12
+pos = 35609.00000, 0.00000, 32960.00000
+rotate = 99, 33, -74
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_13
+pos = 36826.00000, 0.00000, 29194.00000
+rotate = -168, -89, -151
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_62_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_14
+pos = 36800.00000, 0.00000, 30453.00000
+rotate = -138, -54, 45
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_15
+pos = 36627.00000, 0.00000, 31548.00000
+rotate = 74, -166, -150
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner2_reward_field_asteroid_16
+pos = 36821.00000, 0.00000, 32977.00000
+rotate = 14, -180, 45
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_1
+pos = 18092.00000, 0.00000, 34337.00000
+rotate = -33, 102, 71
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_2
+pos = 18371.00000, 0.00000, 35389.00000
+rotate = 26, 124, 133
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_3
+pos = 18077.00000, 0.00000, 36613.00000
+rotate = 121, 80, 26
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_4
+pos = 18162.00000, 0.00000, 37873.00000
+rotate = -85, 108, 71
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_5
+pos = 19271.00000, 0.00000, 34260.00000
+rotate = -53, -68, -59
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_6
+pos = 19521.00000, 0.00000, 35307.00000
+rotate = 123, -133, -14
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_7
+pos = 19448.00000, 0.00000, 36493.00000
+rotate = 21, -180, -23
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_8
+pos = 19438.00000, 0.00000, 37855.00000
+rotate = 146, -104, -81
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_9
+pos = 20514.00000, 0.00000, 34168.00000
+rotate = -1, 160, 3
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_10
+pos = 20498.00000, 0.00000, 35494.00000
+rotate = 37, -71, 68
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_11
+pos = 20480.00000, 0.00000, 36652.00000
+rotate = 158, -38, -24
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_63_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_12
+pos = 20594.00000, 0.00000, 37766.00000
+rotate = -108, 39, -37
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_63_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_13
+pos = 21858.00000, 0.00000, 34109.00000
+rotate = -35, -146, 142
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_14
+pos = 21722.00000, 0.00000, 35454.00000
+rotate = -101, -34, 50
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_15
+pos = 21735.00000, 0.00000, 36760.00000
+rotate = 155, -25, 172
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner3_reward_field_asteroid_16
+pos = 21921.00000, 0.00000, 37886.00000
+rotate = 139, -58, 142
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_1
+pos = 48354.00000, 0.00000, 41188.00000
+rotate = 113, -171, 1
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_2
+pos = 48146.00000, 0.00000, 42288.00000
+rotate = -5, 70, -26
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_3
+pos = 48172.00000, 0.00000, 43694.00000
+rotate = 119, 111, 81
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_4
+pos = 48128.00000, 0.00000, 44773.00000
+rotate = -104, 139, -1
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_5
+pos = 49319.00000, 0.00000, 41021.00000
+rotate = 122, 130, 32
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_6
+pos = 49507.00000, 0.00000, 42313.00000
+rotate = -110, -25, 78
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_7
+pos = 49405.00000, 0.00000, 43766.00000
+rotate = -133, -28, 158
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_8
+pos = 49388.00000, 0.00000, 44717.00000
+rotate = 163, -136, -42
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_9
+pos = 50693.00000, 0.00000, 41113.00000
+rotate = 151, -173, 49
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_64_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_10
+pos = 50435.00000, 0.00000, 42418.00000
+rotate = -18, 101, 147
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_11
+pos = 50445.00000, 0.00000, 43627.00000
+rotate = -147, -178, 160
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_64_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_12
+pos = 50725.00000, 0.00000, 44645.00000
+rotate = 157, -14, 58
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_13
+pos = 51689.00000, 0.00000, 41069.00000
+rotate = -50, -115, -140
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_14
+pos = 51828.00000, 0.00000, 42507.00000
+rotate = -111, 38, -172
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_15
+pos = 51701.00000, 0.00000, 43656.00000
+rotate = 84, -16, 84
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner4_reward_field_asteroid_16
+pos = 51789.00000, 0.00000, 44877.00000
+rotate = -134, -169, -63
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_1
+pos = 48225.00000, 0.00000, 26161.00000
+rotate = 128, -152, -55
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_2
+pos = 48115.00000, 0.00000, 27239.00000
+rotate = -111, -29, -171
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_3
+pos = 48042.00000, 0.00000, 28634.00000
+rotate = -175, -86, 4
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_4
+pos = 48342.00000, 0.00000, 29787.00000
+rotate = 112, 113, 59
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_65_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_5
+pos = 49539.00000, 0.00000, 26078.00000
+rotate = -90, 122, 150
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_6
+pos = 49527.00000, 0.00000, 27561.00000
+rotate = -108, 107, -105
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_7
+pos = 49519.00000, 0.00000, 28568.00000
+rotate = 81, 6, -21
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_8
+pos = 49438.00000, 0.00000, 29901.00000
+rotate = -87, -68, 57
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_9
+pos = 50730.00000, 0.00000, 26032.00000
+rotate = 180, -113, -34
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_65_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_10
+pos = 50538.00000, 0.00000, 27312.00000
+rotate = 89, 112, -69
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_11
+pos = 50729.00000, 0.00000, 28577.00000
+rotate = 158, -150, 164
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_12
+pos = 50675.00000, 0.00000, 29636.00000
+rotate = 7, 50, -132
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_13
+pos = 51837.00000, 0.00000, 26303.00000
+rotate = -59, 26, -23
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_14
+pos = 51932.00000, 0.00000, 27352.00000
+rotate = 14, 139, -72
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_15
+pos = 51929.00000, 0.00000, 28566.00000
+rotate = -161, 69, -40
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner5_reward_field_asteroid_16
+pos = 51759.00000, 0.00000, 29631.00000
+rotate = -47, 24, -10
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_1
+pos = -21701.00000, 0.00000, 45118.00000
+rotate = 136, 15, -79
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_2
+pos = -21867.00000, 0.00000, 46299.00000
+rotate = 148, -180, 87
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_66_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_3
+pos = -21711.00000, 0.00000, 47600.00000
+rotate = 25, -75, 81
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_4
+pos = -21645.00000, 0.00000, 48776.00000
+rotate = -55, -64, -158
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_5
+pos = -20634.00000, 0.00000, 45130.00000
+rotate = 97, 158, -13
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_6
+pos = -20487.00000, 0.00000, 46512.00000
+rotate = -38, -108, -176
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_7
+pos = -20625.00000, 0.00000, 47517.00000
+rotate = 48, 27, 155
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_8
+pos = -20776.00000, 0.00000, 48851.00000
+rotate = -60, -36, 63
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_66_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_9
+pos = -19557.00000, 0.00000, 45292.00000
+rotate = -147, -3, 80
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_10
+pos = -19550.00000, 0.00000, 46573.00000
+rotate = 72, -101, 165
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_11
+pos = -19416.00000, 0.00000, 47718.00000
+rotate = 120, -76, -162
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_12
+pos = -19369.00000, 0.00000, 48819.00000
+rotate = 151, -145, -19
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_13
+pos = -18244.00000, 0.00000, 45134.00000
+rotate = -102, 64, -130
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_14
+pos = -18098.00000, 0.00000, 46475.00000
+rotate = 165, -6, 126
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_15
+pos = -18146.00000, 0.00000, 47544.00000
+rotate = 61, 65, 53
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner6_reward_field_asteroid_16
+pos = -18263.00000, 0.00000, 48715.00000
+rotate = 77, -90, 149
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_1
+pos = -36625.00000, 0.00000, 33020.00000
+rotate = -23, -80, 53
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_2
+pos = -36640.00000, 0.00000, 34516.00000
+rotate = 26, -26, -151
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_3
+pos = -36795.00000, 0.00000, 35647.00000
+rotate = -180, 34, 90
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_4
+pos = -36626.00000, 0.00000, 36716.00000
+rotate = 35, 162, 49
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_5
+pos = -35679.00000, 0.00000, 33184.00000
+rotate = -179, 67, 52
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_6
+pos = -35716.00000, 0.00000, 34486.00000
+rotate = -174, -109, 156
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_7
+pos = -35731.00000, 0.00000, 35776.00000
+rotate = -158, 156, 74
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_67_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_8
+pos = -35777.00000, 0.00000, 36889.00000
+rotate = -86, 20, 49
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_9
+pos = -34420.00000, 0.00000, 33286.00000
+rotate = 52, -30, 151
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_10
+pos = -34455.00000, 0.00000, 34537.00000
+rotate = 18, -144, 98
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_11
+pos = -34467.00000, 0.00000, 35436.00000
+rotate = -140, -23, 62
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_12
+pos = -34365.00000, 0.00000, 36633.00000
+rotate = 0, -161, -124
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_13
+pos = -33324.00000, 0.00000, 33255.00000
+rotate = 95, -139, 32
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_14
+pos = -33159.00000, 0.00000, 34523.00000
+rotate = -114, -72, 115
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_15
+pos = -33255.00000, 0.00000, 35643.00000
+rotate = 24, -33, 142
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_67_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner7_reward_field_asteroid_16
+pos = -33357.00000, 0.00000, 36911.00000
+rotate = -88, -79, 114
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_1
+pos = -49837.00000, 0.00000, 38032.00000
+rotate = 140, 101, -46
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_2
+pos = -49838.00000, 0.00000, 39473.00000
+rotate = -171, 172, -19
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_3
+pos = -49748.00000, 0.00000, 40526.00000
+rotate = 45, -15, 123
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_4
+pos = -49902.00000, 0.00000, 41773.00000
+rotate = -62, -11, -120
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_5
+pos = -48751.00000, 0.00000, 38055.00000
+rotate = -100, -123, 52
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_6
+pos = -48510.00000, 0.00000, 39356.00000
+rotate = 38, 50, -115
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_7
+pos = -48456.00000, 0.00000, 40498.00000
+rotate = -34, 111, -48
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_8
+pos = -48464.00000, 0.00000, 41971.00000
+rotate = 28, 1, -5
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_9
+pos = -47533.00000, 0.00000, 38245.00000
+rotate = -157, -106, 145
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_10
+pos = -47222.00000, 0.00000, 39238.00000
+rotate = 150, 74, 40
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_11
+pos = -47386.00000, 0.00000, 40584.00000
+rotate = -149, -75, -163
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_68_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_12
+pos = -47440.00000, 0.00000, 41917.00000
+rotate = -68, 132, 117
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_68_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_13
+pos = -46114.00000, 0.00000, 38105.00000
+rotate = 152, -13, -83
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_14
+pos = -46239.00000, 0.00000, 39420.00000
+rotate = -81, 138, 88
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_15
+pos = -46291.00000, 0.00000, 40561.00000
+rotate = -92, -92, -169
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner8_reward_field_asteroid_16
+pos = -46309.00000, 0.00000, 41750.00000
+rotate = 120, -154, 151
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_1
+pos = -43744.00000, 0.00000, 48036.00000
+rotate = -11, 42, 91
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_2
+pos = -43906.00000, 0.00000, 49283.00000
+rotate = -22, 65, -87
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_3
+pos = -43699.00000, 0.00000, 50684.00000
+rotate = 17, -108, 18
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_4
+pos = -43640.00000, 0.00000, 51937.00000
+rotate = -10, 117, 124
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_5
+pos = -42513.00000, 0.00000, 48124.00000
+rotate = -120, -68, -12
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_6
+pos = -42720.00000, 0.00000, 49481.00000
+rotate = -73, -7, 47
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_69_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_7
+pos = -42420.00000, 0.00000, 50577.00000
+rotate = -76, 12, 81
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_medium_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_8
+pos = -42761.00000, 0.00000, 51863.00000
+rotate = -169, 118, 79
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_9
+pos = -41435.00000, 0.00000, 48076.00000
+rotate = -41, -61, 106
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_10
+pos = -41525.00000, 0.00000, 49547.00000
+rotate = 36, -134, -17
+archetype = li_cal_mineast_super_ultra
+loadout = li_cal_berilium_key_li_cal_69_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_11
+pos = -41314.00000, 0.00000, 50561.00000
+rotate = -147, -24, -121
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_12
+pos = -41549.00000, 0.00000, 51871.00000
+rotate = -148, -7, 176
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_13
+pos = -40181.00000, 0.00000, 48301.00000
+rotate = -163, -18, -136
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_4
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_14
+pos = -40284.00000, 0.00000, 49518.00000
+rotate = 67, 86, -169
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_5
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_15
+pos = -40052.00000, 0.00000, 50467.00000
+rotate = -163, -83, 18
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_3
+visit = 128
+
+[Object]
+nickname = li_cal_field_miner9_reward_field_asteroid_16
+pos = -40085.00000, 0.00000, 51980.00000
+rotate = 125, -96, 75
+archetype = li_cal_mineast_super
+loadout = li_cal_berilium_low_loadout_2
+visit = 128
+
+[Zone]
+nickname = Zone_li_cal_neb1_nebula
+pos = 35000.0, 0.0, 40000.0
+rotate = 0.0, 30.0, 0.0
+shape = ELLIPSOID
+size = 33000.0, 12000.0, 22000.0
+music = zone_field_asteroid_rock
+property_flags = 32768
+property_fog_color = 30, 110, 160
+spacedust = asteroiddust
+spacedust_maxparticles = 60
+
+
+[Zone]
+nickname = Zone_li_cal_neb2_nebula
+pos = -35000.0, 0.0, 43000.0
+rotate = 0.0, -30.0, 0.0
+shape = ELLIPSOID
+size = 25000.0, 12000.0, 20000.0
+music = zone_field_asteroid_rock
+property_flags = 32768
+property_fog_color = 30, 110, 160
+spacedust = asteroiddust
+spacedust_maxparticles = 60
+
+
+[Zone]
+nickname = Zone_li_cal_neb3_nebula
+pos = -55000.0, 0.0, -15000.0
+rotate = 0.0, -20.0, 0.0
+shape = ELLIPSOID
+size = 11000.0, 8000.0, 14000.0
+music = zone_field_asteroid_rock
+property_flags = 32768
+property_fog_color = 30, 110, 160
+spacedust = asteroiddust
+spacedust_maxparticles = 60
+
+
+[Zone]
+nickname = Zone_li_cal_neb4_nebula
+pos = 57000.0, 0.0, -32000.0
+rotate = 0.0, 45.0, 0.0
+shape = ELLIPSOID
+size = 12000.0, 7000.0, 15000.0
+music = zone_field_asteroid_rock
+property_flags = 32768
+property_fog_color = 30, 110, 160
+spacedust = asteroiddust
+spacedust_maxparticles = 60
+
+
+[Zone]
+nickname = Zone_li_cal_neb5_nebula
+pos = 10000.0, 0.0, -60000.0
+rotate = 0.0, 0.0, 0.0
+shape = ELLIPSOID
+size = 14000.0, 10000.0, 12000.0
+music = zone_nebula_crow
+property_flags = 32768
+property_fog_color = 30, 110, 160
+spacedust = radioactivedust_blue
+spacedust_maxparticles = 60
+
+
+[Zone]
+nickname = Zone_li_cal_ast1_asteroids
+pos = 35000.0, 0.0, 40000.0
+rotate = 0.0, 30.0, 0.0
+shape = ELLIPSOID
+size = 31000.0, 10000.0, 20000.0
+property_flags = 66
+
+
+[Zone]
+nickname = Zone_li_cal_ast2_asteroids
+pos = -35000.0, 0.0, 43000.0
+rotate = 0.0, -30.0, 0.0
+shape = ELLIPSOID
+size = 23000.0, 10000.0, 17000.0
+property_flags = 66
+
+
+[Zone]
+nickname = Zone_li_cal_ast3_asteroids
+pos = -55000.0, 0.0, -15000.0
+rotate = 0.0, -20.0, 0.0
+shape = ELLIPSOID
+size = 10000.0, 7000.0, 12500.0
+property_flags = 66
+
+
+[Zone]
+nickname = Zone_li_cal_pocket1_asteroids
+pos = 10000.0, 0.0, -60000.0
+rotate = 0.0, 0.0, 0.0
+shape = ELLIPSOID
+size = 8000.0, 8000.0, 8000.0
+property_flags = 66
+spacedust = radioactivedust_blue
+spacedust_maxparticles = 200
+
+
+[Zone]
+nickname = Zone_li_cal_sun_1_llight_cloud
+size = 600000, 0, 600000
+position = 0, 0, 0
+shape = RING
+
+[Zone]
+nickname = Zone_li_cal_sun_1_drag
+pos = 0.0, 0.0, 0.0
+shape = SPHERE
+size = 10500
+interference = 0.001
+sort = 99.5
+drag_modifier = 5
+
+
+[Zone]
+nickname = Zone_li_cal_sun_1_death
+pos = 0.0, 0.0, 0.0
+shape = SPHERE
+size = 10000
+damage = 200000000
+
+
+[Zone]
+nickname = Zone_li_cal_61_ast_ast1_exclusion
+pos = 35000.0, 0.0, 48000.0
+shape = SPHERE
+size = 3000
+
+
+[Zone]
+nickname = Zone_li_cal_61_nebula_exclusion
+pos = 35000.0, 0.0, 48000.0
+shape = SPHERE
+size = 3000
+edge_fraction = 0.2
+
+
+[Zone]
+nickname = Zone_li_cal_62_ast_ast1_exclusion
+pos = 35000.0, 0.0, 31000.0
+shape = SPHERE
+size = 3000
+
+
+[Zone]
+nickname = Zone_li_cal_62_nebula_exclusion
+pos = 35000.0, 0.0, 31000.0
+shape = SPHERE
+size = 3000
+edge_fraction = 0.2
+
+
+[Zone]
+nickname = Zone_li_cal_63_ast_ast1_exclusion
+pos = 20000.0, 0.0, 36000.0
+shape = SPHERE
+size = 3000
+
+
+[Zone]
+nickname = Zone_li_cal_63_nebula_exclusion
+pos = 20000.0, 0.0, 36000.0
+shape = SPHERE
+size = 3000
+edge_fraction = 0.2
+
+
+[Zone]
+nickname = Zone_li_cal_64_ast_ast1_exclusion
+pos = 50000.0, 0.0, 43000.0
+shape = SPHERE
+size = 3000
+
+
+[Zone]
+nickname = Zone_li_cal_64_nebula_exclusion
+pos = 50000.0, 0.0, 43000.0
+shape = SPHERE
+size = 3000
+edge_fraction = 0.2
+
+
+[Zone]
+nickname = Zone_li_cal_65_ast_ast1_exclusion
+pos = 50000.0, 0.0, 28000.0
+shape = SPHERE
+size = 3000
+
+
+[Zone]
+nickname = Zone_li_cal_65_nebula_exclusion
+pos = 50000.0, 0.0, 28000.0
+shape = SPHERE
+size = 3000
+edge_fraction = 0.2
+
+
+[Zone]
+nickname = Zone_li_cal_66_ast_ast2_exclusion
+pos = -20000.0, 0.0, 47000.0
+shape = SPHERE
+size = 3000
+
+
+[Zone]
+nickname = Zone_li_cal_66_nebula_exclusion
+pos = -20000.0, 0.0, 47000.0
+shape = SPHERE
+size = 3000
+edge_fraction = 0.2
+
+
+[Zone]
+nickname = Zone_li_cal_67_ast_ast2_exclusion
+pos = -35000.0, 0.0, 35000.0
+shape = SPHERE
+size = 3000
+
+
+[Zone]
+nickname = Zone_li_cal_67_nebula_exclusion
+pos = -35000.0, 0.0, 35000.0
+shape = SPHERE
+size = 3000
+edge_fraction = 0.2
+
+
+[Zone]
+nickname = Zone_li_cal_68_ast_ast2_exclusion
+pos = -48000.0, 0.0, 40000.0
+shape = SPHERE
+size = 3000
+
+
+[Zone]
+nickname = Zone_li_cal_68_nebula_exclusion
+pos = -48000.0, 0.0, 40000.0
+shape = SPHERE
+size = 3000
+edge_fraction = 0.2
+
+
+[Zone]
+nickname = Zone_li_cal_69_ast_ast2_exclusion
+pos = -42000.0, 0.0, 50000.0
+shape = SPHERE
+size = 3000
+
+
+[Zone]
+nickname = Zone_li_cal_69_nebula_exclusion
+pos = -42000.0, 0.0, 50000.0
+shape = SPHERE
+size = 3000
+edge_fraction = 0.2
+
+
+[Zone]
+nickname = Zone_li_cal_jg_to_sig13_pop_defence
+pos = 76000.0, 0.0, -5000.0
+shape = SPHERE
+size = 4000
+sort = 9
+toughness = 10
+density = 2
+repop_time = 12
+max_battle_size = 3
+relief_time = 20
+
+encounter = main_defend, 5, 1.00000
+faction = li_grp, 1.00000
+
+encounter = tr_grp_li_transport, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+[Zone]
+nickname = Zone_li_cal_jg_to_sig22_pop_defence
+pos = -65000.0, 0.0, 15000.0
+shape = SPHERE
+size = 4000
+sort = 9
+toughness = 10
+density = 2
+repop_time = 12
+max_battle_size = 3
+relief_time = 20
+
+encounter = main_defend, 5, 1.00000
+faction = li_grp, 1.00000
+
+encounter = tr_grp_li_transport, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+[Zone]
+nickname = Zone_li_cal_01_pop_defence
+pos = -12741.0, 0.0, -30574.0
+shape = SPHERE
+size = 5000
+sort = 9
+toughness = 10
+density = 12
+repop_time = 10
+max_battle_size = 8
+pop_type = base_cluster_law
+relief_time = 10
+density_restriction = 1, unlawfuls
+
+encounter = main_defend, 5, 0.80000
+faction = li_grp, 1.00000
+
+encounter = li_grp_main_cruiser, 5, 0.20000
+faction = li_grp, 1.00000
+
+encounter = tr_grp_li_transport, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+encounter = corp_lifter, 5, 1.00000
+faction = tr_grp_li, 1.00000
+
+[Zone]
+nickname = Zone_li_cal_02_pop_defence
+pos = -33000.0, 0.0, 3000.0
+shape = SPHERE
+size = 5000
+sort = 9
+toughness = 10
+density = 6
+repop_time = 6
+max_battle_size = 8
+pop_type = rh_grp, base_cluster_law
+relief_time = 10
+density_restriction = 1, unlawfuls
+
+encounter = main_defend, 5, 0.80000
+faction = li_grp, 1.00000
+
+encounter = li_grp_main_cruiser, 5, 0.20000
+faction = li_grp, 1.00000
+
+encounter = tr_grp_li_transport, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+[Zone]
+nickname = Zone_li_cal_03_ast_ast2_exclusion
+pos = -25000.0, 0.0, 40000.0
+shape = SPHERE
+size = 3000
+
+
+[Zone]
+nickname = Zone_li_cal_03_nebula_exclusion
+pos = -25000.0, 0.0, 40000.0
+shape = SPHERE
+size = 3000
+edge_fraction = 0.2
+
+
+[Zone]
+nickname = Zone_li_cal_03_pop_defence
+pos = -25000.0, 0.0, 40000.0
+shape = SPHERE
+size = 5000
+sort = 9
+toughness = 10
+density = 6
+repop_time = 6
+max_battle_size = 8
+pop_type = rh_grp, base_cluster_law
+relief_time = 10
+density_restriction = 1, unlawfuls
+
+encounter = main_defend, 5, 0.80000
+faction = li_grp, 1.00000
+
+encounter = li_grp_main_cruiser, 5, 0.20000
+faction = li_grp, 1.00000
+
+encounter = tr_grp_li_transport, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+[Zone]
+nickname = Zone_li_cal_04_pop_defence
+pos = 45000.0, 0.0, 5000.0
+shape = SPHERE
+size = 5000
+sort = 9
+toughness = 10
+density = 6
+repop_time = 6
+max_battle_size = 8
+pop_type = rh_grp, base_cluster_law
+relief_time = 10
+density_restriction = 1, unlawfuls
+
+encounter = main_defend, 5, 0.80000
+faction = li_grp, 1.00000
+
+encounter = li_grp_main_cruiser, 5, 0.20000
+faction = li_grp, 1.00000
+
+encounter = tr_grp_li_transport, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+[Zone]
+nickname = Zone_li_cal_05_pop_defence
+pos = 33000.0, 0.0, -22000.0
+shape = SPHERE
+size = 5000
+sort = 9
+toughness = 10
+density = 6
+repop_time = 6
+max_battle_size = 8
+pop_type = rh_grp, base_cluster_law
+relief_time = 10
+density_restriction = 1, unlawfuls
+
+encounter = main_defend, 5, 0.80000
+faction = li_grp, 1.00000
+
+encounter = li_grp_main_cruiser, 5, 0.20000
+faction = li_grp, 1.00000
+
+encounter = tr_grp_li_transport, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+encounter = corp_lifter, 5, 1.00000
+faction = tr_grp_li, 1.00000
+
+[Zone]
+nickname = Zone_li_cal_06_ast_ast3_exclusion
+pos = -55000.0, 0.0, -15000.0
+shape = SPHERE
+size = 3000
+
+
+[Zone]
+nickname = Zone_li_cal_06_nebula_exclusion
+pos = -55000.0, 0.0, -15000.0
+shape = SPHERE
+size = 3000
+edge_fraction = 0.2
+
+
+[Zone]
+nickname = Zone_li_cal_06_pop_defence
+pos = -55000.0, 0.0, -15000.0
+shape = SPHERE
+size = 5000
+sort = 9
+toughness = 10
+density = 6
+repop_time = 6
+max_battle_size = 8
+pop_type = rh_grp, base_cluster_law
+relief_time = 10
+density_restriction = 1, unlawfuls
+
+encounter = main_defend, 5, 0.80000
+faction = hack_grp, 1.00000
+
+[Zone]
+nickname = Zone_li_cal_07_nebula_exclusion
+pos = 57000.0, 0.0, -32000.0
+shape = SPHERE
+size = 3000
+edge_fraction = 0.2
+
+
+[Zone]
+nickname = Zone_li_cal_07_pop_defence
+pos = 57000.0, 0.0, -32000.0
+shape = SPHERE
+size = 5000
+sort = 9
+toughness = 10
+density = 6
+repop_time = 6
+max_battle_size = 8
+pop_type = rh_grp, base_cluster_law
+relief_time = 10
+density_restriction = 1, unlawfuls
+
+encounter = main_defend, 5, 0.80000
+faction = pi_grp_li, 1.00000
+
+[Zone]
+nickname = Zone_li_cal_ruins_1_ast_pocket1_exclusion
+pos = 10000.0, 0.0, -60000.0
+shape = SPHERE
+size = 4000
+
+
+[Zone]
+nickname = Zone_li_cal_ruins_1_nebula_exclusion
+pos = 10000.0, 0.0, -60000.0
+shape = SPHERE
+size = 2000
+edge_fraction = 0.2
+
+
+[Zone]
+nickname = Zone_li_cal_planet_1_drag
+pos = -12741.0, 0.0, -35874.0
+shape = SPHERE
+size = 3300
+interference = 0.001
+sort = 99.5
+spacedust = atmosphere_gray
+spacedust_maxparticles = 500
+drag_modifier = 3
+
+
+[Zone]
+nickname = Zone_li_cal_planet_1_death
+pos = -12741.0, 0.0, -35874.0
+shape = SPHERE
+size = 3150
+damage = 200000000
+
+
+[Zone]
+nickname = Zone_li_cal_planet_2_drag
+pos = -8516.0, 0.0, -28461.0
+shape = SPHERE
+size = 1300
+interference = 0.001
+sort = 99.5
+spacedust = atmosphere_gray
+spacedust_maxparticles = 500
+drag_modifier = 3
+
+
+[Zone]
+nickname = Zone_li_cal_planet_2_death
+pos = -8516.0, 0.0, -28461.0
+shape = SPHERE
+size = 1150
+damage = 200000000
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_A01
+ids_name = 238151
+ids_info = 238150
+pos = -36000, 0, 3000
+rotate = 0, 114, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+next_ring = LI_CAL_F_Trade_Lane_Ring_A02
+tradelane_space_name = 68605
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_A02
+ids_name = 238151
+ids_info = 238150
+pos = -42625, 0, 6000
+rotate = 0, 114, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_A01
+next_ring = LI_CAL_F_Trade_Lane_Ring_A03
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_A03
+ids_name = 238151
+ids_info = 238150
+pos = -49250, 0, 9000
+rotate = 0, 114, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_A02
+next_ring = LI_CAL_F_Trade_Lane_Ring_A04
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_A04
+ids_name = 238151
+ids_info = 238150
+pos = -55875, 0, 12000
+rotate = 0, 114, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_A03
+next_ring = LI_CAL_F_Trade_Lane_Ring_A05
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_A05
+ids_name = 238151
+ids_info = 238150
+pos = -62500, 0, 15000
+rotate = 0, 114, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_A04
+tradelane_space_name = 70030
+
+
+[zone]
+nickname = Zone_LI_CAL_tlr_A
+pos = -49250, 0, 9000
+rotate = 0, 114, 0
+shape = BOX
+size = 2500, 2500, 31590
+lane_id = 26
+tradelane_down = 5
+sort = 6
+toughness = 1
+density = 6
+repop_time = 15
+max_battle_size = 4
+pop_type = major_tradelane
+relief_time = 15
+
+encounter = tr_grp_li_transport_tlr, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade_tlr, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade_tlr, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_B01
+ids_name = 238151
+ids_info = 238150
+pos = -33000, 0, 0
+rotate = 0, -35, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+next_ring = LI_CAL_F_Trade_Lane_Ring_B02
+tradelane_space_name = 68605
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_B02
+ids_name = 238151
+ids_info = 238150
+pos = -28948, 0, -5715
+rotate = 0, -35, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_B01
+next_ring = LI_CAL_F_Trade_Lane_Ring_B03
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_B03
+ids_name = 238151
+ids_info = 238150
+pos = -24896, 0, -11430
+rotate = 0, -35, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_B02
+next_ring = LI_CAL_F_Trade_Lane_Ring_B04
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_B04
+ids_name = 238151
+ids_info = 238150
+pos = -20845, 0, -17144
+rotate = 0, -35, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_B03
+next_ring = LI_CAL_F_Trade_Lane_Ring_B05
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_B05
+ids_name = 238151
+ids_info = 238150
+pos = -16793, 0, -22859
+rotate = 0, -35, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_B04
+next_ring = LI_CAL_F_Trade_Lane_Ring_B06
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_B06
+ids_name = 238151
+ids_info = 238150
+pos = -12741, 0, -28574
+rotate = 0, -35, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_B05
+tradelane_space_name = 68631
+
+
+[zone]
+nickname = Zone_LI_CAL_tlr_B
+pos = -22871, 0, -14287
+rotate = 0, -35, 0
+shape = BOX
+size = 2500, 2500, 37527
+lane_id = 26
+tradelane_down = 5
+sort = 6
+toughness = 1
+density = 6
+repop_time = 15
+max_battle_size = 4
+pop_type = major_tradelane
+relief_time = 15
+
+encounter = tr_grp_li_transport_tlr, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade_tlr, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade_tlr, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_C01
+ids_name = 238151
+ids_info = 238150
+pos = -33000, 0, 6000
+rotate = 0, -166, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+next_ring = LI_CAL_F_Trade_Lane_Ring_C02
+tradelane_space_name = 68605
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_C02
+ids_name = 238151
+ids_info = 238150
+pos = -31000, 0, 14000
+rotate = 0, -166, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_C01
+next_ring = LI_CAL_F_Trade_Lane_Ring_C03
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_C03
+ids_name = 238151
+ids_info = 238150
+pos = -29000, 0, 22000
+rotate = 0, -166, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_C02
+next_ring = LI_CAL_F_Trade_Lane_Ring_C04
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_C04
+ids_name = 238151
+ids_info = 238150
+pos = -27000, 0, 30000
+rotate = 0, -166, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_C03
+next_ring = LI_CAL_F_Trade_Lane_Ring_C05
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_C05
+ids_name = 238151
+ids_info = 238150
+pos = -25000, 0, 38000
+rotate = 0, -166, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_C04
+tradelane_space_name = 68608
+
+
+[zone]
+nickname = Zone_LI_CAL_tlr_C
+pos = -29000, 0, 22000
+rotate = 0, -166, 0
+shape = BOX
+size = 2500, 2500, 35485
+lane_id = 26
+tradelane_down = 5
+sort = 6
+toughness = 1
+density = 6
+repop_time = 15
+max_battle_size = 4
+pop_type = major_tradelane
+relief_time = 15
+
+encounter = tr_grp_li_transport_tlr, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade_tlr, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade_tlr, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_D01
+ids_name = 238151
+ids_info = 238150
+pos = -23000, 0, 40000
+rotate = 0, -92, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+next_ring = LI_CAL_F_Trade_Lane_Ring_D02
+tradelane_space_name = 68608
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_D02
+ids_name = 238151
+ids_info = 238150
+pos = -15143, 0, 40286
+rotate = 0, -92, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_D01
+next_ring = LI_CAL_F_Trade_Lane_Ring_D03
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_D03
+ids_name = 238151
+ids_info = 238150
+pos = -7286, 0, 40571
+rotate = 0, -92, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_D02
+next_ring = LI_CAL_F_Trade_Lane_Ring_D04
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_D04
+ids_name = 238151
+ids_info = 238150
+pos = 571, 0, 40857
+rotate = 0, -92, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_D03
+next_ring = LI_CAL_F_Trade_Lane_Ring_D05
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_D05
+ids_name = 238151
+ids_info = 238150
+pos = 8429, 0, 41143
+rotate = 0, -92, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_D04
+next_ring = LI_CAL_F_Trade_Lane_Ring_D06
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_D06
+ids_name = 238151
+ids_info = 238150
+pos = 16286, 0, 41429
+rotate = 0, -92, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_D05
+next_ring = LI_CAL_F_Trade_Lane_Ring_D07
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_D07
+ids_name = 238151
+ids_info = 238150
+pos = 24143, 0, 41714
+rotate = 0, -92, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_D06
+next_ring = LI_CAL_F_Trade_Lane_Ring_D08
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_D08
+ids_name = 238151
+ids_info = 238150
+pos = 32000, 0, 42000
+rotate = 0, -92, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_D07
+tradelane_space_name = 68600
+
+
+[zone]
+nickname = Zone_LI_CAL_tlr_D
+pos = 4500, 0, 41000
+rotate = 0, -92, 0
+shape = BOX
+size = 2500, 2500, 57536
+lane_id = 26
+tradelane_down = 5
+sort = 6
+toughness = 1
+density = 6
+repop_time = 15
+max_battle_size = 4
+pop_type = major_tradelane
+relief_time = 15
+
+encounter = tr_grp_li_transport_tlr, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade_tlr, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade_tlr, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_E01
+ids_name = 238151
+ids_info = 238150
+pos = 30000, 0, -22000
+rotate = 0, 76, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+next_ring = LI_CAL_F_Trade_Lane_Ring_E02
+tradelane_space_name = 68614
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_E02
+ids_name = 238151
+ids_info = 238150
+pos = 22052, 0, -23915
+rotate = 0, 76, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_E01
+next_ring = LI_CAL_F_Trade_Lane_Ring_E03
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_E03
+ids_name = 238151
+ids_info = 238150
+pos = 14104, 0, -25830
+rotate = 0, 76, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_E02
+next_ring = LI_CAL_F_Trade_Lane_Ring_E04
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_E04
+ids_name = 238151
+ids_info = 238150
+pos = 6155, 0, -27744
+rotate = 0, 76, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_E03
+next_ring = LI_CAL_F_Trade_Lane_Ring_E05
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_E05
+ids_name = 238151
+ids_info = 238150
+pos = -1793, 0, -29659
+rotate = 0, 76, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_E04
+next_ring = LI_CAL_F_Trade_Lane_Ring_E06
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_E06
+ids_name = 238151
+ids_info = 238150
+pos = -9741, 0, -31574
+rotate = 0, 76, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_E05
+tradelane_space_name = 68631
+
+
+[zone]
+nickname = Zone_LI_CAL_tlr_E
+pos = 10130, 0, -26787
+rotate = 0, 76, 0
+shape = BOX
+size = 2500, 2500, 43378
+lane_id = 26
+tradelane_down = 5
+sort = 6
+toughness = 1
+density = 6
+repop_time = 15
+max_battle_size = 4
+pop_type = major_tradelane
+relief_time = 15
+
+encounter = tr_grp_li_transport_tlr, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade_tlr, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade_tlr, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_F01
+ids_name = 238151
+ids_info = 238150
+pos = 33000, 0, -19000
+rotate = 0, -150, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+next_ring = LI_CAL_F_Trade_Lane_Ring_F02
+tradelane_space_name = 68614
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_F02
+ids_name = 238151
+ids_info = 238150
+pos = 37000, 0, -12000
+rotate = 0, -150, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_F01
+next_ring = LI_CAL_F_Trade_Lane_Ring_F03
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_F03
+ids_name = 238151
+ids_info = 238150
+pos = 41000, 0, -5000
+rotate = 0, -150, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_F02
+next_ring = LI_CAL_F_Trade_Lane_Ring_F04
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_F04
+ids_name = 238151
+ids_info = 238150
+pos = 45000, 0, 2000
+rotate = 0, -150, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_F03
+tradelane_space_name = 68611
+
+
+[zone]
+nickname = Zone_LI_CAL_tlr_F
+pos = 39000, 0, -8500
+rotate = 0, -150, 0
+shape = BOX
+size = 2500, 2500, 26687
+lane_id = 26
+tradelane_down = 5
+sort = 6
+toughness = 1
+density = 6
+repop_time = 15
+max_battle_size = 4
+pop_type = major_tradelane
+relief_time = 15
+
+encounter = tr_grp_li_transport_tlr, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade_tlr, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade_tlr, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_G01
+ids_name = 238151
+ids_info = 238150
+pos = 45000, 0, 8000
+rotate = 0, 160, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+next_ring = LI_CAL_F_Trade_Lane_Ring_G02
+tradelane_space_name = 68611
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_G02
+ids_name = 238151
+ids_info = 238150
+pos = 42600, 0, 14600
+rotate = 0, 160, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_G01
+next_ring = LI_CAL_F_Trade_Lane_Ring_G03
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_G03
+ids_name = 238151
+ids_info = 238150
+pos = 40200, 0, 21200
+rotate = 0, 160, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_G02
+next_ring = LI_CAL_F_Trade_Lane_Ring_G04
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_G04
+ids_name = 238151
+ids_info = 238150
+pos = 37800, 0, 27800
+rotate = 0, 160, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_G03
+next_ring = LI_CAL_F_Trade_Lane_Ring_G05
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_G05
+ids_name = 238151
+ids_info = 238150
+pos = 35400, 0, 34400
+rotate = 0, 160, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_G04
+next_ring = LI_CAL_F_Trade_Lane_Ring_G06
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_G06
+ids_name = 238151
+ids_info = 238150
+pos = 33000, 0, 41000
+rotate = 0, 160, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_G05
+tradelane_space_name = 68600
+
+
+[zone]
+nickname = Zone_LI_CAL_tlr_G
+pos = 39000, 0, 24500
+rotate = 0, 160, 0
+shape = BOX
+size = 2500, 2500, 37614
+lane_id = 26
+tradelane_down = 5
+sort = 6
+toughness = 1
+density = 6
+repop_time = 15
+max_battle_size = 4
+pop_type = major_tradelane
+relief_time = 15
+
+encounter = tr_grp_li_transport_tlr, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade_tlr, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade_tlr, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_H01
+ids_name = 238151
+ids_info = 238150
+pos = 48000, 0, 5000
+rotate = 0, -69, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+next_ring = LI_CAL_F_Trade_Lane_Ring_H02
+tradelane_space_name = 68611
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_H02
+ids_name = 238151
+ids_info = 238150
+pos = 56500, 0, 1667
+rotate = 0, -69, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_H01
+next_ring = LI_CAL_F_Trade_Lane_Ring_H03
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_H03
+ids_name = 238151
+ids_info = 238150
+pos = 65000, 0, -1667
+rotate = 0, -69, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_H02
+next_ring = LI_CAL_F_Trade_Lane_Ring_H04
+
+
+[Object]
+nickname = LI_CAL_F_Trade_Lane_Ring_H04
+ids_name = 238151
+ids_info = 238150
+pos = 73500, 0, -5000
+rotate = 0, -69, 0
+archetype = Trade_Lane_Ring
+behavior = NOTHING
+reputation = li_grp
+loadout = trade_lane_ring_main
+pilot = pilot_solar_hard
+prev_ring = LI_CAL_F_Trade_Lane_Ring_H03
+tradelane_space_name = 70029
+
+
+[zone]
+nickname = Zone_LI_CAL_tlr_H
+pos = 60750, 0, 0
+rotate = 0, -69, 0
+shape = BOX
+size = 2500, 2500, 29891
+lane_id = 26
+tradelane_down = 5
+sort = 6
+toughness = 1
+density = 6
+repop_time = 15
+max_battle_size = 4
+pop_type = major_tradelane
+relief_time = 15
+
+encounter = tr_grp_li_transport_tlr, 5, 0.5
+faction = tr_grp_li, 1.00000
+encounter = main_trade_tlr, 5, 0.7
+faction = li_grp, 0.50000
+faction = lc_grp, 0.50000
+encounter = bh_trade_tlr, 5, 0.5
+faction = bh_grp_li, 1.00000
+
+[Zone]
+nickname = Zone_li_cal_path_police1_1
+pos = -49000, 0, 9000
+rotate = 90, 69, 180
+shape = CYLINDER
+size = 750, 34176
+usage = patrol
+path_label = police1, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = lane_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_police, 1, 0.330000
+faction = li_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter1_1
+pos = -31500, 0, -2000
+rotate = -90, -17, 0
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter1, 1
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter1_2
+pos = -49000, 0, -1000
+rotate = 90, 72, 180
+shape = CYLINDER
+size = 750, 39850
+usage = patrol
+path_label = bounty_hunter1, 2
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter1_3
+pos = -66500, 0, 10000
+rotate = 90, -17, 180
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter1, 3
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate1_1
+pos = -48813, 0, -4500
+rotate = 90, -31, 180
+shape = CYLINDER
+size = 750, 24375
+usage = patrol
+path_label = pirate1, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate1_2
+pos = -45938, 0, 7500
+rotate = 90, 66, 180
+shape = CYLINDER
+size = 750, 7273
+usage = patrol
+path_label = pirate1, 2
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate1_3
+pos = -52125, 0, -3000
+rotate = -90, 13, 0
+shape = CYLINDER
+size = 750, 24679
+usage = patrol
+path_label = pirate1, 3
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_police2_1
+pos = -22871, 0, -14787
+rotate = -90, -30, 0
+shape = CYLINDER
+size = 750, 40938
+usage = patrol
+path_label = police2, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = lane_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_police, 1, 0.330000
+faction = li_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter2_1
+pos = -38000, 0, 4500
+rotate = 90, 73, 180
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter2, 1
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter2_2
+pos = -32871, 0, -14787
+rotate = -90, -26, 0
+shape = CYLINDER
+size = 750, 46247
+usage = patrol
+path_label = bounty_hunter2, 2
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter2_3
+pos = -17741, 0, -34074
+rotate = 90, -73, 180
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter2, 3
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate2_1
+pos = -37923, 0, -16072
+rotate = -90, -86, 0
+shape = CYLINDER
+size = 750, 34222
+usage = patrol
+path_label = pirate2, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate2_2
+pos = -18819, 0, -20002
+rotate = -90, -35, 0
+shape = CYLINDER
+size = 750, 7006
+usage = patrol
+path_label = pirate2, 2
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate2_3
+pos = -35897, 0, -18930
+rotate = 90, 78, 180
+shape = CYLINDER
+size = 750, 39007
+usage = patrol
+path_label = pirate2, 3
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_police3_1
+pos = -29000, 0, 21500
+rotate = 90, -12, 180
+shape = CYLINDER
+size = 750, 37855
+usage = patrol
+path_label = police3, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = lane_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_police, 1, 0.330000
+faction = li_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter3_1
+pos = -38000, 0, 4500
+rotate = 90, 73, 180
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter3, 1
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter3_2
+pos = -39000, 0, 21500
+rotate = 90, -14, 180
+shape = CYLINDER
+size = 750, 32016
+usage = patrol
+path_label = bounty_hunter3, 2
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter3_3
+pos = -30000, 0, 38500
+rotate = 90, -73, 180
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter3, 3
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_police4_1
+pos = 4000, 0, 41000
+rotate = 90, -88, 180
+shape = CYLINDER
+size = 750, 58034
+usage = patrol
+path_label = police4, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = lane_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_police, 1, 0.330000
+faction = li_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter4_1
+pos = -23500, 0, 35000
+rotate = -90, -17, 0
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter4, 1
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter4_2
+pos = 4000, 0, 31000
+rotate = 90, -88, 180
+shape = CYLINDER
+size = 750, 52038
+usage = patrol
+path_label = bounty_hunter4, 2
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter4_3
+pos = 31500, 0, 37000
+rotate = 90, -17, 180
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter4, 3
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate3_1
+pos = 32715, 0, 4572
+rotate = 90, 34, 180
+shape = CYLINDER
+size = 750, 87801
+usage = patrol
+path_label = pirate3, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate3_2
+pos = 12358, 0, 41286
+rotate = 90, -88, 180
+shape = CYLINDER
+size = 750, 7862
+usage = patrol
+path_label = pirate3, 2
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate3_3
+pos = 36643, 0, 4715
+rotate = -90, -29, 0
+shape = CYLINDER
+size = 750, 83961
+usage = patrol
+path_label = pirate3, 3
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_police5_1
+pos = 10130, 0, -27287
+rotate = -90, 77, 0
+shape = CYLINDER
+size = 750, 46947
+usage = patrol
+path_label = police5, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = lane_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_police, 1, 0.330000
+faction = li_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter5_1
+pos = 34500, 0, -27000
+rotate = -90, -17, 0
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter5, 1
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter5_2
+pos = 10130, 0, -37287
+rotate = -90, 78, 0
+shape = CYLINDER
+size = 750, 52810
+usage = patrol
+path_label = bounty_hunter5, 2
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter5_3
+pos = -14241, 0, -37574
+rotate = 90, -17, 180
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter5, 3
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate4_1
+pos = 27604, 0, -30830
+rotate = 90, 88, 180
+shape = CYLINDER
+size = 750, 58840
+usage = patrol
+path_label = pirate4, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate4_2
+pos = -5767, 0, -30617
+rotate = -90, 76, 0
+shape = CYLINDER
+size = 750, 8175
+usage = patrol
+path_label = pirate4, 2
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate4_3
+pos = 23630, 0, -31787
+rotate = -90, -90, 0
+shape = CYLINDER
+size = 750, 66742
+usage = patrol
+path_label = pirate4, 3
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_police6_1
+pos = 39000, 0, -8500
+rotate = 90, -24, 180
+shape = CYLINDER
+size = 750, 29547
+usage = patrol
+path_label = police6, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = lane_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_police, 1, 0.330000
+faction = li_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter6_1
+pos = 38000, 0, -20500
+rotate = 90, -73, 180
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter6, 1
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter6_2
+pos = 49000, 0, -8500
+rotate = 90, -30, 180
+shape = CYLINDER
+size = 750, 24187
+usage = patrol
+path_label = bounty_hunter6, 2
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter6_3
+pos = 50000, 0, 3500
+rotate = 90, 73, 180
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter6, 3
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate5_1
+pos = 47000, 0, -22000
+rotate = 90, 45, 180
+shape = CYLINDER
+size = 750, 28284
+usage = patrol
+path_label = pirate5, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate5_2
+pos = 39000, 0, -8500
+rotate = 90, -30, 180
+shape = CYLINDER
+size = 750, 8062
+usage = patrol
+path_label = pirate5, 2
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate5_3
+pos = 49000, 0, -18500
+rotate = -90, -31, 0
+shape = CYLINDER
+size = 750, 31385
+usage = patrol
+path_label = pirate5, 3
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_police7_1
+pos = 39000, 0, 23500
+rotate = 90, 18, 180
+shape = CYLINDER
+size = 750, 38897
+usage = patrol
+path_label = police7, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = lane_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_police, 1, 0.330000
+faction = li_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter7_1
+pos = 40000, 0, 6500
+rotate = 90, 73, 180
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter7, 1
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter7_2
+pos = 29000, 0, 23500
+rotate = 90, 21, 180
+shape = CYLINDER
+size = 750, 33242
+usage = patrol
+path_label = bounty_hunter7, 2
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter7_3
+pos = 28000, 0, 40500
+rotate = 90, -73, 180
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter7, 3
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_police8_1
+pos = 60500, 0, 0
+rotate = -90, -72, 0
+shape = CYLINDER
+size = 750, 32573
+usage = patrol
+path_label = police8, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = lane_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_police, 1, 0.330000
+faction = li_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter8_1
+pos = 46500, 0, 0
+rotate = -90, -17, 0
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter8, 1
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter8_2
+pos = 60500, 0, -10000
+rotate = -90, -68, 0
+shape = CYLINDER
+size = 750, 26926
+usage = patrol
+path_label = bounty_hunter8, 2
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_bounty_hunter8_3
+pos = 74500, 0, -10000
+rotate = 90, -17, 180
+shape = CYLINDER
+size = 750, 10440
+usage = patrol
+path_label = bounty_hunter8, 3
+toughness = 4
+density = 3
+repop_time = 90
+max_battle_size = 4
+pop_type = field_patrol
+relief_time = 30
+usage = patrol
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = bh_patrol, 1, 0.330000
+faction = bh_grp_li, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate6_1
+pos = 56750, 0, -15167
+rotate = 90, 1, 180
+shape = CYLINDER
+size = 750, 33671
+usage = patrol
+path_label = pirate6, 1
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate6_2
+pos = 60750, 0, 0
+rotate = -90, -69, 0
+shape = CYLINDER
+size = 750, 9130
+usage = patrol
+path_label = pirate6, 2
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_path_pirate6_3
+pos = 61000, 0, -16834
+rotate = -90, 15, 0
+shape = CYLINDER
+size = 750, 31370
+usage = patrol
+path_label = pirate6, 3
+toughness = 1
+density = 1
+repop_time = 90
+max_battle_size = 3
+pop_type = attack_patrol
+relief_time = 30
+attack_ids = 10
+tradelane_attack = 10
+mission_eligible = true
+density_restriction = 1, patroller
+density_restriction = 1, police_patroller
+density_restriction = 1, pirate_patroller
+density_restriction = 4, lawfuls
+density_restriction = 4, unlawfuls
+encounter = patrol_tlr, 1, 0.330000
+faction = hack_grp, 1.000000
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_01
+pos = 16000.0, 0.0, 17000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_02
+pos = 20000.0, 0.0, 50000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_03
+pos = -15000.0, 0.0, 5000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_04
+pos = -15000.0, 0.0, -10000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_05
+pos = 55000.0, 0.0, -15000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_06
+pos = 70000.0, 0.0, 10000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_07
+pos = -60000.0, 0.0, 2000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_08
+pos = -50000.0, 0.0, 18000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_09
+pos = -30000.0, 0.0, 51000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_10
+pos = -46000.0, 0.0, -44000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_11
+pos = -34000.0, 0.0, -44000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_12
+pos = -40000.0, 0.0, -50000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_13
+pos = -40000.0, 0.0, -38000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_14
+pos = -9000.0, 0.0, 25000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_15
+pos = 3000.0, 0.0, 25000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_16
+pos = -3000.0, 0.0, 19000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_17
+pos = -3000.0, 0.0, 31000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_18
+pos = 16000.0, 0.0, -5000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_19
+pos = 28000.0, 0.0, -5000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_20
+pos = 22000.0, 0.0, -11000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_21
+pos = 22000.0, 0.0, 1000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_22
+pos = 26000.0, 0.0, -45000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_23
+pos = 38000.0, 0.0, -45000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_24
+pos = 32000.0, 0.0, -51000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open
+
+[Zone]
+nickname = Zone_li_cal_destroy_vignette_25
+pos = 32000.0, 0.0, -39000.0
+shape = SPHERE
+size = 10000
+mission_type = unlawful, lawful
+sort = 99.500000
+vignette_type = open

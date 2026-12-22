@@ -1,0 +1,2151 @@
+; Port-only settings of the Direct3D 9 (RP9.dll) volumetric rendering. freelancer.exe reads
+; this file (Client/render_ex.cpp, Client/nebula_volume.cpp) only when the render pipeline
+; answers the Direct3D 9 extensions ([System] DirectX9 in bin/DACOM.INI); with DirectX8 it is
+; ignored. Shaders live in DATA_EXTRA/SHADERS. See docs/re/rp9.md, "Ex extensions" and "Volumetric
+; nebula".
+;
+; Hot reload: while in space the game checks this file and DATA_EXTRA/SHADERS/*.hlsl, *.hlsli once a
+; second; after a save it re-reads the settings and recompiles every shader (a shader that does
+; not compile keeps its previous version; the errors go to FLSpew.txt / the debugger output).
+
+[Debug]
+; Show the scene depth (INTZ depth texture) as greyscale over the 3D space view, before the
+; HUD: near bright, far dark, empty sky dark blue. Needs an adapter with INTZ support.
+scene_depth_view = false
+; 0 = logarithmic between the projection's near and far planes; > 0 = linear, this distance
+; (metres) and beyond shown black.
+scene_depth_view_max = 0
+; What the volumetric nebula shows: 0 = normal; 1 = cloud density (white = opaque cloud along
+; the ray, the haze ignored); 2 = key-light shadow transmittance seen along the ray (white =
+; lit, black = in the clouds' shadow); 3 = haze only (clouds removed); 4 = clouds only (haze
+; removed). Views 1 and 2 cover the scene completely.
+nebula_view = 0
+; Lightning tuning: 1 = strikes one after another near the camera (lightning_min_distance ..
+; lightning_max_distance, no far ones, no gaps); 0 = the nebula's own timing.
+lightning_force = 0
+; 1 = the strikes' bright cores are drawn through clouds and haze (where the lights are).
+lightning_show_positions = 0
+
+[Nebula]
+exclusion_shader = toroid2.3db, @order_field
+exclusion_shader = toroid2_purple.3db, @prom_field
+; Foreground gas uses scene depth on medium/high. Styles keep their own density.
+; Source nebula INIs still supply each colour, near/distance and exclusion fog_far.
+cloud_distance_fade = 4000
+background_scale = 1
+visibility_fade_end = 0
+visibility_fade_start = 0
+fog_ramp_start = 180
+fog_ramp_distance = 4300
+; Restore haze in remote exclusions between one and two local fog distances.
+; Keep the authored fog_far in the camera pocket and on the near approach.
+distant_exclusion_haze = 0.90
+; The ray-marched nebula drawn while the camera is inside a nebula zone. Its look comes from the
+; nebula's own INI (DATA/SOLAR/NEBULA/*.ini): [Fog] near / distance / color, [NebulaLight]
+; ambient / sun_burnthrough_intensity, [Clouds] puff_radius / puff_colora / puff_colorb /
+; puff_drift / near_fade_distance, [Exclusion Zones] exclusion / fog_far. The keys below only
+; tune how those values are turned into a volume. Needs ps_3_0, volume textures and the INTZ
+; scene depth; without them the retail interior fog is drawn as before.
+;
+; The medium has two parts: a thin uniform HAZE (coloured by [Fog] color) and dense CLOUD
+; masses cut out of a noise field, with empty corridors between them. Both scatter the light of
+; a key light (the system's star, or a fixed light) and the ambient, so clouds have lit rims,
+; dark self-shadowed cores and dark undersides, and the haze shows light shafts between them.
+;
+; Tuning, first keys to try: coverage (how much of space is cloud), cloud_density (how opaque a
+; cloud is), haze_transmittance_at_fog_distance (how far you see between clouds),
+; key_light_intensity / ambient_scale (contrast between lit and shadowed sides), exposure.
+; [Debug] nebula_view 1 and 2 show the cloud field and the shadows on their own.
+
+; 1 = on, 0 = retail interior fog everywhere.
+enabled = 1
+
+; ---- ray march ----
+; Ray-march resolution as a fraction of the screen (0.125 .. 1). 0.5 = half width and height.
+resolution_scale = 0.5
+; Samples per ray (1 .. 128). Fewer = faster and noisier.
+step_count = 96
+; How samples crowd toward the camera: 1 = evenly spaced, 2 = quadratic (0.25 .. 4).
+step_distribution = 1.5
+; 1 = per-pixel jittered samples (smooth, slight grain), 0 = fixed sample positions (banding).
+jitter = 1
+; Longest ray in metres; 0 = automatic: [Fog] near + the distance at which the haze alone lets
+; march_end_transmittance through (but at least auto_march_fog_distances times the largest
+; exclusion fog_far span, and 1 .. 30 [Fog] distances). Beyond it only the haze goes on
+; (haze_tail). The shared li_cal profile uses a fixed 10 km cap.
+max_march_distance = 10000
+march_end_transmittance = 0.02
+auto_march_fog_distances = 3
+
+; ---- density ----
+; Soft edge of the nebula zone, as a fraction of its radius (density ramps from 0 at the
+; surface to full this far in). Now the narrowest the outer shell gets: the ramp is
+; shell_width (see "outer shell and halo") when that is wider.
+edge_softness = 0.08
+; Multiplies both extinctions (haze and clouds; thicker > 1 > thinner).
+density_scale = 1.25
+; Fraction of light that gets through [Fog] distance metres of plain haze (no clouds). Retail's
+; linear fog is opaque at that distance (about 0.03 here); the haze is much thinner so the
+; clouds and the background stay visible -- lower = foggier, higher = clearer.
+haze_transmittance_at_fog_distance = 0.18
+; Optical depth of [Fog] distance metres of solid cloud (extinction = cloud_density / [Fog]
+; distance). 6 with Badlands' 1000 m: light goes about 170 m into a solid cloud.
+cloud_density = 5
+; Size of the big cloud masses (the base noise cell) in metres; 0 = automatic:
+; cloud_scale_fog_distances times [Fog] distance, at most a quarter of the zone's smallest
+; radius (Badlands: 2.5 km).
+cloud_scale_m = 0
+cloud_scale_fog_distances = 2
+; Fraction of space inside the cloud masses, 0 .. 1 (0 = haze only). The rest are corridors.
+coverage = 0.4
+; Fraction of a cloud mass that is a soft ramp from nothing to full density (the rest is solid
+; core), 0.02 .. 1. Lower = harder cloud surfaces.
+cloud_softness = 0.45
+; Flattens the clouds along the zone's up axis into layers / decks: 1 = round, 2 = half as tall
+; as wide.
+layer_stretch = 1.6
+; Size of the edge detail (the erosion noise cell) = [Clouds] puff_radius * detail_scale
+; metres (Badlands: 400 m).
+detail_scale = 12
+; How much the detail noise eats into the cloud edges, 0 .. 0.95 (cores survive, thin parts
+; break up).
+erosion = 0.5
+; 0 = billowy, round erosion; 1 = wispy, stringy erosion.
+wispiness = 0.96
+; Domain warp amplitude as a fraction of the cloud mass size: swirls and smears the shapes.
+warp = 0.2
+; Drift speed = [Clouds] puff_drift * drift_scale metres per second (the detail and the warp
+; move faster and in other directions, so the clouds also change shape).
+drift_scale = 12
+; The clouds fade in over [Clouds] near_fade_distance times this (Badlands: 125 .. 200 m) like
+; retail's puffs, so the camera never sits blind inside one; 0 = no fade.
+cloud_near_fade_scale = 1
+; Inside an exclusion zone retail pushes the fog end out to its fog_far; the haze thins to the
+; same visibility ([Fog] distance / (fog_far - near)) and the clouds go. This multiplies that
+; thinning factor (0 = completely clear pockets).
+exclusion_density_scale = 0.15
+; Global exclusion policy, inherited by all styles and systems, including Pythonlancer.
+; Explicit system volumetric=false still disables the volume.
+render_in_exclusion = 1
+; Cap after the skipped clear core; reduce sample count proportionally. 0 disables.
+exclusion_march_distance = 6000
+; Smooth skip and sample-count transition over 20% of the clear-core radius.
+exclusion_transition_fraction = 0.2
+; Very faint uniform haze in the skipped interior: opacity across one clear-core radius.
+; Analytical, scene-depth limited; no extra cloud, noise or shadow samples. 0 = fully clear.
+exclusion_core_haze = 0.04
+
+; ---- light ----
+; Cloud albedo = the [Clouds] puff colours (blended by noise) times this.
+cloud_brightness = 0.7
+; Haze albedo = the [Fog] color's hue at full brightness times this.
+haze_albedo = 0.9
+; Self-glow of the clouds = [Fog] color times this (keeps the darkest cores from going black).
+emission = 0.25
+; Self-glow of the haze = [Fog] color times this (1 = retail's fog colour where the haze is
+; thick).
+haze_emission = 0.12
+; Ambient light = [NebulaLight] ambient times this.
+ambient_scale = 1.5
+; Ambient occlusion: the ambient is dimmed by the cloud above a sample (dark undersides).
+; Strength 0 .. ; distance of the probe up the zone axis in metres, 0 = half a cloud layer.
+ao_strength = 1
+ao_distance = 0
+; Key light: 0 = the system's star when the nebula has [NebulaLight] sun_burnthrough_intensity
+; > 0, else the fixed key below; 1 = always the fixed key.
+key_light_source = 0
+; Star key light = its glow colour (half toward white) * sun_burnthrough_intensity * this.
+key_light_intensity = 3
+; Fixed key light: direction toward the light in the zone's own axes (x, y = up, z),
+; colour (0, 0, 0 = [Clouds] puff_colora brightened), intensity.
+key_light_dir = 0.3, 0.8, 0.5
+key_light_colour = 0, 0, 0
+key_light_fixed_intensity = 1.5
+; Scattering phase: forward lobe (toward 1 = a bright silver lining looking toward the light),
+; backward lobe and its weight (lit faces seen with the light behind you).
+phase_g = 0.6
+phase_back_g = 0.3
+phase_back_weight = 0.2
+; Multiple scattering approximation (2 extra octaves, each ms_strength as bright, with
+; ms_extinction of the shadow and ms_phase of the anisotropy): light inside thick clouds.
+ms_strength = 0.5
+ms_extinction = 0.35
+ms_phase = 0.5
+; "Powder": darkens thin cloud edges seen with the light behind you, 0 .. 1.
+powder_strength = 0.6
+; Shadow ray toward the key light: samples 0 .. 6 (0 = no self-shadowing), length in metres
+; (0 = one cloud mass size), extinction multiplier (darker > 1 > lighter).
+shadow_steps = 6
+shadow_distance = 0
+shadow_density = 1
+
+; ---- background and output ----
+; 1 = beyond the march cap the haze goes on (in closed form) to the zone surface, so the far
+; distance and the sky fade into lit haze; 0 = the haze stops at the cap (the stars show
+; through what is left).
+haze_tail = 0
+; 1 = while the volume is drawn, also fully inside, draw the star sphere and clear to the
+; system's space colour instead of the fog colour (the haze does the fogging); 0 = retail
+; (fog colour, no stars when fully inside).
+real_background = 1
+; 1 = fully inside, push the far plane out from retail's [Fog] far + 500 to 1.5 march caps
+; (otherwise objects pop in through the thinner haze); 0 = retail's plane.
+extend_far_plane = 1
+; The volume's light is HDR: exposure multiplies it, then tonemap 0 = clamp, 1 = Reinhard on
+; luminance (tonemap_white = the luminance that maps to white), 2 = filmic (ACES fit).
+exposure = 1
+tonemap = 2
+tonemap_white = 2
+; The composite filters the low-resolution result bilinearly unless a neighbour's depth
+; differs from the pixel's by more than this fraction; then it takes the best-matching sample
+; (no fog halos around ships).
+upsample_depth_threshold = 0.1
+; Smoothing of the march's per-pixel step jitter when upsampling, in low-resolution texels (0 = off,
+; 1 = about a 3x3 tent, up to 2). Hides the fine diagonal lattice at low step counts / resolution.
+upsample_blur = 1
+; With the camera inside an exclusion zone's clear core the march starts at the core's wall (the bubble
+; is clear) and uses this fraction of step_count (0..1; 0 = off, march from the camera as before).
+exclusion_step_fraction = 0.6
+; Which retail parts the volume replaces while it is drawn (1 = replaced, 0 = drawn as well,
+; for comparison): per-object linear fog, the fullscreen fog quad, the interior puff sprites.
+replace_object_fog = 0
+replace_fog_overlay = 0
+replace_clouds = 0
+
+; ---- from outside, several nebulae (phase 3) ----
+; 1 = nebulae are also drawn as volumes from outside, within exterior_max_distance metres of
+; their surface (the ray starts where it enters the zone; the inside look does not change);
+; 0 = only the nebula the camera is in, retail outside.
+exterior = 1
+; Beyond this distance (metres from the camera to the zone surface) a nebula keeps its retail
+; look; over the last exterior_fade_distance metres before it the volume fades out while the
+; retail exterior is drawn as well (the retail parts go once the volume is at full strength).
+exterior_max_distance = 4000
+exterior_fade_distance = 3000
+; Cross the actual zone boundary with both layers visible. Fraction of the retail
+; fog span (near + distance) to travel inside before the volume takes over.
+; 0 restores the previous exterior switch. Does not extend the GPU draw range.
+exterior_blend_inside = 1
+; How many nebulae are drawn per frame at most (1 .. 4), nearest first. Global: only read from
+; [Nebula].
+max_nebulae = 4
+; Crossfade the exterior billboards, leaving the fill_shape (nebula_circle
+; or equivalent) under the volume. The native fog overlay fades that backing
+; to zero before the scene drops it. Volume-only profiles fade both layers.
+replace_exterior_bits = 1
+replace_fill_sheets = 0
+; Level of detail by the distance from the camera to where the ray enters the zone (never
+; inside): from lod_start_distance to lod_end_distance the step count falls to
+; lod_min_step_fraction of step_count, the edge detail fades once its noise texel is smaller
+; than a pixel (lod_detail_fade 1 = on) and past lod_shadow_switch of that range (0 .. 1; 2 =
+; never) the cloud shadow ray uses 3 merged samples instead of 6.
+lod_start_distance = 5000
+lod_end_distance = 50000
+lod_min_step_fraction = 0.5
+lod_shadow_switch = 0.5
+lod_detail_fade = 1
+; From outside the haze also shadows the key light over the whole nebula (the sun side lit, the
+; far side darker): its extinction times exterior_shadow_density (0 = off). It fades in over the
+; first exterior_shadow_fade_in metres of distance to the zone entry, so inside it is off.
+exterior_shadow_density = 0.25
+exterior_shadow_fade_in = 5000
+
+; ---- asteroid fields inside a drawn nebula ----
+; Cube fields always retain their authored fill_dist * retail detail multiplier, native
+; half-cube fade and billboard/exclusion cut-offs. Volume no longer extends the cube walk.
+; Legacy reach keys remain readable for compatibility; disable their scene-far-plane estimate.
+asteroid_spawn = 0
+asteroid_spawn_transmittance = 0.05
+asteroid_max_spawn_distance = 6000
+asteroid_fade_fraction = 0
+
+; ---- lightning inside the clouds ----
+; Lightning strikes are point lights placed inside the cloud masses: they light the cloud from
+; within (a bright core glow, light scattered through the cloud and the haze around it, nearby
+; clouds as silhouettes), flicker in 2..4 pulses, sometimes come in bursts, and light the ships
+; near them from their direction. Timing, colour and strength come from the nebula's own INI:
+; [Clouds] lightning_gap / lightning_duration / lightning_color / lightning_intensity (retail
+; flashed each puff on its own timer: the gap counts 4 times), else [BackgroundLightning] gap /
+; duration / color (/ intensity), else a strike every ~9 s. Visible from inside and outside.
+; First keys to try: lightning_intensity_scale (brightness), lightning_frequency_scale (how
+; often), lightning_radius (how far the light reaches), lightning_shadow_density (how deep the
+; light gets into a cloud). [Debug] lightning_force shows strikes continuously.
+; 1 = on, 0 = no strikes (the nebula's [DynamicLightning] light stays retail).
+lightning_enabled = 0
+; Peak brightness of a strike = the nebula's lightning intensity * this (HDR, tonemapped). The
+; nebula's own light (key 1.5, ambient 0.6) already sits high on the tonemap curve, so a strike
+; must be several times brighter than that to show.
+lightning_intensity_scale = 20
+; Strikes per second = the nebula's rate * this (2 = twice as often).
+lightning_frequency_scale = 1
+; Strike duration (all pulses) = the nebula's lightning duration * this.
+lightning_duration_scale = 1
+; Chance that a strike is followed by 1..2 more close by right after it (0 .. 1).
+lightning_burst_chance = 0.35
+; Light colour: 0, 0, 0 = the nebula's lightning colour as a hue half toward white; else this
+; colour (0 .. 1 per channel, only its hue counts).
+lightning_colour = 0, 0, 0
+; Radius of the light in metres (it reaches 0 there); 0 = 1.5 cloud mass sizes (see
+; cloud_scale_m): a strike sits deep in a cloud mass and its light has to reach the mass's
+; surface to be seen.
+lightning_radius = 0
+; The light falls off with the inverse square of the distance, softened inside this fraction of
+; the radius (larger = a broader, flatter glow).
+lightning_core_size = 0.45
+; The strike itself: a bright spot of this fraction of the radius, this bright (times the
+; light), seen through the cloud in front of it.
+lightning_core_glow_size = 0.04
+lightning_core_emission = 2
+; How the light gets through the medium between strike and sample: 0 = unattenuated, 1 =
+; estimated from the cloud at both ends, 2 = plus one cloud sample halfway (costs a texture
+; read per light and step; far nebulae use 1); the optical depth is multiplied by
+; lightning_shadow_density and the light falls off with it as 1 / (1 + depth) -- diffusion: light
+; scattered many times gets much farther through a cloud than straight through (lower = deeper).
+lightning_shadow = 2
+lightning_shadow_density = 0.25
+; Scattering of the strike light: lightning_haze_scale multiplies the haze's part (the clouds'
+; part is their albedo); lightning_phase_g 0 = even in all directions, > 0 brighter looking
+; toward the strike.
+lightning_haze_scale = 4
+lightning_phase_g = 0.2
+; Random flicker of the strike brightness per frame, 0 .. 1.
+lightning_flicker = 0.5
+; Later pulses come from a point this fraction of the radius away from the first.
+lightning_pulse_jitter = 0.1
+; Where strikes happen when the camera is inside: lightning_min_distance .. lightning_max_distance
+; metres from it, lightning_view_bias of them in front of the camera; lightning_far_chance of
+; them farther, out to lightning_far_distance (0 = the march cap), as a distant flicker in the
+; haze (retail's background flash). From outside: anywhere in the nebula, mostly on the
+; camera's side. Each strike tries lightning_candidates random points and takes the densest
+; cloud; a near one needs at least lightning_min_density (0 .. 1).
+lightning_min_distance = 400
+lightning_max_distance = 6000
+lightning_view_bias = 0.75
+lightning_far_chance = 0.25
+lightning_far_distance = 0
+lightning_candidates = 12
+lightning_min_density = 0.3
+; Faint flash of the whole nebula with every strike (added to the ambient), weaker for distant
+; strikes. Scales with the strike's brightness (lightning_intensity_scale).
+lightning_haze_flash = 0.025
+; Ships near a strike are lit from its direction: 0 = no; 1 = through the nebula's
+; [DynamicLightning] light (instead of its random flash; only nebulae that have one, camera
+; fully inside); 2 = also through a light of our own for the other nebulae.
+lightning_lights_ships = 0
+; Ship light strength (times the strike's flicker; 1 = the full light colour right at the
+; strike, about half at one radius); distance in metres beyond which a strike lights no ships
+; (0 = 3 radii).
+lightning_ship_intensity = 1.5
+lightning_ship_distance = 0
+
+; ---- outer shell and halo (how the edge looks, mostly from outside) ----
+; The medium does not stop at the zone's surface: it thins out over a wide outer shell whose
+; radius is displaced by low-frequency noise (an irregular silhouette with big lobes), the clouds
+; get sparse there (isolated puffs and wisps near the surface), and a thin haze halo reaches
+; beyond the surface. From outside the shell is thinner still, so the edge is soft and you see
+; stars through it. Deep inside (beyond shell_width + shell_noise of the radius from the surface)
+; nothing changes. First keys to try: shell_width, exterior_shell_density, halo_density.
+; Width of the shell as a fraction of the radius (density from full at its inner side to 0 at
+; the surface; the inner part stays nearly full). edge_softness above is the narrowest it gets.
+shell_width = 0.55
+; Displacement of the shell's radius by noise, +- this fraction of the radius (0 = a smooth
+; ellipsoid), and the size of its lobes as a fraction of the radius.
+shell_noise = 0.15
+shell_noise_scale = 0.1
+; How far the clouds' coverage drops across the shell: the cut moves this much of the way to
+; "no cloud" at the surface (1 = none at the surface; more = sparse already deeper in).
+shell_cloud_falloff = 1.25
+; Thin haze beyond the surface: out to halo_extent of the radius, halo_density of the haze
+; density at the surface, falling to 0 (0 = no halo).
+halo_extent = 0.20
+halo_density = 0.05
+; From outside, the shell's density times this at the surface (rising to 1 at its inner side):
+; lower = a more see-through rim. Fades to 1 while the camera flies in through the shell.
+exterior_shell_density = 0.2
+; Far away (with the level of detail, lod_start_distance .. lod_end_distance) the clouds read as
+; soft masses: their coverage ramp gets 1 + far_cloud_softening times wider, and only
+; 1 - far_detail_fade of their edge detail is left.
+far_cloud_softening = 2
+far_detail_fade = 0.6
+; ---- stars and planets ----
+; Star glows have no depth, so the volume would fog a star standing in front of a nebula with the
+; whole nebula behind it. Inside a glow the scene is attenuated only by the medium up to the star
+; instead, weighted by how much of the pixel the glow is: star_glow_weight at its centre, falling
+; to 0 at the glow's edge (higher = more of the glow keeps the star's own transmittance; 0 = off,
+; star glows fogged by the whole ray). Planets and moons always end the volume's rays on their
+; bounding sphere (the far bucket draws them without depth).
+star_glow_weight = 2
+
+; Per-nebula overrides: one [NebulaOverride] per nebula, file = the nebula ini's name (no
+; directory, no extension), then any [Nebula] key. Unlisted keys inherit the matched style
+; (or [Nebula] when no style matches).
+;
+; [NebulaOverride]
+; file = li01_badlands_nebula
+; coverage = 0.5
+; key_light_intensity = 4
+
+; Crow volume layered with the existing li_cal sun-ring puffs.
+; Global [Nebula] enabled=0 disables this companion too; the ring stays visible.
+[NebulaOverride]
+file = li_cal_light_cloud_volume
+style = crow
+; Background ring, outside the foreground fog policy.
+fog_ramp_start = 1000
+fog_ramp_distance = 7000
+distant_exclusion_haze = 0
+; The system-wide ring stays thinner than crow's real nebula zones.
+density_scale = 0.2
+haze_transmittance_at_fog_distance = 0.9999
+cloud_density = 1
+coverage = 0.62
+; Broad connected cloud sheets, stretched across the system's background plane.
+cloud_scale_m = 50000
+layer_stretch = 3.5
+cloud_softness = 0.7
+erosion = 0.12
+wispiness = 0.05
+warp = 0.35
+detail_scale = 3
+puff_texture_scale = 12
+max_march_distance = 320000
+; Visible cloud body is independent of the 600 km gameplay ring.
+backdrop_radius = 150000
+backdrop_falloff = 0.276
+; Hollow outer shield: preserve a clear centre, with a soft inner rim and finite outer edge.
+backdrop_inner_radius = 80000
+backdrop_inner_fade = 24000
+sun_occlusion_halo = 0.18
+exterior_max_distance = 150000
+exterior_fade_distance = 50000
+step_count = 128
+step_distribution = 1.4
+drift_scale = 12
+key_light_intensity = 0.55
+exposure = 1.05
+shell_noise = 0.08
+halo_density = 0.01
+lightning_enabled = 0
+asteroid_spawn = 0
+replace_clouds = 0
+
+; CROW: rounded, dense cloud banks with dim cores and softly lit blue gaps.
+; Asset family comes from [Clouds] puff_shape, falling back to [TexturePanels] file.
+; World-space shell sets the distance; do not attach its inner edge to the camera.
+cloud_near_fade_start = 0
+cloud_near_fade_end = 800
+object_ambient_strength = 1
+object_ambient_scale = 1.2
+; Finite world-space boundaries fade the sheets; no camera-relative thinning of the far side.
+cloud_distance_fade = 0
+; Keep the original sky luminance. Thin distant scattering supplies depth instead of dimming it.
+background_scale = 1
+replace_object_fog = 0
+use_sun_burnthrough = 1
+hybrid_clouds = 0
+exterior_radius_fraction = 0
+ambient_scale = 1.1
+ao_strength = 0.3
+cloud_billow = 0
+puff_texture_density = 0.04
+puff_texture_colour = 0.08
+[NebulaStyle]
+name = crow
+; TEMP minimum-cost (as edge); was: resolution_scale (default), step_count 128, shadow_steps 6, puff_texture_density 0.3, puff_texture_colour 0.35, ms_strength 0.35
+resolution_scale = 0.25
+; Keep one sky through entry/exit; the volume supplies its fog instead of a retail clear-colour switch.
+real_background = 1
+step_count = 56
+step_distribution = 1.4
+density_scale = 0.85
+; Common ramp, with the Crow optical density.
+haze_transmittance_at_fog_distance = 0.18
+; Retail enclosure: current-zone fog overlay hides the exterior scene, without silhouette hacks.
+visibility_fade_start = 0
+visibility_fade_end = 0
+haze_albedo = 0.9
+haze_emission = 0.12
+haze_tail = 0
+cloud_density = 2.4
+coverage = 0.5
+cloud_scale_m = 0
+cloud_scale_fog_distances = 0.9
+cloud_softness = 0.5
+cloud_billow = 0.4
+layer_stretch = 1.1
+detail_scale = 3.5
+erosion = 0.3
+wispiness = 0
+warp = 0.2
+drift_scale = 22
+puff_texture_density = 0
+puff_texture_colour = 0
+puff_texture_scale = 8
+cloud_brightness = 0.95
+emission = 0.005
+ambient_scale = 0.65
+ao_strength = 1.1
+ao_distance = 0
+key_light_intensity = 0.65
+phase_g = 0.25
+phase_back_g = 0.2
+phase_back_weight = 0.25
+shadow_steps = 2
+shadow_density = 1.1
+ms_strength = 0
+powder_strength = 0.35
+exposure = 0.9
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+shell_noise = 0.03
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+lightning_enabled = 0
+cloud_near_fade_start = 120
+cloud_near_fade_end = 1500
+object_ambient_strength = 1
+object_ambient_scale = 1.4
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+; Preserve the system sky; extinction/scattering belongs to the volume itself.
+background_scale = 1
+max_march_distance = 10000
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+hybrid_clouds = 1
+hybrid_puff_alpha = 0.22
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+
+; Crow exclusion banks for Pythonlancer fields. Keep the existing Crow style
+; for story clouds and the separate li_cal backdrop. Colours come from each zone.
+[NebulaStyle]
+name = crow_exclusion
+real_background = 1
+resolution_scale = 0.30
+max_volume_height = 336
+step_count = 96
+exterior_step_fraction = 0.125
+; Sample the nearer, denser part of Crow more closely during flight.
+step_distribution = 1.35
+interleave_steps = 1
+jitter = 0
+density_scale = 0.85
+haze_transmittance_at_fog_distance = 0.18
+haze_albedo = 0.32
+haze_emission = 0.24
+haze_tail = 0
+; World-space folds with luminous shoulders and a fine eroded edge.
+cloud_density = 3.35
+coverage = 0.3
+cloud_scale_m = 0
+cloud_scale_fog_distances = 0.48
+cloud_softness = 0.53
+cloud_billow = 0.28
+layer_stretch = 1.16
+detail_scale = 2.35
+erosion = 0.33
+wispiness = 0
+warp = 0.69
+warp_scale = 1.95
+drift_scale = 0
+puff_texture_density = 0
+puff_texture_colour = 0
+cloud_brightness = 1.4
+emission = 0.125
+vein_emission = 13.5
+vein_pulse = 0
+ambient_scale = 0.34
+ao_strength = 0
+ao_distance = 0
+key_light_intensity = 0.84
+phase_g = 0.31
+phase_back_g = 0.18
+phase_back_weight = 0.19
+shadow_steps = 1
+shadow_density = 3.6
+ms_strength = 0.14
+powder_strength = 0.25
+exposure = 1.00
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+shell_noise = 0.03
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+lightning_enabled = 0
+cloud_near_fade_start = 120
+cloud_near_fade_end = 2020
+object_ambient_strength = 1
+object_ambient_scale = 1.4
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+max_march_distance = 10000
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+hybrid_clouds = 0
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+
+[NebulaOverride]
+file = gen_br_cam_neb1_nebula
+style = crow_exclusion
+
+[NebulaOverride]
+file = gen_br_cam_neb2_nebula
+style = crow_exclusion
+
+[NebulaOverride]
+file = gen_li_cal_neb1_nebula
+style = crow_exclusion
+
+[NebulaOverride]
+file = gen_li_cal_neb2_nebula
+style = crow_exclusion
+
+[NebulaOverride]
+file = gen_li_cal_neb3_nebula
+style = crow_exclusion
+
+[NebulaOverride]
+file = gen_li_cal_neb4_nebula
+style = crow_exclusion
+
+[NebulaOverride]
+file = gen_li_cal_neb5_nebula
+style = crow_exclusion
+
+[NebulaOverride]
+file = gen_li_for_neb1_nebula
+style = crow_exclusion
+
+[NebulaOverride]
+file = gen_li_mnh_neb1_nebula
+style = crow_exclusion
+
+[NebulaOverride]
+file = gen_li_mnh_neb2_nebula
+style = crow_exclusion
+
+[NebulaOverride]
+file = gen_rh_ber_neb1_nebula
+style = crow_exclusion
+
+[NebulaOverride]
+file = gen_sig13_neb1_nebula
+style = crow_exclusion
+; Deep blue Sigma-13 haze with softer highlights around the gas miners.
+fog_colour = 0.145, 0.24, 0.53
+vein_emission = 11
+
+[NebulaOverride]
+file = gen_sig17_neb3_nebula
+style = crow_exclusion
+
+[NebulaOverride]
+file = gen_tau29_neb1_nebula
+style = crow_exclusion
+
+; The opening flight uses its own Sigma-13 and two California banks.
+; Match the gas miners' haze only in the Sigma-13 shot.
+[NebulaOverride]
+file = intro_sig13_nebula
+style = crow_exclusion
+resolution_scale = 0.50
+max_volume_height = 432
+fog_colour = 0.145, 0.24, 0.53
+vein_emission = 11
+
+[NebulaOverride]
+file = li_cal_blue_nebula
+style = crow_exclusion
+resolution_scale = 0.50
+max_volume_height = 432
+
+[NebulaStyle]
+name = walker
+; Retail lightning: the backdrop flash (its [BackgroundLightning] gap) and the light on ships.
+lightning_enabled = 0
+; Static volumetric banks. The native shell stays inside its own exclusions.
+resolution_scale = 0.50
+; Limit the intermediate volume only. Keep full-resolution depth and composite.
+max_volume_height = 432
+upsample_blur = 0.88
+real_background = 1
+step_count = 96
+; Minimum fraction of steps at the invisible end of the exterior fade.
+exterior_step_fraction = 0.125
+; Four stratified depths per 2x2 group on local rays. Background rays use midpoints.
+interleave_steps = 1
+jitter = 0
+step_distribution = 1.12
+density_scale = 0.8
+haze_transmittance_at_fog_distance = 0.26
+visibility_fade_start = 0
+visibility_fade_end = 0
+haze_albedo = 0.9
+haze_emission = 0.038
+haze_tail = 0
+; Compensate for removing the puff mask (4 x 0.704), then carve gaps with coverage.
+cloud_density = 2.68
+coverage = 0.54
+cloud_scale_m = 0
+cloud_scale_fog_distances = 0.64
+cloud_softness = 0.54
+cloud_billow = 0.72
+layer_stretch = 1.04
+detail_scale = 2.9
+erosion = 0.18
+wispiness = 0.38
+warp = 0.68
+; Bend whole banks. The warp cell is half the base cell times warp_scale (default 1).
+warp_scale = 3.75
+; The density and emission stay anchored in world space.
+drift_scale = 0
+puff_texture_density = 0
+puff_texture_colour = 0
+cloud_brightness = 2.10
+emission = 0.050
+vein_emission = 7.2
+vein_pulse = 0
+; Smoke: dark self-shadowed cores, bright rims looking toward the light.
+ambient_scale = 0.63
+ao_strength = 3.65
+ao_distance = 0
+key_light_intensity = 1.18
+phase_g = 0.4
+phase_back_g = 0.2
+phase_back_weight = 0.12
+shadow_steps = 4
+shadow_density = 4.8
+ms_strength = 0.2
+powder_strength = 0.54
+exposure = 1.1
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+shell_noise = 0.05
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 80
+cloud_near_fade_end = 1000
+object_ambient_strength = 1
+object_ambient_scale = 1.3
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+background_scale = 1
+max_march_distance = 10000
+exclusion_march_distance = 0
+exclusion_step_fraction = 1
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+; Depth fog for foreground rocks and solar hulls. Keep material fog for other objects.
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+; The sun stays visible through the dust: a clear halo inside (port.ini sun_nebula_halo is 0.12).
+sun_nebula_halo = 0.22
+sun_occlusion_halo = 0.18
+; The native puffs have their own puff_drift, independent of the volume.
+hybrid_clouds = 0
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+; Lightning in the dust: rare, dim, short flashes that do not blind (global: 20 x, every gap).
+lightning_intensity_scale = 4
+lightning_frequency_scale = 0.3
+lightning_duration_scale = 0.7
+lightning_burst_chance = 0.1
+lightning_haze_scale = 1.5
+lightning_haze_flash = 0.008
+lightning_core_emission = 0.8
+lightning_ship_intensity = 0.5
+lightning_far_chance = 0.4
+
+[NebulaStyle]
+; ALIEN: dark indigo-violet gas threaded with glowing veins (nebula_alien.hlsl). The veins are
+; tubes, not sheets -- two noise ridges crossed -- drawn out along the flow and bending with it,
+; pure glow, pulsing slowly. alien_veins is their strength (0 = the ordinary shader),
+; alien_vein_colour their colour, alien_vein_scale_m their spacing, alien_vein_sharpness how thin,
+; alien_vein_stretch how long (0 .. 0.98), alien_vein_pulse_rate the pulse (Hz).
+; Built from the walker style; kept for the inside of a black hole (no nebula uses it yet:
+; [NebulaOverride] style = alien_bh_lines).
+name = alien_bh_lines
+lightning_enabled = 0
+resolution_scale = 1
+real_background = 1
+step_count = 96
+step_distribution = 1.4
+density_scale = 0.4
+haze_transmittance_at_fog_distance = 0.18
+visibility_fade_start = 0
+visibility_fade_end = 0
+haze_albedo = 0.9
+haze_emission = 0.08
+haze_tail = 1
+cloud_density = 1
+coverage = 0.2
+cloud_scale_m = 0
+cloud_scale_fog_distances = 4.4
+cloud_softness = 0.35
+cloud_billow = 0.4
+layer_stretch = 1.3
+detail_scale = 24
+erosion = 0.5
+wispiness = 0.4
+warp = 0.9
+drift_scale = 15
+puff_texture_density = 0
+puff_texture_colour = 0
+puff_texture_scale = 4
+cloud_brightness = 0.7
+emission = 0.04
+ambient_scale = 0.7
+ao_strength = 1.0
+ao_distance = 0
+key_light_intensity = 0.8
+phase_g = 0.7
+phase_back_g = 0.2
+phase_back_weight = 0.12
+shadow_steps = 4
+shadow_density = 1.6
+ms_strength = 0.3
+powder_strength = 0.6
+exposure = 1.2
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+shell_noise = 0.05
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 120
+cloud_near_fade_end = 1500
+object_ambient_strength = 1
+object_ambient_scale = 1.3
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+background_scale = 1
+max_march_distance = 5000
+cloud_distance_fade = 2000
+exterior_max_distance = 2000
+exterior_fade_distance = 2000
+lod_start_distance = 5000
+lod_end_distance = 35000
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+sun_nebula_halo = 0.22
+sun_occlusion_halo = 0.18
+hybrid_clouds = 1
+hybrid_puff_alpha = 0.3
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+lightning_intensity_scale = 4
+lightning_frequency_scale = 0.3
+lightning_duration_scale = 0.7
+lightning_burst_chance = 0.1
+lightning_haze_scale = 1.5
+lightning_haze_flash = 0.008
+lightning_core_emission = 0.8
+lightning_ship_intensity = 0.5
+lightning_far_chance = 0.4
+alien_veins = 3
+alien_vein_colour = .3, .9, 1.0
+alien_vein_scale_m = 56000
+alien_vein_sharpness = 6
+alien_vein_stretch = 0.85
+alien_vein_pulse_rate = 0.1
+fog_colour = .12, .08, .3
+upsample_blur = 1.5
+alien_vein_density = 0.25
+
+[NebulaStyle]
+; The former walker look (sand and dust), kept for other nebulae: [NebulaOverride] style = walker_dust.
+name = walker_dust
+; Retail lightning: the backdrop flash (its [BackgroundLightning] gap) and the light on ships.
+lightning_enabled = 0
+; TEMP minimum-cost (as edge); was: resolution_scale (default), step_count 128, shadow_steps 6, puff_texture_density 0.45, puff_texture_colour 0.55, ms_strength 0.3
+resolution_scale = 0.35
+; Walker: sand and dust, not vapour. Layered, streaked banks drawn out by a flow instead of round
+; cumulus; a dusty haze between them; the sun shines through the dust (forward scattering), the
+; texture's warm grain shows in the volume. Distances and the entry behaviour follow crow.
+real_background = 1
+step_count = 56
+step_distribution = 1.4
+density_scale = 0.8
+; Shared foreground haze ramp.
+haze_transmittance_at_fog_distance = 0.18
+visibility_fade_start = 0
+visibility_fade_end = 0
+haze_albedo = 0.9
+haze_emission = 0.12
+haze_tail = 0
+; Thinner banks than crow's clouds, flattened into layers and pulled into streaks.
+cloud_density = 1.5
+coverage = 0.46
+cloud_scale_m = 0
+cloud_scale_fog_distances = 1.1
+cloud_softness = 0.6
+cloud_billow = 0
+layer_stretch = 3
+detail_scale = 4.5
+erosion = 0.45
+wispiness = 0.65
+warp = 0.55
+; Sand on the move.
+drift_scale = 45
+; The walker texture carries the grain and the colour.
+puff_texture_density = 0
+puff_texture_colour = 0
+puff_texture_scale = 6
+cloud_brightness = 1.0
+emission = 0.006
+; Dust: lit through from behind, softer self-shadow, little powder darkening.
+ambient_scale = 0.9
+ao_strength = 0.7
+ao_distance = 0
+key_light_intensity = 0.45
+phase_g = 0.45
+phase_back_g = 0.15
+phase_back_weight = 0.1
+shadow_steps = 2
+shadow_density = 0.8
+ms_strength = 0
+powder_strength = 0.12
+exposure = 1.35
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+shell_noise = 0.05
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 120
+cloud_near_fade_end = 1500
+object_ambient_strength = 1
+object_ambient_scale = 1.3
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+background_scale = 1
+max_march_distance = 10000
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+; Depth fog for foreground rocks and solar hulls. Keep material fog for other objects.
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+; The sun stays visible through the dust: a clear halo inside (port.ini sun_nebula_halo is 0.12).
+sun_nebula_halo = 0.22
+sun_occlusion_halo = 0.18
+hybrid_clouds = 1
+hybrid_puff_alpha = 0.3
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+; Lightning in the dust: rare, dim, short flashes that do not blind (global: 20 x, every gap).
+lightning_intensity_scale = 4
+lightning_frequency_scale = 0.3
+lightning_duration_scale = 0.7
+lightning_burst_chance = 0.1
+lightning_haze_scale = 1.5
+lightning_haze_flash = 0.008
+lightning_core_emission = 0.8
+lightning_ship_intensity = 0.5
+lightning_far_chance = 0.4
+
+[NebulaStyle]
+; Cadiz edge_tile01. Erosion shapes the banks, wispiness narrows the cyan curls.
+name = edge
+lightning_enabled = 0
+resolution_scale = 0.385
+max_volume_height = 352
+real_background = 1
+step_count = 128
+step_distribution = 1.18
+interleave_steps = 1
+jitter = 0
+density_scale = 0.8
+haze_transmittance_at_fog_distance = 0.68
+visibility_fade_start = 0
+visibility_fade_end = 0
+haze_albedo = 0.115
+haze_emission = 0.49
+haze_tail = 1
+cloud_density = 8.0
+coverage = 0.39
+cloud_scale_m = 0
+cloud_scale_fog_distances = 0.85
+cloud_softness = 0.72
+cloud_billow = 0.11
+layer_stretch = 2.9
+detail_scale = 4.2
+erosion = 0.91
+wispiness = 0.31
+warp = 0.7
+warp_scale = 1.88
+drift_scale = 0
+; Edge builds both the cloud and its light in 3D without sampling the puff atlas.
+puff_texture_density = 0
+puff_texture_colour = 0
+puff_texture_scale = 38
+cloud_brightness = 1.18
+emission = 0.48
+vein_emission = 19.2
+vein_pulse = 0
+ambient_scale = 0.46
+ao_strength = 0
+ao_distance = 0
+key_light_intensity = 0.8
+phase_g = 0.31
+phase_back_g = 0.2
+phase_back_weight = 0.12
+shadow_steps = 1
+shadow_density = 1.45
+ms_strength = 0.2
+powder_strength = 0.3
+exposure = 0.60
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.56
+shell_noise = 0.05
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 330
+cloud_near_fade_end = 1550
+object_ambient_strength = 1
+object_ambient_scale = 1.3
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+background_scale = 1
+max_march_distance = 10000
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+sun_nebula_halo = 0.22
+sun_occlusion_halo = 0.18
+; Near puffs use the cloud fade range and the field's puff_radius inside the volume.
+hybrid_clouds = 0
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+lightning_intensity_scale = 4
+lightning_frequency_scale = 0.3
+lightning_duration_scale = 0.7
+lightning_burst_chance = 0.1
+lightning_haze_scale = 1.5
+lightning_haze_flash = 0.008
+lightning_core_emission = 0.8
+lightning_ship_intensity = 0.5
+lightning_far_chance = 0.4
+fibre_clouds = 1
+upsample_blur = 1
+
+[NebulaStyle]
+; The earlier edge look, kept: [NebulaOverride] style = edge_old.
+name = edge_old
+; TEMP minimum-cost test (was: resolution_scale 0.5 from [Nebula], step_count 80, shadow_steps 4,
+; puff_texture_density 0.4, puff_texture_colour 0.5).
+resolution_scale = 0.25
+; Edge: organic. Swirled, banded masses (strong domain warp, moderate layering) whose edges glow
+; on their own like the veins of the edge textures (vein_emission), pulsing slowly; dark cores,
+; slow drift. Green-teal from the nebula's own colours.
+density_scale = 0.85
+haze_transmittance_at_fog_distance = 0.18
+haze_albedo = 0.9
+haze_emission = 0.12
+cloud_density = 2.0
+coverage = 0.48
+cloud_scale_fog_distances = 1.0
+cloud_softness = 0.45
+cloud_billow = 0.25
+layer_stretch = 1.8
+detail_scale = 4
+erosion = 0.4
+wispiness = 0.35
+warp = 0.8
+drift_scale = 15
+puff_texture_density = 0
+puff_texture_colour = 0
+puff_texture_scale = 7
+cloud_brightness = 0.9
+emission = 0.02
+vein_emission = 3
+vein_pulse = 0.35
+vein_pulse_rate = 0.15
+ambient_scale = 0.75
+ao_strength = 1.0
+key_light_intensity = 0.55
+phase_g = 0.3
+phase_back_g = 0.2
+phase_back_weight = 0.2
+shadow_density = 1
+ms_strength = 0
+powder_strength = 0.3
+exposure = 0.85
+shell_noise = 0.06
+object_ambient_scale = 1.3
+hybrid_puff_alpha = 0.28
+sun_nebula_halo = 0.15
+sun_occlusion_halo = 0.15
+lightning_intensity_scale = 6
+lightning_frequency_scale = 0.4
+lightning_duration_scale = 0.8
+lightning_burst_chance = 0.15
+lightning_haze_flash = 0.01
+lightning_ship_intensity = 0.7
+real_background = 1
+step_count = 56
+step_distribution = 1.4
+visibility_fade_start = 0
+visibility_fade_end = 0
+haze_tail = 0
+cloud_scale_m = 0
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 120
+cloud_near_fade_end = 1500
+object_ambient_strength = 1
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+background_scale = 1
+max_march_distance = 10000
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+hybrid_clouds = 1
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+shadow_steps = 2
+ao_distance = 0
+
+[NebulaStyle]
+name = generic
+; Folded banks, rounded shoulders and curls of thin gas. Neutral rim
+; multipliers leave the colour with the field's own fog and clouds.
+bank_clouds = 1
+bank_rim_colour = 1, 1, 1
+resolution_scale = 0.30
+max_volume_height = 336
+exterior_step_fraction = 0.125
+interleave_steps = 1
+jitter = 0
+density_scale = 0.85
+haze_transmittance_at_fog_distance = 0.28
+haze_albedo = 0.28
+haze_emission = 0.26
+cloud_density = 3.8
+coverage = 0.32
+cloud_scale_fog_distances = 0.67
+cloud_softness = 0.66
+cloud_billow = 0.32
+layer_stretch = 1.21
+detail_scale = 3.2
+erosion = 0.34
+wispiness = 0.10
+warp = 0.88
+warp_scale = 1.91
+drift_scale = 0
+puff_texture_density = 0
+puff_texture_colour = 0
+cloud_brightness = 1.12
+emission = 0.48
+vein_emission = 7.8
+vein_pulse = 0
+ambient_scale = 0.42
+ao_strength = 0
+key_light_intensity = 0.83
+phase_g = 0.32
+phase_back_g = 0.18
+phase_back_weight = 0.19
+shadow_density = 3.2
+ms_strength = 0.12
+powder_strength = 0.28
+exposure = 1
+shell_noise = 0.04
+object_ambient_scale = 1.3
+sun_nebula_halo = 0.18
+sun_occlusion_halo = 0.15
+lightning_intensity_scale = 6
+lightning_frequency_scale = 0.4
+lightning_duration_scale = 0.8
+lightning_burst_chance = 0.15
+lightning_haze_flash = 0.01
+lightning_ship_intensity = 0.7
+real_background = 1
+step_count = 88
+step_distribution = 1.32
+visibility_fade_start = 0
+visibility_fade_end = 0
+haze_tail = 0
+cloud_scale_m = 0
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 120
+cloud_near_fade_end = 1500
+object_ambient_strength = 1
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+background_scale = 1
+max_march_distance = 10000
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+hybrid_clouds = 0
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+shadow_steps = 1
+ao_distance = 0
+
+; Both pink Columbia fields keep their Crow exterior and local palette.
+[NebulaOverride]
+file = gen_li_col_neb1_nebula
+style = generic
+
+[NebulaOverride]
+file = gen_li_col_neb2_nebula
+style = generic
+
+[NebulaStyle]
+name = tau4
+; Dust arches inspired by clouds_Br.tga. Keep the palette local to each
+; field: [Fog] color lights the wisps, [Volumetric] cloud colours the banks.
+; Tint a particular field's rim in its [NebulaOverride] if needed.
+bank_clouds = 1
+bank_rim_colour = 1, 1, 1
+resolution_scale = 0.35
+max_volume_height = 384
+exterior_step_fraction = 0.125
+interleave_steps = 1
+jitter = 0
+density_scale = 0.85
+haze_transmittance_at_fog_distance = 0.41
+haze_albedo = 0.19
+haze_emission = 0.46
+cloud_density = 4.4
+coverage = 0.28
+cloud_scale_fog_distances = 0.86
+cloud_softness = 0.60
+cloud_billow = 0.17
+layer_stretch = 1.08
+detail_scale = 4.2
+erosion = 0.27
+wispiness = 0.07
+warp = 0.84
+warp_scale = 2.12
+drift_scale = 0
+puff_texture_density = 0
+puff_texture_colour = 0
+cloud_brightness = 0.74
+emission = 0.28
+vein_emission = 9.0
+vein_pulse = 0
+ambient_scale = 0.42
+ao_strength = 0
+key_light_intensity = 0.60
+phase_g = 0.32
+phase_back_g = 0.18
+phase_back_weight = 0.19
+shadow_density = 3.2
+ms_strength = 0.12
+powder_strength = 0.28
+exposure = 1
+shell_noise = 0.04
+object_ambient_scale = 1.3
+sun_nebula_halo = 0.18
+sun_occlusion_halo = 0.15
+lightning_intensity_scale = 6
+lightning_frequency_scale = 0.4
+lightning_duration_scale = 0.8
+lightning_burst_chance = 0.15
+lightning_haze_flash = 0.01
+lightning_ship_intensity = 0.7
+real_background = 1
+; Sample the nearer folds more densely while keeping the full march range.
+step_count = 116
+step_distribution = 1.52
+visibility_fade_start = 0
+visibility_fade_end = 0
+haze_tail = 0
+cloud_scale_m = 0
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 120
+cloud_near_fade_end = 1500
+object_ambient_strength = 1
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+background_scale = 1
+max_march_distance = 10000
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+hybrid_clouds = 0
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+shadow_steps = 1
+ao_distance = 0
+
+[NebulaStyle]
+name = asf_currents
+; Wide streams of ionised gas feed the much finer plasma in the wall.
+; bank_vortex = reach (m), bend around local Y, extra light in the folds.
+bank_clouds = 1
+bank_vortex = 34000, 1.42, 0.94
+key_light_colour = 0.43, 0.62, 1.0
+key_light_fixed_intensity = 1.15
+bank_rim_colour = 1.48, 1.15, 1.32
+resolution_scale = 0.35
+max_volume_height = 384
+exterior_step_fraction = 0.125
+interleave_steps = 1
+jitter = 0
+density_scale = 0.85
+haze_transmittance_at_fog_distance = 0.41
+haze_albedo = 0.19
+haze_emission = 0.46
+cloud_density = 4.4
+coverage = 0.29
+cloud_scale_fog_distances = 0.84
+cloud_softness = 0.60
+cloud_billow = 0.08
+layer_stretch = 1.46
+detail_scale = 4.1
+erosion = 0.18
+wispiness = 0.3
+warp = 1.18
+warp_scale = 1.46
+drift_scale = 42
+puff_texture_density = 0
+puff_texture_colour = 0
+cloud_brightness = 0.38
+emission = 0.33
+vein_emission = 7.7
+vein_pulse = 0
+ambient_scale = 0.42
+ao_strength = 0
+key_light_intensity = 0.60
+phase_g = 0.32
+phase_back_g = 0.18
+phase_back_weight = 0.19
+shadow_density = 3.2
+ms_strength = 0.12
+powder_strength = 0.28
+exposure = 1
+shell_noise = 0.04
+object_ambient_scale = 1.3
+sun_nebula_halo = 0.18
+sun_occlusion_halo = 0.15
+lightning_intensity_scale = 6
+lightning_frequency_scale = 0.4
+lightning_duration_scale = 0.8
+lightning_burst_chance = 0.15
+lightning_haze_flash = 0.01
+lightning_ship_intensity = 0.7
+real_background = 1
+; Sample the nearer folds more densely while keeping the full march range.
+step_count = 116
+step_distribution = 1.52
+visibility_fade_start = 0
+visibility_fade_end = 0
+haze_tail = 0
+cloud_scale_m = 0
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 120
+cloud_near_fade_end = 1500
+object_ambient_strength = 1
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+background_scale = 1
+max_march_distance = 10000
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+hybrid_clouds = 0
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+shadow_steps = 1
+ao_distance = 0
+
+; Slow, widely separated fronts. The lifted violet edges face the
+; incoming corridor. Keep the system's native plum and magenta clouds.
+[NebulaStyle]
+name = prom_veils
+bank_clouds = 1
+bank_vortex = 31000, -2.04, 1.33
+key_light_colour = 0.79, 0.34, 0.70
+key_light_fixed_intensity = 0.94
+bank_rim_colour = 0.87, 0.90, 1.78
+resolution_scale = 0.35
+max_volume_height = 384
+exterior_step_fraction = 0.125
+interleave_steps = 1
+jitter = 0
+density_scale = 0.93
+haze_transmittance_at_fog_distance = 0.45
+haze_albedo = 0.14
+haze_emission = 0.21
+cloud_density = 5.2
+coverage = 0.24
+cloud_scale_m = 0
+cloud_scale_fog_distances = 1.14
+cloud_softness = 0.54
+cloud_billow = 0.14
+layer_stretch = 1.96
+detail_scale = 3.6
+erosion = 0.19
+wispiness = 0.43
+warp = 1.31
+warp_scale = 1.24
+drift_scale = 34
+puff_texture_density = 0
+puff_texture_colour = 0
+cloud_brightness = 0.32
+emission = 0.29
+vein_emission = 5.8
+vein_pulse = 0
+ambient_scale = 0.34
+ao_strength = 0
+key_light_intensity = 0.54
+phase_g = 0.36
+phase_back_g = 0.17
+phase_back_weight = 0.15
+shadow_density = 3.6
+ms_strength = 0.10
+powder_strength = 0.22
+exposure = 0.87
+shell_noise = 0.04
+object_ambient_scale = 1.3
+real_background = 0
+step_count = 116
+step_distribution = 1.52
+visibility_fade_start = 0
+visibility_fade_end = 0
+haze_tail = 0
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 120
+cloud_near_fade_end = 1500
+object_ambient_strength = 1
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+background_scale = 1
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+use_sun_burnthrough = 1
+hybrid_clouds = 0
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+shadow_steps = 1
+ao_distance = 0
+
+[NebulaOverride]
+file = gen_tau4_neb1_nebula
+style = tau4
+
+[NebulaOverride]
+file = gen_tau4_neb2_nebula
+style = tau4
+
+[NebulaOverride]
+file = gen_tau4_neb3_nebula
+style = tau4
+
+; BEGIN RHEINLAND
+; Brown clouds_rh banks in the Bismarck starsphere. The local [Volumetric]
+; colours still tint scattered light. Keep the cool gaps within the volume.
+[NebulaStyle]
+name = rheinland
+rheinland_clouds = 1
+real_background = 1
+resolution_scale = 0.375
+max_volume_height = 384
+step_count = 112
+exterior_step_fraction = 0.125
+step_distribution = 1.15
+interleave_steps = 1
+jitter = 0
+density_scale = 0.85
+haze_transmittance_at_fog_distance = 0.44
+haze_albedo = 0.15
+haze_emission = 0.88
+haze_tail = 0
+cloud_density = 4.7
+coverage = 0.27
+cloud_scale_m = 0
+cloud_scale_fog_distances = 0.73
+cloud_softness = 0.79
+cloud_billow = 0.16
+layer_stretch = 1.18
+detail_scale = 3.4
+erosion = 0.33
+wispiness = 0.12
+warp = 1
+warp_scale = 1.88
+drift_scale = 0
+puff_texture_density = 0
+puff_texture_colour = 0
+cloud_brightness = 0.78
+emission = 1.55
+vein_emission = 11
+vein_pulse = 0
+ambient_scale = 0.35
+ao_strength = 0
+ao_distance = 0
+key_light_intensity = 0.9
+phase_g = 0.34
+phase_back_g = 0.17
+phase_back_weight = 0.17
+shadow_steps = 1
+shadow_density = 3.2
+ms_strength = 0.1
+powder_strength = 0.32
+exposure = 1
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+shell_noise = 0.04
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 120
+cloud_near_fade_end = 1500
+object_ambient_strength = 1
+object_ambient_scale = 1.3
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+max_march_distance = 10000
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+hybrid_clouds = 0
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+sun_nebula_halo = 0.18
+sun_occlusion_halo = 0.15
+lightning_enabled = 0
+
+[NebulaOverride]
+file = gen_rh_biz_neb1_nebula
+style = rheinland
+
+[NebulaOverride]
+file = gen_rh_biz_neb2_nebula
+style = rheinland
+
+[NebulaOverride]
+file = gen_sig8_neb4_nebula
+style = rheinland
+
+[NebulaOverride]
+file = gen_rh_kgb_neb1_nebula
+style = rheinland
+; END RHEINLAND
+
+; BEGIN TAU37 ICE
+; Preserved white folds and separate walker ice; the three overrides select walker ice.
+[NebulaStyle]
+name = tau37_white
+; Muted slate/teal horizon; local object fog comes from the depth-clipped volume.
+fog_colour = 0.10, 0.19, 0.25
+star_glow_weight = 0.3
+resolution_scale = 0.5
+density_scale = .90
+haze_transmittance_at_fog_distance = .22
+haze_albedo = .38
+haze_emission = .006
+cloud_density = 4
+coverage = 0.58
+cloud_scale_fog_distances = 1.0
+cloud_softness = .60
+cloud_billow = 0
+layer_stretch = 1.35
+detail_scale = 4
+erosion = 0.12
+wispiness = 0.12
+warp = 0.8
+drift_scale = 1.2
+puff_texture_density = 0.65
+puff_texture_colour = .15
+puff_texture_scale = 28
+cloud_brightness = 1.05
+emission = .025
+ambient_scale = 1.2
+ao_strength = 0.7
+key_light_intensity = 0.9
+phase_g = 0.32
+phase_back_g = 0.2
+phase_back_weight = 0.2
+shadow_density = 1.0
+ms_strength = .12
+powder_strength = 0.25
+exposure = 1.05
+shell_noise = 0.04
+object_ambient_scale = 1.3
+hybrid_puff_alpha = 0
+sun_nebula_halo = .04
+sun_occlusion_halo = .04
+lightning_intensity_scale = 6
+lightning_frequency_scale = 0.4
+lightning_duration_scale = 0.8
+lightning_burst_chance = 0.15
+lightning_haze_flash = 0.01
+lightning_ship_intensity = 0.7
+real_background = 1
+step_count = 128
+step_distribution = 1.2
+visibility_fade_start = 4000
+visibility_fade_end = 10000
+haze_tail = 1
+cloud_scale_m = 4800
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 80
+cloud_near_fade_end = 650
+object_ambient_strength = 1
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+background_scale = .32
+max_march_distance = 12000
+cloud_distance_fade = 3500
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+replace_object_fog = 1
+replace_fog_overlay = 1
+replace_fill_sheets = 1
+use_sun_burnthrough = 1
+hybrid_clouds = 0
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+shadow_steps = 3
+ao_distance = 600
+ice_crystal = 1
+vein_emission = 1.2
+vein_pulse = 0.05
+vein_pulse_rate = 0.025
+lightning_enabled = 0
+key_light_source = 1
+key_light_colour = 0.48, 0.70, 0.78
+key_light_fixed_intensity = .85
+key_light_dir = 0.4, 0.8, -0.3
+upsample_blur = 1.2
+
+; Walker-based fractured ice for Tau37. White above is preserved for reuse.
+[NebulaStyle]
+name = tau37_walker_ice
+lightning_enabled = 0
+resolution_scale = .5
+real_background = 1
+step_count = 80
+step_distribution = 1.4
+density_scale = 0.8
+haze_transmittance_at_fog_distance = 0.18
+visibility_fade_start = 0
+visibility_fade_end = 0
+haze_albedo = 0.9
+haze_emission = 0.12
+haze_tail = 0
+cloud_density = 1.5
+coverage = 0.46
+cloud_scale_m = 0
+cloud_scale_fog_distances = 1.1
+cloud_softness = .42
+cloud_billow = 0
+layer_stretch = 3
+detail_scale = 4.5
+erosion = .35
+wispiness = .45
+warp = .28
+drift_scale = 8
+puff_texture_density = 0
+puff_texture_colour = 0
+puff_texture_scale = 6
+cloud_brightness = .95
+emission = 0.10
+ambient_scale = 2.4
+ao_strength = 0.4
+ao_distance = 0
+key_light_intensity = .45
+phase_g = 0.45
+phase_back_g = 0.15
+phase_back_weight = 0.1
+shadow_steps = 2
+shadow_density = 0.8
+ms_strength = 0
+powder_strength = 0.12
+exposure = 1.1
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+shell_noise = 0.05
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 120
+cloud_near_fade_end = 1500
+object_ambient_strength = 1
+object_ambient_scale = 1.3
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+; Let the fog attenuate the sky; no additional black screen tint on entry.
+background_scale = 1
+max_march_distance = 10000
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+; Use the same foreground object policy as Crow.
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+sun_nebula_halo = 0.22
+sun_occlusion_halo = 0.18
+hybrid_clouds = 1
+hybrid_puff_alpha = .22
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+lightning_intensity_scale = 4
+lightning_frequency_scale = 0.3
+lightning_duration_scale = 0.7
+lightning_burst_chance = 0.1
+lightning_haze_scale = 1.5
+lightning_haze_flash = 0.008
+lightning_core_emission = 0.8
+lightning_ship_intensity = 0.5
+lightning_far_chance = 0.4
+
+faceted_clouds = 1
+ice_crystal = 0
+key_light_source = 1
+key_light_colour = .55, .75, .85
+key_light_fixed_intensity = .80
+key_light_dir = .4, .8, -.3
+
+[NebulaStyle]
+; TAU37 FROST. Broad, translucent blue banks with folded white seams, based on
+; the ice exclusion shell. This profile is shared by the three Tau-37 fields.
+name = tau37_frost
+lightning_enabled = 0
+resolution_scale = 0.43
+max_volume_height = 414
+real_background = 1
+step_count = 70
+step_distribution = 1.19
+interleave_steps = 1
+jitter = 0
+density_scale = 0.8
+haze_transmittance_at_fog_distance = 0.4
+visibility_fade_start = 0
+visibility_fade_end = 0
+haze_albedo = 0.48
+haze_emission = 0.4
+haze_tail = 1
+cloud_density = 4.6
+coverage = 0.5
+cloud_scale_m = 0
+cloud_scale_fog_distances = 0.59
+cloud_softness = 0.44
+cloud_billow = 0.36
+layer_stretch = 1.15
+detail_scale = 4.7
+erosion = 0.46
+wispiness = 0.13
+warp = 0.99
+warp_scale = 1.41
+drift_scale = 0
+puff_texture_density = 0
+puff_texture_colour = 0
+puff_texture_scale = 4
+cloud_brightness = 0.68
+emission = 0.235
+vein_emission = 7.6
+ambient_scale = 0.95
+ao_strength = 0
+ao_distance = 0
+key_light_intensity = 0.9
+phase_g = 0.46
+phase_back_g = 0.3
+phase_back_weight = 0.2
+shadow_steps = 2
+shadow_density = 1.55
+ms_strength = 0.29
+powder_strength = 0.35
+exposure = 1.09
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+shell_noise = 0.05
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 120
+cloud_near_fade_end = 1040
+object_ambient_strength = 1
+object_ambient_scale = 1.0
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+background_scale = 1
+max_march_distance = 10000
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+sun_nebula_halo = 0.22
+sun_occlusion_halo = 0.18
+hybrid_clouds = 0
+hybrid_puff_alpha = 0.3
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+lightning_intensity_scale = 4
+lightning_frequency_scale = 0.3
+lightning_duration_scale = 0.7
+lightning_burst_chance = 0.1
+lightning_haze_scale = 1.5
+lightning_haze_flash = 0.008
+lightning_core_emission = 0.8
+lightning_ship_intensity = 0.5
+lightning_far_chance = 0.4
+faceted_clouds = 1
+ice_crystal = 0
+key_light_source = 1
+key_light_colour = 0.79, 0.84, 1
+key_light_fixed_intensity = 0.74
+key_light_dir = .4, .8, -.3
+
+[NebulaOverride]
+file = gen_tau23_neb1_nebula
+style = tau37_frost
+
+[NebulaOverride]
+file = gen_tau37_neb1_nebula
+style = tau37_frost
+
+[NebulaOverride]
+file = gen_tau37_neb2_nebula
+style = tau37_frost
+
+[NebulaOverride]
+file = gen_tau37_neb3_nebula
+style = tau37_frost
+; END TAU37 ICE
+
+[NebulaOverride]
+; Start at the first tunnel buoys (27 km), reach full exterior 600 m past the 35 km wall.
+file = sphere_nebula
+enabled = 1
+render_in_exclusion = 1
+exclusion_mist = 0.12
+exclusion_fade_inset = 8000
+exclusion_fade_distance = 600
+replace_fog_overlay = 1
+replace_fill_sheets = 1
+replace_object_fog = 1
+
+[NebulaOverride]
+; ASF HQ: reveal the station through the volume, including the near side of large objects.
+; Six mines per 200m cube: do not expand the authored 1000m field to the global 6000m cap.
+file = m13_asf_hq_nebula
+style = asf_currents
+enabled = 1
+; Fully enclosed field. Reach the opposite bank even when looking across
+; the entire 18 km pocket, then march another 4.5 km into the clouds.
+real_background = 0
+max_march_distance = 22500
+exclusion_object_fog = 1
+asteroid_spawn = 0
+extend_far_plane = 1
+replace_object_fog = 1
+replace_fog_overlay = 1
+
+[NebulaOverride]
+; Prometheus uses the authored mine range and reaches across the 17 km wall.
+file = m13_asf_prom_nebula
+style = tau4
+enabled = 1
+real_background = 0
+max_march_distance = 20500
+exclusion_object_fog = 1
+asteroid_spawn = 0
+extend_far_plane = 1
+replace_object_fog = 1
+replace_fog_overlay = 1
+
+[NebulaOverride]
+; Mission 8 ASF HQ uses its own nebula and mine field.
+file = m8_asf_hq_nebula
+style = asf_currents
+enabled = 1
+real_background = 0
+max_march_distance = 22500
+exclusion_object_fog = 1
+asteroid_spawn = 0
+extend_far_plane = 1
+replace_object_fog = 1
+replace_fog_overlay = 1
+
+[NebulaOverride]
+; Sphere2 inherits the continuous volume in its meshless 28km field exclusion.
+file = sphere2_nebula
+enabled = 1
+asteroid_spawn = 0
+replace_fog_overlay = 1
+replace_fill_sheets = 1
+replace_object_fog = 1
+
+[NebulaOverride]
+; Vienna now inherits the global continuous-exclusion policy.
+file = m11_vienna_nebula
+
+; BEGIN RH_MNH BADLANDS
+; Lines exclusion artwork baked into a periodic 128^3 density field (8 MiB on the GPU).
+; This separate style retains Generic's distances, exclusions, solar halo and object fog.
+[NebulaStyle]
+name = badlands
+badlands_clouds = 1
+; Low/off uses retail clouds. Medium caps the march at 64 steps.
+; High spends the measured headroom below Walker on finer pixels and less step noise.
+minimum_quality = 2
+resolution_scale = 0.42
+; Reserve the small filtering pass for asteroid-cut sun rays within Walker's budget.
+step_count = 74
+shadow_steps = 4
+upsample_blur = 1.15
+step_distribution = 1.4
+density_scale = 0.85
+haze_transmittance_at_fog_distance = 0.18
+haze_albedo = 0.35
+haze_emission = 0.12
+cloud_density = 5
+; Measured from the baked histogram: density ramp approximately 0.30 .. 0.60.
+coverage = 0.72255
+cloud_softness = 0.75821
+cloud_scale_fog_distances = 1
+cloud_scale_m = 0
+cloud_billow = 0
+layer_stretch = 1.15
+detail_scale = 3.5
+erosion = 0.12
+wispiness = 0.1
+warp = 0.3
+drift_scale = 20
+puff_texture_density = 0
+puff_texture_colour = 0
+cloud_colour_a = 0.13, 0.12, 0.24
+cloud_colour_b = 0.40, 0.36, 0.55
+; Actual system sun, dimmer wide glow; scene geometry cuts radial shafts in the fog.
+sun_halo_opacity = 0.6
+sun_shaft_strength = 0.45
+cloud_brightness = 0.9
+emission = 0.004
+ambient_scale = 2
+ao_strength = 0.5
+ao_distance = 0
+key_light_intensity = 2.4
+phase_g = 0.35
+phase_back_g = 0.2
+phase_back_weight = 0.2
+shadow_density = 1
+ms_strength = 0
+powder_strength = 0.3
+exposure = 1
+shell_noise = 0.04
+object_ambient_scale = 1.3
+hybrid_puff_alpha = 0.1
+sun_nebula_halo = 0.18
+sun_occlusion_halo = 0.15
+lightning_intensity_scale = 6
+lightning_frequency_scale = 0.4
+lightning_duration_scale = 0.8
+lightning_burst_chance = 0.15
+lightning_haze_flash = 0.01
+lightning_ship_intensity = 0.7
+real_background = 1
+visibility_fade_start = 0
+visibility_fade_end = 0
+haze_tail = 0
+shell_width = 0.35
+shell_cloud_falloff = 1
+far_cloud_softening = 0.8
+far_detail_fade = 0.2
+exterior_shell_density = 0.12
+exterior_shadow_density = 0.1
+cloud_near_fade_start = 120
+cloud_near_fade_end = 1500
+object_ambient_strength = 1
+ambient_blend_distance = 2500
+dynamic_asteroid_fade_fraction = 0.4
+dynamic_asteroid_fade_seconds = 0
+asteroid_fade_fraction = 0
+background_scale = 1
+max_march_distance = 10000
+cloud_distance_fade = 4000
+exterior_max_distance = 4000
+exterior_fade_distance = 4000
+lod_start_distance = 10000
+lod_end_distance = 70000
+replace_object_fog = 0
+replace_fog_overlay = 0
+use_sun_burnthrough = 1
+hybrid_clouds = 1
+exterior_radius_fraction = 0.1
+halo_extent = 0.02
+halo_density = 0.005
+replace_clouds = 1
+
+[NebulaOverride]
+file = gen_rh_mnh_neb1_nebula
+style = badlands
+
+[NebulaOverride]
+file = gen_rh_mnh_neb2_nebula
+style = badlands
+
+[NebulaOverride]
+file = gen_rh_kgb_neb2_nebula
+style = badlands
+; END RH_MNH BADLANDS
