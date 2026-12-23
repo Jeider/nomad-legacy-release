@@ -1,0 +1,1929 @@
+[SystemInfo]
+name = co_cur
+space_color = 10, 15, 35
+local_faction = co_grp
+
+[TexturePanels]
+file = universe\heavens\shapes.ini
+
+[Dust]
+spacedust = Dust
+
+[Music]
+space = music_iw_space
+danger = music_iw_danger
+battle = music_iw_battle
+
+[Ambient]
+color = 10, 15, 35
+
+[Background]
+nebulae = solar\stars_mod\co_cur_nebula.cmp
+complex_stars = solar\stars_mod\new_generic.cmp
+basic_stars = solar\stars_mod\new_generic.cmp
+
+[LightSource]
+nickname = co_cur_system_light
+pos = -31, 0, -48
+color = 110, 255, 255
+range = 80000
+type = DIRECTIONAL
+atten_curve = DYNAMIC_DIRECTION
+
+[zone]
+nickname = zone_co_cur_system_status
+pos = 0, 0, 0
+shape = SPHERE
+size = 100000
+property_flags = 512 ;lava - MILITARY
+;property_flags = 256 ;ice - TRADING
+;property_flags = 2048 ;crystal - GASMINING
+
+
+
+
+[Asteroids]
+file = solar\ASTEROIDS_MOD\GENERATED\co_cur_ast1_asteroids.ini
+zone = Zone_co_cur_ast1_asteroids
+
+[Asteroids]
+file = solar\ASTEROIDS_MOD\GENERATED\co_cur_ast2_asteroids.ini
+zone = Zone_co_cur_ast2_asteroids
+
+[Asteroids]
+file = solar\ASTEROIDS_MOD\GENERATED\co_cur_ast3_asteroids.ini
+zone = Zone_co_cur_ast3_asteroids
+
+[Asteroids]
+file = solar\ASTEROIDS_MOD\GENERATED\co_cur_ast4_asteroids.ini
+zone = Zone_co_cur_ast4_asteroids
+
+[Asteroids]
+file = solar\ASTEROIDS_MOD\GENERATED\co_cur_ast5_asteroids.ini
+zone = Zone_co_cur_ast5_asteroids
+
+[Asteroids]
+file = solar\ASTEROIDS_MOD\GENERATED\co_cur_ast6_asteroids.ini
+zone = Zone_co_cur_ast6_asteroids
+
+[Object]
+nickname = co_cur_sun_1
+pos = 0.0, 0.0, 0.0
+rotate = 0, 0, 0
+archetype = sun_2000
+loadout = med_blue_sun_fx
+
+star = sm_white_sun
+atmosphere_range = 11000
+ids_name = 160402
+ids_info = 160403
+
+[Object]
+nickname = co_cur_planet_1
+pos = 30000.0, 0.0, 10000.0
+rotate = 0, 0, 0
+archetype = planet_desormed_4000
+
+atmosphere_range = 4350
+spin = 0, 0.01, 0
+ids_name = 69716
+ids_info = 69717
+
+[Object]
+nickname = co_cur_planet_1_planet_circle
+pos = 30000.0, 10.0, 10000.0
+rotate = 0, 30, 0
+archetype = planet_4000_circle
+spin = 0, 0.01, 0
+parent = co_cur_planet_1
+
+[Object]
+nickname = co_cur_02
+pos = 22621.00000, 500.00000, 10011.00000
+rotate = 0, 0, 0
+archetype = space_police01
+ids_name = 69718
+ids_info = 69719
+dock_with = co_cur_02_base
+reputation = co_grp
+behavior = NOTHING
+base = co_cur_02_base
+space_costume = sh_female1_head_gen, pl_female2_journeyman_body
+voice = dispatcher02
+
+[Object]
+nickname = co_cur_02_tankdmg1
+pos = 23586.50000, 167.00000, 9988.50000
+rotate = 0, 0, 0
+archetype = batch_terraform_fc6262a9_structure1
+parent = co_cur_02
+
+[Object]
+nickname = co_cur_02_SPHERE
+pos = 23000.00000, 0.00000, 10000.00000
+rotate = 0, 0, 0
+archetype = sw_center_250
+parent = co_cur_02
+
+[Object]
+nickname = co_cur_02_xgird01
+pos = 22322.50000, -22.50000, 10007.00000
+rotate = 0, 0, 0
+archetype = batch_terraform_fc6262a9_structure0
+parent = co_cur_02
+
+[Object]
+nickname = co_cur_02_tube03
+pos = 23900.00000, -200.00000, 9965.00000
+rotate = 16, 87, -170
+archetype = space_short_tube
+parent = co_cur_02
+
+[;Object]
+nickname = co_cur_02_tube01_tanks
+pos = 23928.00000, 140.00000, 10205.00000
+rotate = 85, 59, -93
+archetype = space_tube_hidden_connect
+loadout = space_tube_tanks
+parent = co_cur_02
+
+[;Object]
+nickname = co_cur_02_tube02_tanks
+pos = 23910.00000, 135.00000, 9726.00000
+rotate = 85, -60, -86
+archetype = space_tube_hidden_connect
+loadout = space_tube_tanks
+parent = co_cur_02
+
+[Object]
+nickname = co_cur_02_TOWER_controlA01
+pos = 21877.50000, 0.50000, 10031.50000
+rotate = 0, 0, 0
+archetype = batch_terraform_fc6262a9_tower0
+parent = co_cur_02
+
+
+
+[Object]
+nickname = co_cur_02_col_structure1_collision00
+pos = 23240.46916, -70.83291, 9966.68836
+rotate = 0, 0, 0
+archetype = batch_terraform_fc6262a9_structure1_collision00
+parent = co_cur_02
+
+[Object]
+nickname = co_cur_02_col_structure1_collision01
+pos = 23542.69000, 163.80021, 9988.53437
+rotate = 0, 0, 0
+archetype = batch_terraform_fc6262a9_structure1_collision01
+parent = co_cur_02
+
+[Object]
+nickname = co_cur_02_col_structure0_collision00
+pos = 22620.85027, 145.88645, 10013.57269
+rotate = 0, 0, 0
+archetype = batch_terraform_fc6262a9_structure0_collision00
+parent = co_cur_02
+
+[Object]
+nickname = co_cur_02_col_structure0_collision01
+pos = 22516.39416, -1.51053, 10014.21968
+rotate = 0, 0, 0
+archetype = batch_terraform_fc6262a9_structure0_collision01
+parent = co_cur_02
+
+[Object]
+nickname = co_cur_02_col_structure0_collision02
+pos = 21857.67181, -219.34785, 10043.96430
+rotate = 0, 0, 0
+archetype = batch_terraform_fc6262a9_structure0_collision02
+parent = co_cur_02
+
+[Object]
+nickname = co_cur_02_col_structure0_collision03
+pos = 21926.62130, -72.22282, 10105.16360
+rotate = 0, 0, 0
+archetype = batch_terraform_fc6262a9_structure0_collision03
+parent = co_cur_02
+
+[Object]
+nickname = co_cur_02_col_structure0_collision04
+pos = 21946.27978, 110.40444, 10084.42246
+rotate = 0, 0, 0
+archetype = batch_terraform_fc6262a9_structure0_collision04
+parent = co_cur_02
+
+[Object]
+nickname = co_cur_02_col_structure0_collision05
+pos = 22435.93720, -24.06167, 10007.81603
+rotate = 0, 0, 0
+archetype = batch_terraform_fc6262a9_structure0_collision05
+parent = co_cur_02
+
+[Object]
+nickname = co_cur_02_col_tower0_collision00
+pos = 21872.55026, 1.29934, 10031.20311
+rotate = 0, 0, 0
+archetype = batch_terraform_fc6262a9_tower0_collision00
+parent = co_cur_02
+
+
+[Object]
+nickname = co_cur_bgcmx_01_telescope_1
+ids_name = 216606
+pos = 19670.06699, 120.00000, 13336.67093
+rotate = 0.0000000, -255.0000000, 0.0000000
+archetype = telescope_no_target
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_2
+ids_name = 216617
+pos = 19674.06699, 0.00000, 13334.67093
+rotate = 0.0000000, -60.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_4
+ids_name = 216617
+pos = 20974.06699, 0.00000, 12669.67093
+rotate = 0.0000000, -60.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_5
+ids_name = 216617
+pos = 23500.06699, 100.00000, 11631.67093
+rotate = 0.0000000, -100.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_6
+ids_name = 216617
+pos = 24357.06699, 125.00000, 12293.67093
+rotate = 0.0000000, -130.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_7
+ids_name = 216617
+pos = 24914.06699, 150.00000, 12945.67093
+rotate = 10.0000000, -170.0000000, 2.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_8
+ids_name = 216617
+pos = 24755.06699, 100.00000, 13873.67093
+rotate = 0.0000000, -185.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_9
+ids_name = 216617
+pos = 25127.06699, 75.00000, 14690.67093
+rotate = 0.0000000, -150.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_10
+ids_name = 216617
+pos = 24895.06699, 0.00000, 15862.67093
+rotate = 0.0000000, -220.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_11
+ids_name = 216617
+pos = 24190.06699, -25.00000, 16281.67093
+rotate = 0.0000000, -230.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_12
+ids_name = 216617
+pos = 23495.06699, -50.00000, 17779.67093
+rotate = 0.0000000, -245.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_13
+ids_name = 216617
+pos = 22580.06699, -200.00000, 18112.67093
+rotate = 0.0000000, -250.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_14
+ids_name = 216617
+pos = 21773.06699, -25.00000, 18026.67093
+rotate = 0.0000000, -290.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_15
+ids_name = 216617
+pos = 20958.06699, -25.00000, 16952.67093
+rotate = 0.0000000, -280.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_16
+ids_name = 216617
+pos = 19648.06699, 50.00000, 16714.67093
+rotate = 0.0000000, -295.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_17
+ids_name = 216617
+pos = 19024.06699, 200.00000, 15689.67093
+rotate = 0.0000000, -355.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_18
+ids_name = 216617
+pos = 18878.06699, -50.00000, 14553.67093
+rotate = -173.0000000, -130.0000000, -176.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_19
+ids_name = 216617
+pos = 22195.06699, 50.00000, 11852.67093
+rotate = 0.0000000, -60.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_20
+ids_name = 216617
+pos = 23720.06699, 0.00000, 16962.67093
+rotate = 0.0000000, -205.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_21
+ids_name = 216617
+pos = 21396.06699, -75.00000, 17465.67093
+rotate = 0.0000000, -330.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_22
+ids_name = 216617
+pos = 20218.06699, 0.00000, 17088.67093
+rotate = 0.0000000, -270.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_track_ring_23
+ids_name = 216617
+pos = 19075.06699, 100.00000, 16473.67093
+rotate = 0.0000000, -335.0000000, 0.0000000
+archetype = track_ring
+ids_info = 66614
+
+[Object]
+nickname = co_cur_bgcmx_01_nav_buoy_2
+ids_name = 261162
+pos = 19819.06699, 200.00000, 13621.67093
+archetype = nav_buoy_non_targetable
+ids_info = 66147
+
+[Object]
+nickname = co_cur_bgcmx_01_nav_buoy_4
+ids_name = 261162
+pos = 19716.06699, -200.00000, 13426.67093
+archetype = nav_buoy_non_targetable
+ids_info = 66147
+
+[Object]
+nickname = co_cur_bgcmx_01_nav_buoy_6
+ids_name = 261162
+pos = 19610.06699, 200.00000, 13220.67093
+archetype = nav_buoy_non_targetable
+ids_info = 66147
+
+[Object]
+nickname = co_cur_bgcmx_01_nav_buoy_8
+ids_name = 261162
+pos = 19518.06699, -200.00000, 13039.67093
+archetype = nav_buoy_non_targetable
+ids_info = 66147
+
+[Object]
+nickname = co_cur_bgcmx_01_nav_buoy_9
+ids_name = 261162
+pos = 19797.06699, -200.00000, 13601.67093
+archetype = nav_buoy_non_targetable
+ids_info = 66147
+
+[Object]
+nickname = co_cur_bgcmx_01_nav_buoy_12
+ids_name = 261162
+pos = 19718.06699, 200.00000, 13426.67093
+archetype = nav_buoy_non_targetable
+ids_info = 66147
+
+[Object]
+nickname = co_cur_bgcmx_01_nav_buoy_14
+ids_name = 261162
+pos = 19610.06699, -200.00000, 13221.67093
+archetype = nav_buoy_non_targetable
+ids_info = 66147
+
+[Object]
+nickname = co_cur_bgcmx_01_nav_buoy_16
+ids_name = 261162
+pos = 19514.06699, 200.00000, 13034.67093
+archetype = nav_buoy_non_targetable
+ids_info = 66147
+
+[Object]
+nickname = co_cur_static_staticobj_1
+pos = -17000.0, 0.0, -25000.0
+rotate = 30.0, 185.0, 100.0
+archetype = co_cur_xxxlarge_asteroid2
+loadout = co_cur_ast_a02_lock2
+
+
+[Object]
+nickname = co_cur_static_staticobj_2
+pos = -25000.0, 0.0, -17000.0
+rotate = -150.0, 0.0, 0.0
+archetype = co_cur_xxxlarge_asteroid
+loadout = co_cur_ast_a01_lock3
+
+
+[Object]
+nickname = co_cur_static_staticobj_3
+pos = -22000.0, 0.0, -35000.0
+rotate = 0.0, -50.0, 150.0
+archetype = co_cur_xxxlarge_asteroid
+loadout = co_cur_ast_a01_lock2
+
+
+[Object]
+nickname = co_cur_static_staticobj_4
+pos = -35000.0, 0.0, -28000.0
+rotate = 0.0, 50.0, 0.0
+archetype = co_cur_xxxlarge_asteroid
+loadout = co_cur_ast_a01_lock2
+
+
+[Object]
+nickname = co_cur_static_staticobj_4_related_suprise1
+pos = -35071.767, -150.000, -27603.327
+rotate = 119.000, 372.000, 288.000
+archetype = suprise_pi_freighter
+visit = 16
+
+[Object]
+nickname = co_cur_static_staticobj_4_related_suprise2
+pos = -35019.814, -250.000, -27820.815
+rotate = 266.000, 395.000, 201.000
+archetype = suprise_bw_elite2
+visit = 16
+
+[Object]
+nickname = co_cur_static_staticobj_5
+pos = -10000.0, 0.0, 23000.0
+rotate = -130.0, 15.0, -200.0
+archetype = co_cur_xxxlarge_asteroid
+loadout = co_cur_ast_a01_lock1
+
+
+[Object]
+nickname = co_cur_static_staticobj_6
+pos = -24000.0, 0.0, 30000.0
+rotate = -130.0, 185.0, 0.0
+archetype = co_cur_xxxlarge_asteroid
+loadout = co_cur_ast_a01_lock3
+
+
+[Object]
+nickname = co_cur_static_staticobj_7
+pos = -14000.0, 0.0, 32000.0
+rotate = 0.0, 0.0, 0.0
+archetype = co_cur_xxxlarge_asteroid2
+loadout = co_cur_ast_a02_lock2
+
+
+[Object]
+nickname = co_cur_static_staticobj_7_related_suprise3
+pos = -13885.000, -55.000, 32210.000
+rotate = 300.000, 149.000, 219.000
+archetype = suprise_bw_freighter
+visit = 16
+
+[Object]
+nickname = co_cur_static_staticobj_7_related_suprise4
+pos = -14250.000, 310.000, 32100.000
+rotate = 79.000, 137.000, 239.000
+archetype = suprise_pi_elite
+visit = 16
+
+[Object]
+nickname = co_cur_static_staticobj_7_related_suprise5
+pos = -14450.000, 150.000, 31800.000
+rotate = 95.000, 260.000, 226.000
+archetype = suprise_bw_fighter
+visit = 16
+
+[Object]
+nickname = co_cur_01
+pos = -25000.0, 0.0, -25000.0
+rotate = 0.0, 50.0, 0.0
+archetype = co_cur_base_large01
+loadout = co_base_rock_large01_pi_01
+ids_name = 69721
+ids_info = 69722
+dock_with = co_cur_01_base
+reputation = co_grp
+behavior = NOTHING
+base = co_cur_01_base
+space_costume = pi_pirate3_head_hurt, pi_pirate8_body
+voice = dispatcher01
+
+[Object]
+nickname = co_cur_metro01_asteroid
+pos = -20000.000, 0.000, 38000.000 
+rotate = 0, 0.0, 0
+archetype = co_cur_xxxlarge_asteroid3
+loadout = co_cur_ast_a03_lock1
+
+[Object]
+nickname = co_cur_metro01_driller
+pos = -20490.000, -400.000, 37450.000 
+rotate = -30.000, -120.000, 0.000
+archetype = space_co_mining_module_driller
+loadout = co_mining_module_driller
+ids_name = 261161
+ids_info = 1
+reputation = co_grp
+behavior = NOTHING
+
+
+[Object]
+nickname = co_cur_metro02_asteroid
+pos = -5000.000, 0.000, 30000.000 
+rotate = 0, -100.0, 0
+archetype = co_cur_xxxlarge_asteroid4
+loadout = co_cur_ast_a04_lock1
+
+[Object]
+nickname = co_cur_metro02_driller
+pos = -5044.851, -235.000, 30311.951 
+rotate = -20.000, 20.000, 0.000
+archetype = space_co_mining_module_driller
+loadout = co_mining_module_driller
+ids_name = 261161
+ids_info = 1
+reputation = co_grp
+behavior = NOTHING
+
+
+[Object]
+nickname = co_cur_metro03_asteroid
+pos = -9000.000, 0.000, 38000.000 
+rotate = 0, 240.0, 0
+archetype = co_cur_xxxlarge_asteroid3
+loadout = co_cur_ast_a03_lock1
+
+[Object]
+nickname = co_cur_metro03_driller
+pos = -8278.686, -400.000, 37850.648 
+rotate = -30.000, 120.000, 0.000
+archetype = space_co_mining_module_driller
+loadout = co_mining_module_driller
+ids_name = 261161
+ids_info = 1
+reputation = co_grp
+behavior = NOTHING
+
+
+[Object]
+nickname = co_cur_metro04_asteroid
+pos = -18000.000, 0.000, 24000.000 
+rotate = 0, 180.0, 0
+archetype = co_cur_xxxlarge_asteroid4
+loadout = co_cur_ast_a04_lock1
+
+[Object]
+nickname = co_cur_metro04_driller
+pos = -18315.000, -235.000, 24010.000 
+rotate = -20.000, 300.000, 0.000
+archetype = space_co_mining_module_driller
+loadout = co_mining_module_driller
+ids_name = 261161
+ids_info = 1
+reputation = co_grp
+behavior = NOTHING
+
+
+[Object]
+nickname = co_cur_61
+pos = 10000.0, 0.0, -12000.0
+rotate = 0, -80, 0
+archetype = solar_plant_old
+loadout = solar_plant_br
+ids_name = 69724
+ids_info = 69725
+dock_with = co_cur_61_base
+reputation = fc_uk_grp
+behavior = NOTHING
+base = co_cur_61_base
+voice = dispatcher03
+space_costume = , robot_body_E
+
+[Object]
+nickname = co_cur_61_storage01
+pos = 10750.343, 6.000, -12525.396 
+rotate = 0, 145, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator02
+
+
+[Object]
+nickname = co_cur_61_storage02
+pos = 10906.195, -65.000, -11888.733 
+rotate = 0, 40, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator01
+
+
+[Object]
+nickname = co_cur_61_storage03
+pos = 10697.002, -24.000, -11252.557 
+rotate = 0, 15, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator00
+
+
+[Object]
+nickname = co_cur_61_storage04
+pos = 10000.000, 62.000, -11094.000 
+rotate = 0, 161, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator02
+
+
+[Object]
+nickname = co_cur_61_storage05
+pos = 9320.573, -81.000, -11190.291 
+rotate = 0, 309, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator00
+
+
+[Object]
+nickname = co_cur_61_storage06
+pos = 9057.539, 60.000, -11833.819 
+rotate = 0, 42, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator01
+
+
+[Object]
+nickname = co_cur_61_storage07
+pos = 9257.958, -45.000, -12463.679 
+rotate = 0, 341, 0
+archetype = solar_satellite_core_ultra
+loadout = co_cur_61_base_gen_open_key
+
+
+[Object]
+nickname = co_cur_61_storage08
+pos = 9689.501, 38.000, -13015.596 
+rotate = 0, 195, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator00
+
+
+[Object]
+nickname = co_cur_62
+pos = -15000.0, 0.0, 0.0
+rotate = 0, -238, 0
+archetype = solar_plant_old
+loadout = solar_plant_br
+ids_name = 69727
+ids_info = 69728
+dock_with = co_cur_62_base
+reputation = fc_uk_grp
+behavior = NOTHING
+base = co_cur_62_base
+voice = dispatcher03
+space_costume = , robot_body_E
+
+[Object]
+nickname = co_cur_62_storage01
+pos = -15106.096, 23.000, -1009.440 
+rotate = 0, 144, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator00
+
+
+[Object]
+nickname = co_cur_62_storage02
+pos = -14485.543, -35.000, -762.715 
+rotate = 0, 147, 0
+archetype = solar_satellite_core_ultra
+loadout = co_cur_62_base_gen_open_key
+
+
+[Object]
+nickname = co_cur_62_storage03
+pos = -14016.664, 78.000, -138.199 
+rotate = 0, 262, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator03
+
+
+[Object]
+nickname = co_cur_62_storage04
+pos = -14235.479, 13.000, 555.457 
+rotate = 0, 145, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator00
+
+
+[Object]
+nickname = co_cur_62_storage05
+pos = -14800.478, 70.000, 1131.544 
+rotate = 0, 177, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator02
+
+
+[Object]
+nickname = co_cur_62_storage06
+pos = -15563.242, 0.000, 695.546 
+rotate = 0, 164, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator00
+
+
+[Object]
+nickname = co_cur_62_storage07
+pos = -16083.289, -66.000, 191.013 
+rotate = 0, 331, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator02
+
+
+[Object]
+nickname = co_cur_62_storage08
+pos = -15843.509, 14.000, -487.000 
+rotate = 0, 160, 0
+archetype = solar_satellite_core
+loadout = solar_plant_activator02
+
+
+[Object]
+nickname = co_cur_03
+pos = 15000.0, 0.0, -38000.0
+rotate = 0, 0, 0
+archetype = co_cur_base_medium03
+ids_name = 69730
+ids_info = 69731
+dock_with = co_cur_03_base
+reputation = bh_grp_br
+behavior = NOTHING
+base = co_cur_03_base
+space_costume = pl_female5_head, pl_female2_peasant_body
+voice = dispatcher02
+
+[Object]
+nickname = co_cur_51
+pos = 30000.0, 0.0, 35000.0
+rotate = 0, -102, 0
+archetype = co_cur_base_medium01
+ids_name = 69733
+ids_info = 69734
+dock_with = co_cur_51_base
+reputation = fc_uk_grp
+behavior = NOTHING
+base = co_cur_51_base
+voice = dispatcher03
+space_costume = , robot_body_A
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_1
+pos = 8606.00000, 3.00000, -13480.00000
+rotate = -61, 49, -147
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_2
+pos = 8650.00000, 82.00000, -12945.00000
+rotate = -76, -180, -140
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_4
+pos = 8592.00000, -119.00000, -12288.00000
+rotate = 112, 146, -61
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_5
+pos = 8532.00000, -87.00000, -11736.00000
+rotate = 37, -155, 84
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_6
+pos = 8570.00000, 125.00000, -11356.00000
+rotate = -51, -48, 110
+archetype = suprise_pi_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_9
+pos = 8993.00000, -198.00000, -13481.00000
+rotate = 81, 108, 10
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_10
+pos = 9090.00000, -70.00000, -12962.00000
+rotate = 26, -164, -3
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_11
+pos = 9065.00000, 66.00000, -12612.00000
+rotate = -57, 24, -6
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_12
+pos = 9028.00000, 190.00000, -12246.00000
+rotate = 91, 82, -13
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_13
+pos = 8938.00000, -165.00000, -11832.00000
+rotate = 93, 29, -148
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_15
+pos = 8921.00000, -199.00000, -10989.00000
+rotate = 102, 126, -147
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_16
+pos = 8974.00000, 80.00000, -10700.00000
+rotate = 35, -24, -83
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_17
+pos = 9313.00000, -121.00000, -13444.00000
+rotate = 88, -150, -131
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_18
+pos = 9415.00000, 32.00000, -13019.00000
+rotate = 40, 174, -29
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_19
+pos = 9468.00000, 25.00000, -12504.00000
+rotate = 166, -169, -161
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_20
+pos = 9449.00000, -192.00000, -12110.00000
+rotate = -35, -73, -8
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_21
+pos = 9494.00000, 168.00000, -11814.00000
+rotate = 3, 172, 8
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_22
+pos = 9327.00000, 80.00000, -11330.00000
+rotate = 24, 167, -87
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_24
+pos = 9443.00000, -102.00000, -10688.00000
+rotate = 23, -162, 76
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_25
+pos = 9769.00000, -171.00000, -13498.00000
+rotate = -168, -73, 176
+archetype = suprise_pi_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_26
+pos = 9749.00000, -150.00000, -12939.00000
+rotate = -67, 41, 177
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_27
+pos = 9752.00000, 132.00000, -12636.00000
+rotate = -117, 138, -104
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_28
+pos = 9868.00000, 162.00000, -12282.00000
+rotate = -143, 53, 158
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_30
+pos = 9814.00000, 6.00000, -11495.00000
+rotate = -174, 17, 77
+archetype = suprise_pi_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_32
+pos = 9872.00000, 57.00000, -10626.00000
+rotate = 143, -132, -180
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_33
+pos = 10103.00000, 19.00000, -13498.00000
+rotate = -160, 177, -45
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_34
+pos = 10157.00000, 107.00000, -13019.00000
+rotate = -139, -176, -29
+archetype = suprise_pi_fighter
+loadout = co_cur_solar_suprise_key_co_cur_61_base_unlock_loadout_1
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_35
+pos = 10173.00000, -52.00000, -12535.00000
+rotate = -78, -56, -166
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_37
+pos = 10152.00000, 122.00000, -11807.00000
+rotate = -142, -125, -149
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_38
+pos = 10143.00000, -91.00000, -11367.00000
+rotate = -93, -42, -25
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_39
+pos = 10290.00000, 79.00000, -11100.00000
+rotate = 80, -49, 64
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_40
+pos = 10212.00000, 148.00000, -10509.00000
+rotate = 165, -38, 105
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_41
+pos = 10628.00000, 124.00000, -13495.00000
+rotate = -10, 180, 174
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_42
+pos = 10678.00000, 181.00000, -13046.00000
+rotate = -86, 45, -140
+archetype = suprise_pi_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_43
+pos = 10505.00000, 139.00000, -12609.00000
+rotate = -164, 38, 146
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_44
+pos = 10695.00000, 9.00000, -12131.00000
+rotate = 93, -154, -114
+archetype = suprise_pi_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_45
+pos = 10522.00000, -150.00000, -11878.00000
+rotate = 131, 75, -19
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_46
+pos = 10550.00000, 163.00000, -11350.00000
+rotate = -129, -169, 19
+archetype = suprise_pi_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_47
+pos = 10621.00000, 174.00000, -11100.00000
+rotate = -116, 99, 15
+archetype = suprise_pi_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_48
+pos = 10514.00000, -170.00000, -10634.00000
+rotate = 107, 31, 4
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_50
+pos = 10913.00000, 121.00000, -12990.00000
+rotate = 111, 98, 86
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_51
+pos = 10975.00000, -143.00000, -12624.00000
+rotate = 35, -106, 81
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_52
+pos = 11051.00000, -196.00000, -12174.00000
+rotate = 157, -3, -40
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_54
+pos = 11008.00000, -49.00000, -11433.00000
+rotate = 131, 154, -165
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_55
+pos = 11066.00000, 57.00000, -10905.00000
+rotate = -71, 16, -37
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_56
+pos = 11097.00000, 40.00000, -10700.00000
+rotate = 102, 156, 173
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_57
+pos = 11344.00000, 166.00000, -13308.00000
+rotate = -94, -149, 111
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_58
+pos = 11395.00000, -153.00000, -13082.00000
+rotate = -89, 62, 42
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_59
+pos = 11489.00000, 46.00000, -12608.00000
+rotate = 72, 93, 133
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_60
+pos = 11447.00000, -128.00000, -12170.00000
+rotate = -148, 43, 177
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_61
+pos = 11398.00000, 112.00000, -11709.00000
+rotate = 84, -1, 1
+archetype = suprise_pi_elite
+loadout = co_cur_solar_suprise_key_co_cur_61_base_unlock_loadout_1
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_62
+pos = 11380.00000, -137.00000, -11431.00000
+rotate = -173, 2, -91
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_63
+pos = 11366.00000, 25.00000, -11077.00000
+rotate = -50, -110, -61
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar1_reward_field_suprise_64
+pos = 11464.00000, 183.00000, -10660.00000
+rotate = -84, 127, 92
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_1
+pos = -16330.00000, 19.00000, -1370.00000
+rotate = -91, -135, -115
+archetype = suprise_co_elite
+loadout = co_cur_solar_suprise_key_co_cur_62_base_unlock_loadout_1
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_2
+pos = -16396.00000, 42.00000, -1062.00000
+rotate = -88, -45, 6
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_3
+pos = -16438.00000, 4.00000, -606.00000
+rotate = -55, -91, -78
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_4
+pos = -16341.00000, 81.00000, -137.00000
+rotate = -66, -89, 19
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_5
+pos = -16398.00000, -20.00000, 226.00000
+rotate = -19, -84, 6
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_6
+pos = -16407.00000, -136.00000, 620.00000
+rotate = -117, -149, -92
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_7
+pos = -16382.00000, 48.00000, 1059.00000
+rotate = 72, 135, -158
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_8
+pos = -16418.00000, 140.00000, 1468.00000
+rotate = 126, -87, -126
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_9
+pos = -15992.00000, 125.00000, -1337.00000
+rotate = -42, -174, 33
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_10
+pos = -16073.00000, -110.00000, -954.00000
+rotate = -179, 31, -31
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_11
+pos = -15912.00000, 122.00000, -653.00000
+rotate = 162, -99, 32
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_12
+pos = -15912.00000, 76.00000, -294.00000
+rotate = 161, 27, 49
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_13
+pos = -16040.00000, 158.00000, 159.00000
+rotate = 131, -91, -127
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_14
+pos = -15954.00000, -195.00000, 519.00000
+rotate = -62, -129, -54
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_15
+pos = -16087.00000, 16.00000, 976.00000
+rotate = 102, 156, -3
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_16
+pos = -16023.00000, -87.00000, 1321.00000
+rotate = 132, 133, -47
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_17
+pos = -15587.00000, 35.00000, -1421.00000
+rotate = 27, -65, -165
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_18
+pos = -15674.00000, 73.00000, -1092.00000
+rotate = 167, 70, -90
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_19
+pos = -15597.00000, 107.00000, -516.00000
+rotate = -175, 119, -152
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_20
+pos = -15610.00000, -20.00000, -294.00000
+rotate = 58, -41, 158
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_21
+pos = -15673.00000, -7.00000, 284.00000
+rotate = 74, 23, -10
+archetype = suprise_pi_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_22
+pos = -15615.00000, -59.00000, 577.00000
+rotate = 134, 102, 123
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_23
+pos = -15639.00000, 173.00000, 1021.00000
+rotate = 76, -20, 159
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_24
+pos = -15520.00000, -44.00000, 1304.00000
+rotate = 39, -116, 177
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_26
+pos = -15219.00000, 44.00000, -1057.00000
+rotate = -18, -177, 96
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_27
+pos = -15294.00000, -163.00000, -510.00000
+rotate = -41, -173, 34
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_28
+pos = -15181.00000, 111.00000, -276.00000
+rotate = -89, 12, -42
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_29
+pos = -15126.00000, -41.00000, 186.00000
+rotate = 78, 150, 137
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_31
+pos = -15118.00000, -12.00000, 968.00000
+rotate = -102, -17, 38
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_32
+pos = -15157.00000, 128.00000, 1473.00000
+rotate = -147, 148, 99
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_33
+pos = -14896.00000, 27.00000, -1468.00000
+rotate = -145, -20, 64
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_34
+pos = -14759.00000, 34.00000, -998.00000
+rotate = 129, -166, -77
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_35
+pos = -14839.00000, 160.00000, -689.00000
+rotate = -38, 71, 88
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_36
+pos = -14781.00000, 39.00000, -234.00000
+rotate = 124, 151, 22
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_37
+pos = -14735.00000, -34.00000, 106.00000
+rotate = 161, 74, 96
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_39
+pos = -14716.00000, 100.00000, 1057.00000
+rotate = -153, -154, 18
+archetype = suprise_pi_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_40
+pos = -14744.00000, -143.00000, 1322.00000
+rotate = 9, -41, -156
+archetype = suprise_pi_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_41
+pos = -14497.00000, 41.00000, -1434.00000
+rotate = 7, -27, 153
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_43
+pos = -14338.00000, 35.00000, -536.00000
+rotate = 12, -68, -106
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_45
+pos = -14454.00000, -70.00000, 118.00000
+rotate = -16, -109, 70
+archetype = suprise_pi_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_46
+pos = -14455.00000, -185.00000, 576.00000
+rotate = -92, -9, -104
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_47
+pos = -14414.00000, -149.00000, 1008.00000
+rotate = -128, 102, -143
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_48
+pos = -14452.00000, 188.00000, 1324.00000
+rotate = -33, -165, 169
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_49
+pos = -14089.00000, 91.00000, -1358.00000
+rotate = -11, -88, 71
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_50
+pos = -14065.00000, 129.00000, -1022.00000
+rotate = 172, 27, -144
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_51
+pos = -14079.00000, 42.00000, -594.00000
+rotate = 40, 162, -138
+archetype = suprise_co_elite2
+loadout = co_cur_solar_suprise_key_co_cur_62_base_unlock_loadout_1
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_52
+pos = -14048.00000, 26.00000, -155.00000
+rotate = -174, -27, -96
+archetype = suprise_co_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_54
+pos = -13974.00000, 69.00000, 505.00000
+rotate = -170, 74, 48
+archetype = suprise_pi_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_55
+pos = -14070.00000, 134.00000, 973.00000
+rotate = 23, 93, -101
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_56
+pos = -13958.00000, -63.00000, 1334.00000
+rotate = 32, 173, 126
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_59
+pos = -13519.00000, -100.00000, -505.00000
+rotate = -146, 33, -100
+archetype = suprise_pi_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_60
+pos = -13594.00000, 175.00000, -233.00000
+rotate = 64, 25, -62
+archetype = suprise_co_fighter
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_61
+pos = -13698.00000, 136.00000, 127.00000
+rotate = 163, -75, -44
+archetype = suprise_pi_elite
+
+[Object]
+nickname = co_cur_field_solar2_reward_field_suprise_64
+pos = -13555.00000, -165.00000, 1321.00000
+rotate = -158, 93, -150
+archetype = suprise_co_elite2
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_1
+pos = 10851.00000, -210.00000, -41485.00000
+rotate = 118, -19, 110
+archetype = co_cur_static_large_ast04
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_2
+pos = 11068.00000, 320.00000, -38882.00000
+rotate = 101, 73, -20
+archetype = co_cur_static_large_ast03
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_3
+pos = 11506.00000, -359.00000, -36402.00000
+rotate = 21, 159, 173
+archetype = co_cur_static_large_ast03
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_4
+pos = 11412.00000, 4.00000, -34309.00000
+rotate = 100, 174, 51
+archetype = co_cur_static_large_ast02
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_5
+pos = 14159.00000, -607.00000, -41725.00000
+rotate = 126, 8, -92
+archetype = co_cur_static_large_ast01
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_6
+pos = 14121.00000, 742.00000, -39547.00000
+rotate = -28, -15, 26
+archetype = co_cur_static_large_ast03
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_7
+pos = 14128.00000, 413.00000, -36812.00000
+rotate = 37, 124, -71
+archetype = co_cur_static_large_ast01
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_8
+pos = 13887.00000, -292.00000, -34097.00000
+rotate = 163, 5, 23
+archetype = co_cur_static_large_ast01
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_9
+pos = 16652.00000, -1.00000, -42088.00000
+rotate = 31, 81, 31
+archetype = co_cur_static_large_ast02
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_10
+pos = 15907.00000, 477.00000, -39742.00000
+rotate = 95, 122, 104
+archetype = co_cur_static_large_ast02
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_11
+pos = 15975.00000, 106.00000, -37119.00000
+rotate = -86, 107, 107
+archetype = co_cur_static_large_ast04
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_12
+pos = 15949.00000, 710.00000, -33931.00000
+rotate = -167, -61, -70
+archetype = co_cur_static_large_ast01
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_13
+pos = 18575.00000, 518.00000, -42017.00000
+rotate = -147, 147, -45
+archetype = co_cur_static_large_ast01
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_14
+pos = 18975.00000, -347.00000, -39677.00000
+rotate = 25, 88, -145
+archetype = co_cur_static_large_ast04
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_15
+pos = 18555.00000, -170.00000, -37178.00000
+rotate = 53, 104, -33
+archetype = co_cur_static_large_ast01
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast4_reward_field_asteroid_16
+pos = 18724.00000, 120.00000, -34400.00000
+rotate = 90, -142, 96
+archetype = co_cur_static_large_ast01
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_1
+pos = 27699.00000, 0.00000, 32928.00000
+rotate = 163, 2, -121
+archetype = co_cur_mineast_super_ultra
+loadout = co_cur_pir_rock_key_co_cur_51_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_2
+pos = 27947.00000, 0.00000, 34369.00000
+rotate = -114, 27, -160
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_low_loadout_5
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_3
+pos = 27788.00000, 0.00000, 35754.00000
+rotate = -12, 82, 157
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_medium_loadout_1
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_4
+pos = 27658.00000, 0.00000, 37440.00000
+rotate = 83, -82, 30
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_low_loadout_1
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_5
+pos = 29471.00000, 0.00000, 32734.00000
+rotate = -57, -82, -63
+archetype = co_cur_mineast_super_ultra
+loadout = co_cur_pir_rock_key_co_cur_51_base_unlock_loadout_1
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_6
+pos = 29468.00000, 0.00000, 34160.00000
+rotate = -68, -86, -110
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_low_loadout_4
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_7
+pos = 29431.00000, 0.00000, 35544.00000
+rotate = 153, 6, 120
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_low_loadout_5
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_8
+pos = 29417.00000, 0.00000, 37313.00000
+rotate = 40, 157, -9
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_low_loadout_4
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_9
+pos = 30661.00000, 0.00000, 32973.00000
+rotate = -5, 126, 87
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_low_loadout_3
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_10
+pos = 30807.00000, 0.00000, 34352.00000
+rotate = -127, -156, 82
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_low_loadout_1
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_11
+pos = 30853.00000, 0.00000, 35698.00000
+rotate = 93, 4, 140
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_medium_loadout_1
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_12
+pos = 30808.00000, 0.00000, 37242.00000
+rotate = -16, -167, -74
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_medium_loadout_2
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_13
+pos = 32337.00000, 0.00000, 32828.00000
+rotate = 92, -15, -142
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_low_loadout_2
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_14
+pos = 32387.00000, 0.00000, 34466.00000
+rotate = -112, 84, -25
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_medium_loadout_1
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_15
+pos = 32130.00000, 0.00000, 35592.00000
+rotate = 92, 68, -26
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_low_loadout_1
+visit = 128
+
+[Object]
+nickname = co_cur_field_ast6_reward_field_asteroid_16
+pos = 32380.00000, 0.00000, 37246.00000
+rotate = -99, -66, 134
+archetype = co_cur_mineast_super
+loadout = co_cur_pir_rock_low_loadout_2
+visit = 128
+
+[Zone]
+nickname = Zone_co_cur_ast1_asteroids
+pos = -25000.0, 0.0, -27000.0
+rotate = 0.0, 40.0, 0.0
+shape = ELLIPSOID
+size = 18000.0, 8000.0, 16000.0
+music = zone_field_asteroid_rock
+property_flags = 66
+spacedust = asteroiddust
+spacedust_maxparticles = 200
+
+
+[Zone]
+nickname = Zone_co_cur_ast2_asteroids
+pos = -15000.0, 0.0, 30000.0
+rotate = 0.0, 10.0, 0.0
+shape = ELLIPSOID
+size = 18000.0, 8000.0, 16000.0
+music = zone_field_asteroid_rock
+property_flags = 66
+spacedust = asteroiddust
+spacedust_maxparticles = 200
+
+
+[Zone]
+nickname = Zone_co_cur_ast3_asteroids
+pos = -45000.0, 0.0, 10000.0
+rotate = 0.0, 100.0, 0.0
+shape = ELLIPSOID
+size = 12000.0, 8000.0, 10000.0
+music = zone_field_asteroid_rock
+property_flags = 66
+spacedust = asteroiddust
+spacedust_maxparticles = 200
+
+
+[Zone]
+nickname = Zone_co_cur_ast4_asteroids
+pos = 15000.0, 0.0, -38000.0
+rotate = 0.0, 100.0, 0.0
+shape = ELLIPSOID
+size = 10000.0, 7000.0, 10000.0
+music = zone_field_asteroid_rock
+property_flags = 66
+spacedust = asteroiddust
+spacedust_maxparticles = 200
+
+
+[Zone]
+nickname = Zone_co_cur_ast5_asteroids
+pos = 40000.0, 0.0, -15000.0
+rotate = 0.0, 100.0, 0.0
+shape = ELLIPSOID
+size = 10000.0, 7000.0, 10000.0
+music = zone_field_asteroid_rock
+property_flags = 66
+spacedust = asteroiddust
+spacedust_maxparticles = 200
+
+
+[Zone]
+nickname = Zone_co_cur_ast6_asteroids
+pos = 30000.0, 0.0, 35000.0
+rotate = 0.0, 100.0, 0.0
+shape = ELLIPSOID
+size = 10000.0, 7000.0, 10000.0
+music = zone_field_asteroid_rock
+property_flags = 66
+spacedust = asteroiddust
+spacedust_maxparticles = 200
+
+
+[Zone]
+nickname = Zone_co_cur_sun_1_drag
+pos = 0.0, 0.0, 0.0
+shape = SPHERE
+size = 10500
+interference = 0.001
+sort = 99.5
+drag_modifier = 5
+
+
+[Zone]
+nickname = Zone_co_cur_sun_1_death
+pos = 0.0, 0.0, 0.0
+shape = SPHERE
+size = 7000
+damage = 200000000
+
+
+[Zone]
+nickname = Zone_co_cur_planet_1_drag
+pos = 30000.0, 0.0, 10000.0
+shape = SPHERE
+size = 4300
+interference = 0.001
+sort = 99.5
+spacedust = atmosphere_gray
+spacedust_maxparticles = 500
+drag_modifier = 3
+
+
+[Zone]
+nickname = Zone_co_cur_planet_1_death
+pos = 30000.0, 0.0, 10000.0
+shape = SPHERE
+size = 4150
+damage = 200000000
+
+
+[Zone]
+nickname = Zone_co_cur_static_staticobj_1_ast_ast1_exclusion
+pos = -17000.0, 0.0, -25000.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_co_cur_static_staticobj_2_ast_ast1_exclusion
+pos = -25000.0, 0.0, -17000.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_co_cur_static_staticobj_3_ast_ast1_exclusion
+pos = -22000.0, 0.0, -35000.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_co_cur_static_staticobj_4_ast_ast2_exclusion
+pos = -35000.0, 0.0, -28000.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_co_cur_static_staticobj_5_ast_ast2_exclusion
+pos = -10000.0, 0.0, 23000.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_co_cur_static_staticobj_6_ast_ast2_exclusion
+pos = -24000.0, 0.0, 30000.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_co_cur_static_staticobj_7_ast_ast2_exclusion
+pos = -14000.0, 0.0, 32000.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_co_cur_01_ast_ast1_exclusion
+pos = -25000.0, 0.0, -25000.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_co_cur_metro01_ast_ast2_exclusion
+pos = -20000.0, 0.0, 38000.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_co_cur_metro02_ast_ast2_exclusion
+pos = -5000.0, 0.0, 30000.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_co_cur_metro03_ast_ast2_exclusion
+pos = -9000.0, 0.0, 38000.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_co_cur_metro04_ast_ast2_exclusion
+pos = -18000.0, 0.0, 24000.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_co_cur_03_ast_ast4_exclusion
+pos = 15000.0, 0.0, -38000.0
+shape = SPHERE
+size = 2500
+
+
+[Zone]
+nickname = Zone_co_cur_51_ast_ast6_exclusion
+pos = 30000.0, 0.0, 35000.0
+shape = SPHERE
+size = 3500
+spacedust = asteroiddust
+spacedust_maxparticles = 200
