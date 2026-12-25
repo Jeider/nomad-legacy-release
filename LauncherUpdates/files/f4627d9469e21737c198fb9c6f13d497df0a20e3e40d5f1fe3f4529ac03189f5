@@ -1,0 +1,935 @@
+[locked_docks]
+key = li_lightgun01
+docks = sph_base01
+mounted = false
+
+key = key_rh_mnh_61_base_unlock
+docks = rh_mnh_61
+mounted = false
+
+key = key_rh_mnh_62_base_unlock
+docks = rh_mnh_62
+mounted = false
+
+key = key_rh_mnh_63_base_unlock
+docks = rh_mnh_63
+mounted = false
+
+key = key_rh_mnh_64_base_unlock
+docks = rh_mnh_64
+mounted = false
+
+key = key_rh_mnh_65_base_unlock
+docks = rh_mnh_65
+mounted = false
+
+key = key_rh_mnh_jg_to_rh_kgb_unlock
+docks = rh_mnh_jg_to_rh_kgb
+mounted = false
+
+key = key_rh_mnh_51_base_unlock
+docks = rh_mnh_51
+mounted = false
+
+key = key_rh_mnh_52_base_unlock
+docks = rh_mnh_52
+mounted = false
+
+key = key_rh_biz_05_base_unlock
+docks = rh_biz_05
+mounted = false
+
+key = key_rh_biz_61_base_unlock
+docks = rh_biz_61
+mounted = false
+
+key = key_rh_biz_51_base_unlock
+docks = rh_biz_51
+mounted = false
+
+key = key_rh_biz_52_base_unlock
+docks = rh_biz_52
+mounted = false
+
+key = key_rh_biz_53_base_unlock
+docks = rh_biz_53
+mounted = false
+
+key = key_rh_stut_51_base_unlock
+docks = rh_stut_51
+mounted = false
+
+key = key_rh_stut_52_base_unlock
+docks = rh_stut_52
+mounted = false
+
+key = key_rh_stut_61_base_unlock
+docks = rh_stut_61
+mounted = false
+
+key = key_rh_stut_62_base_unlock
+docks = rh_stut_62
+mounted = false
+
+key = key_rh_stut_63_base_unlock
+docks = rh_stut_63
+mounted = false
+
+key = key_rh_stut_64_base_unlock
+docks = rh_stut_64
+mounted = false
+
+key = key_rh_stut_65_base_unlock
+docks = rh_stut_65
+mounted = false
+
+key = key_rh_ber_51_base_unlock
+docks = rh_ber_51
+mounted = false
+
+key = key_rh_ber_52_base_unlock
+docks = rh_ber_52
+mounted = false
+
+key = key_rh_ber_53_base_unlock
+docks = rh_ber_53
+mounted = false
+
+key = key_sig8_jh_to_rh_kgb_unlock
+docks = sig8_jh_to_rh_kgb
+mounted = false
+
+key = key_sig8_jh_to_li_for_unlock
+docks = sig8_jh_to_li_for
+mounted = false
+
+key = key_sig8_51_base_unlock
+docks = sig8_51
+mounted = false
+
+key = key_sig8_61_base_unlock
+docks = sig8_61
+mounted = false
+
+key = key_sig8_62_base_unlock
+docks = sig8_62
+mounted = false
+
+key = key_sig8_63_base_unlock
+docks = sig8_63
+mounted = false
+
+key = key_om15_61_base_unlock
+docks = om15_61
+mounted = false
+
+key = key_om15_62_base_unlock
+docks = om15_62
+mounted = false
+
+key = key_om15_63_base_unlock
+docks = om15_63
+mounted = false
+
+key = key_om15_64_base_unlock
+docks = om15_64
+mounted = false
+
+key = key_om15_65_base_unlock
+docks = om15_65
+mounted = false
+
+key = key_om15_66_base_unlock
+docks = om15_66
+mounted = false
+
+key = key_om15_67_base_unlock
+docks = om15_67
+mounted = false
+
+key = key_om15_51_base_unlock
+docks = om15_51
+mounted = false
+
+key = key_om15_52_base_unlock
+docks = om15_52
+mounted = false
+
+key = key_sig13_51_base_unlock
+docks = sig13_51
+mounted = false
+
+key = key_sig13_52_base_unlock
+docks = sig13_52
+mounted = false
+
+key = key_sig13_53_base_unlock
+docks = sig13_53
+mounted = false
+
+key = key_sig13_54_base_unlock
+docks = sig13_54
+mounted = false
+
+key = key_sig13_55_base_unlock
+docks = sig13_55
+mounted = false
+
+key = key_sig13_56_base_unlock
+docks = sig13_56
+mounted = false
+
+key = key_sig13_57_base_unlock
+docks = sig13_57
+mounted = false
+
+key = key_sig13_58_base_unlock
+docks = sig13_58
+mounted = false
+
+key = key_sig13_59_base_unlock
+docks = sig13_59
+mounted = false
+
+key = key_sig13_60_base_unlock
+docks = sig13_60
+mounted = false
+
+key = key_sig13_61_base_unlock
+docks = sig13_61
+mounted = false
+
+key = key_sig13_62_base_unlock
+docks = sig13_62
+mounted = false
+
+key = key_li_cal_61_base_unlock
+docks = li_cal_61
+mounted = false
+
+key = key_li_cal_62_base_unlock
+docks = li_cal_62
+mounted = false
+
+key = key_li_cal_63_base_unlock
+docks = li_cal_63
+mounted = false
+
+key = key_li_cal_64_base_unlock
+docks = li_cal_64
+mounted = false
+
+key = key_li_cal_65_base_unlock
+docks = li_cal_65
+mounted = false
+
+key = key_li_cal_66_base_unlock
+docks = li_cal_66
+mounted = false
+
+key = key_li_cal_67_base_unlock
+docks = li_cal_67
+mounted = false
+
+key = key_li_cal_68_base_unlock
+docks = li_cal_68
+mounted = false
+
+key = key_li_cal_69_base_unlock
+docks = li_cal_69
+mounted = false
+
+key = key_li_cal_51_base_unlock
+docks = li_cal_51
+mounted = false
+
+key = key_li_cal_52_base_unlock
+docks = li_cal_52
+mounted = false
+
+key = key_sig22_61_base_unlock
+docks = sig22_61
+mounted = false
+
+key = key_sig22_62_base_unlock
+docks = sig22_62
+mounted = false
+
+key = key_sig22_63_base_unlock
+docks = sig22_63
+mounted = false
+
+key = key_sig22_64_base_unlock
+docks = sig22_64
+mounted = false
+
+key = key_sig22_65_base_unlock
+docks = sig22_65
+mounted = false
+
+key = key_sig22_66_base_unlock
+docks = sig22_66
+mounted = false
+
+key = key_sig22_67_base_unlock
+docks = sig22_67
+mounted = false
+
+key = key_li_mnh_51_base_unlock
+docks = li_mnh_51
+mounted = false
+
+key = key_li_mnh_52_base_unlock
+docks = li_mnh_52
+mounted = false
+
+key = key_li_mnh_53_base_unlock
+docks = li_mnh_53
+mounted = false
+
+key = key_li_mnh_54_base_unlock
+docks = li_mnh_54
+mounted = false
+
+key = key_li_for_51_base_unlock
+docks = li_for_51
+mounted = false
+
+key = key_li_for_52_base_unlock
+docks = li_for_52
+mounted = false
+
+key = key_li_for_53_base_unlock
+docks = li_for_53
+mounted = false
+
+key = key_li_for_54_base_unlock
+docks = li_for_54
+mounted = false
+
+key = key_li_for_jh_to_sig8_unlock
+docks = li_for_jh_to_sig8
+mounted = false
+
+key = key_li_for_71_base_unlock
+docks = li_for_71
+mounted = false
+
+key = key_sig17_51_base_unlock
+docks = sig17_51
+mounted = false
+
+key = key_sig17_52_base_unlock
+docks = sig17_52
+mounted = false
+
+key = key_sig17_53_base_unlock
+docks = sig17_53
+mounted = false
+
+key = key_sig17_61_base_unlock
+docks = sig17_61
+mounted = false
+
+key = key_sig17_62_base_unlock
+docks = sig17_62
+mounted = false
+
+key = key_sig17_63_base_unlock
+docks = sig17_63
+mounted = false
+
+key = key_li_col_51_base_unlock
+docks = li_col_51
+mounted = false
+
+key = key_li_col_52_base_unlock
+docks = li_col_52
+mounted = false
+
+key = key_li_col_53_base_unlock
+docks = li_col_53
+mounted = false
+
+key = key_li_col_55_base_unlock
+docks = li_col_55
+mounted = false
+
+key = key_li_col_62_base_unlock
+docks = li_col_62
+mounted = false
+
+key = key_li_col_65_base_unlock
+docks = li_col_65
+mounted = false
+
+key = key_li_col_71_base_unlock
+docks = li_col_71
+mounted = false
+
+key = key_li_col_72_base_unlock
+docks = li_col_72
+mounted = false
+
+key = key_tau31_51_base_unlock
+docks = tau31_51
+mounted = false
+
+key = key_tau31_52_base_unlock
+docks = tau31_52
+mounted = false
+
+key = key_tau31_53_base_unlock
+docks = tau31_53
+mounted = false
+
+key = key_tau31_54_base_unlock
+docks = tau31_54
+mounted = false
+
+key = key_tau31_55_base_unlock
+docks = tau31_55
+mounted = false
+
+key = key_tau31_60_base_unlock
+docks = tau31_60
+mounted = false
+
+key = key_tau31_61_base_unlock
+docks = tau31_61
+mounted = false
+
+key = key_tau31_71_base_unlock
+docks = tau31_71
+mounted = false
+
+key = key_tau31_72_base_unlock
+docks = tau31_72
+mounted = false
+
+key = key_br_wrw_51_base_unlock
+docks = br_wrw_51
+mounted = false
+
+key = key_br_wrw_52_base_unlock
+docks = br_wrw_52
+mounted = false
+
+key = key_br_wrw_53_base_unlock
+docks = br_wrw_53
+mounted = false
+
+key = key_br_wrw_54_base_unlock
+docks = br_wrw_54
+mounted = false
+
+key = key_tau29_51_base_unlock
+docks = tau29_51
+mounted = false
+
+key = key_tau29_52_base_unlock
+docks = tau29_52
+mounted = false
+
+key = key_tau29_53_base_unlock
+docks = tau29_53
+mounted = false
+
+key = key_tau29_61_base_unlock
+docks = tau29_61
+mounted = false
+
+key = key_tau29_62_base_unlock
+docks = tau29_62
+mounted = false
+
+key = key_tau29_63_base_unlock
+docks = tau29_63
+mounted = false
+
+key = key_br_cam_51_base_unlock
+docks = br_cam_51
+mounted = false
+
+key = key_br_cam_52_base_unlock
+docks = br_cam_52
+mounted = false
+
+key = key_br_cam_53_base_unlock
+docks = br_cam_53
+mounted = false
+
+key = key_br_cam_65_base_unlock
+docks = br_cam_65
+mounted = false
+
+key = key_br_cam_66_base_unlock
+docks = br_cam_66
+mounted = false
+
+key = key_br_cam_67_base_unlock
+docks = br_cam_67
+mounted = false
+
+key = key_br_cam_61_base_unlock
+docks = br_cam_61
+mounted = false
+
+key = key_br_cam_71_base_unlock
+docks = br_cam_71
+mounted = false
+
+key = key_br_cam_72_base_unlock
+docks = br_cam_72
+mounted = false
+
+key = key_tau37_61_base_unlock
+docks = tau37_61
+mounted = false
+
+key = key_tau37_62_base_unlock
+docks = tau37_62
+mounted = false
+
+key = key_tau37_63_base_unlock
+docks = tau37_63
+mounted = false
+
+key = key_tau37_64_base_unlock
+docks = tau37_64
+mounted = false
+
+key = key_tau37_65_base_unlock
+docks = tau37_65
+mounted = false
+
+key = key_tau37_66_base_unlock
+docks = tau37_66
+mounted = false
+
+key = key_tau37_67_base_unlock
+docks = tau37_67
+mounted = false
+
+key = key_tau37_51_base_unlock
+docks = tau37_51
+mounted = false
+
+key = key_br_avl_51_base_unlock
+docks = br_avl_51
+mounted = false
+
+key = key_br_avl_52_base_unlock
+docks = br_avl_52
+mounted = false
+
+key = key_br_avl_61_base_unlock
+docks = br_avl_61
+mounted = false
+
+key = key_br_avl_62_base_unlock
+docks = br_avl_62
+mounted = false
+
+key = key_br_avl_63_base_unlock
+docks = br_avl_63
+mounted = false
+
+key = key_br_avl_64_base_unlock
+docks = br_avl_64
+mounted = false
+
+key = key_br_avl_65_base_unlock
+docks = br_avl_65
+mounted = false
+
+key = key_br_avl_58_base_unlock
+docks = br_avl_58
+mounted = false
+
+key = key_br_avl_59_base_unlock
+docks = br_avl_59
+mounted = false
+
+key = key_sig42_61_base_unlock
+docks = sig42_61
+mounted = false
+
+key = key_sig42_62_base_unlock
+docks = sig42_62
+mounted = false
+
+key = key_sig42_63_base_unlock
+docks = sig42_63
+mounted = false
+
+key = key_sig42_64_base_unlock
+docks = sig42_64
+mounted = false
+
+key = key_sig42_65_base_unlock
+docks = sig42_65
+mounted = false
+
+key = key_jg_sirius_to_or_hq_unlock
+docks = jg_sirius_to_or_hq
+mounted = false
+
+key = key_jg_sirius_to_asf_hq_unlock
+docks = jg_sirius_to_asf_hq
+mounted = false
+
+key = key_sig42_jh_to_ku_tgk_unlock
+docks = sig42_jh_to_ku_tgk
+mounted = false
+
+key = key_tau23_51_base_unlock
+docks = tau23_51
+mounted = false
+
+key = key_tau23_52_base_unlock
+docks = tau23_52
+mounted = false
+
+key = key_tau23_53_base_unlock
+docks = tau23_53
+mounted = false
+
+key = key_tau23_54_base_unlock
+docks = tau23_54
+mounted = false
+
+key = key_tau23_55_base_unlock
+docks = tau23_55
+mounted = false
+
+key = key_tau23_56_base_unlock
+docks = tau23_56
+mounted = false
+
+key = key_tau23_57_base_unlock
+docks = tau23_57
+mounted = false
+
+key = key_tau23_58_base_unlock
+docks = tau23_58
+mounted = false
+
+key = key_tau23_59_base_unlock
+docks = tau23_59
+mounted = false
+
+key = key_tau23_60_base_unlock
+docks = tau23_60
+mounted = false
+
+key = key_tau23_61_base_unlock
+docks = tau23_61
+mounted = false
+
+key = key_tau23_62_base_unlock
+docks = tau23_62
+mounted = false
+
+key = key_tau23_63_base_unlock
+docks = tau23_63
+mounted = false
+
+key = key_ku_ksu_51_base_unlock
+docks = ku_ksu_51
+mounted = false
+
+key = key_ku_ksu_52_base_unlock
+docks = ku_ksu_52
+mounted = false
+
+key = key_ku_ksu_53_base_unlock
+docks = ku_ksu_53
+mounted = false
+
+key = key_ku_ksu_61_base_unlock
+docks = ku_ksu_61
+mounted = false
+
+key = key_ku_ksu_62_base_unlock
+docks = ku_ksu_62
+mounted = false
+
+key = key_tau4_51_base_unlock
+docks = tau4_51
+mounted = false
+
+key = key_tau4_52_base_unlock
+docks = tau4_52
+mounted = false
+
+key = key_tau4_53_base_unlock
+docks = tau4_53
+mounted = false
+
+key = key_tau4_61_base_unlock
+docks = tau4_61
+mounted = false
+
+key = key_tau4_62_base_unlock
+docks = tau4_62
+mounted = false
+
+key = key_ku_hns_51_base_unlock
+docks = ku_hns_51
+mounted = false
+
+key = key_ku_hns_52_base_unlock
+docks = ku_hns_52
+mounted = false
+
+key = key_ku_hns_53_base_unlock
+docks = ku_hns_53
+mounted = false
+
+key = key_ku_hns_61_base_unlock
+docks = ku_hns_61
+mounted = false
+
+key = key_ku_hns_62_base_unlock
+docks = ku_hns_62
+mounted = false
+
+key = key_ku_hns_63_base_unlock
+docks = ku_hns_63
+mounted = false
+
+key = key_ku_hns_64_base_unlock
+docks = ku_hns_64
+mounted = false
+
+key = key_ku_hns_65_base_unlock
+docks = ku_hns_65
+mounted = false
+
+key = key_ku_tgk_61_base_unlock
+docks = ku_tgk_61
+mounted = false
+
+key = key_ku_tgk_62_base_unlock
+docks = ku_tgk_62
+mounted = false
+
+key = key_ku_tgk_63_base_unlock
+docks = ku_tgk_63
+mounted = false
+
+key = key_ku_tgk_64_base_unlock
+docks = ku_tgk_64
+mounted = false
+
+key = key_ku_tgk_65_base_unlock
+docks = ku_tgk_65
+mounted = false
+
+key = key_ku_tgk_66_base_unlock
+docks = ku_tgk_66
+mounted = false
+
+key = key_ku_tgk_67_base_unlock
+docks = ku_tgk_67
+mounted = false
+
+key = key_ku_tgk_68_base_unlock
+docks = ku_tgk_68
+mounted = false
+
+key = key_ku_tgk_69_base_unlock
+docks = ku_tgk_69
+mounted = false
+
+key = key_ku_tgk_70_base_unlock
+docks = ku_tgk_70
+mounted = false
+
+key = key_ku_tgk_51_base_unlock
+docks = ku_tgk_51
+mounted = false
+
+key = key_ku_tgk_52_base_unlock
+docks = ku_tgk_52
+mounted = false
+
+key = key_ku_tgk_jh_to_sig42_unlock
+docks = ku_tgk_jh_to_sig42
+mounted = false
+
+key = key_ku_hkd_51_base_unlock
+docks = ku_hkd_51
+mounted = false
+
+key = key_ku_hkd_52_base_unlock
+docks = ku_hkd_52
+mounted = false
+
+key = key_ku_hkd_53_base_unlock
+docks = ku_hkd_53
+mounted = false
+
+key = key_ku_hkd_54_base_unlock
+docks = ku_hkd_54
+mounted = false
+
+key = key_ku_hkd_61_base_unlock
+docks = ku_hkd_61
+mounted = false
+
+key = key_ku_hkd_71_base_unlock
+docks = ku_hkd_71
+mounted = false
+
+key = key_ku_hkd_72_base_unlock
+docks = ku_hkd_72
+mounted = false
+
+key = key_om7_71_base_unlock
+docks = om7_71
+mounted = false
+
+key = key_om7_51_base_unlock
+docks = om7_51
+mounted = false
+
+key = key_om7_52_base_unlock
+docks = om7_52
+mounted = false
+
+key = key_om7_53_base_unlock
+docks = om7_53
+mounted = false
+
+key = key_om7_54_base_unlock
+docks = om7_54
+mounted = false
+
+key = key_om7_55_base_unlock
+docks = om7_55
+mounted = false
+
+key = key_om7_56_base_unlock
+docks = om7_56
+mounted = false
+
+key = key_om7_57_base_unlock
+docks = om7_57
+mounted = false
+
+key = key_om7_58_base_unlock
+docks = om7_58
+mounted = false
+
+key = key_om7_59_base_unlock
+docks = om7_59
+mounted = false
+
+key = key_om7_61_base_unlock
+docks = om7_61
+mounted = false
+
+key = key_om7_62_base_unlock
+docks = om7_62
+mounted = false
+
+key = key_om7_63_base_unlock
+docks = om7_63
+mounted = false
+
+key = key_om7_72_base_unlock
+docks = om7_72
+mounted = false
+
+key = key_om7_73_base_unlock
+docks = om7_73
+mounted = false
+
+key = key_om7_74_base_unlock
+docks = om7_74
+mounted = false
+
+key = key_om7_75_base_unlock
+docks = om7_75
+mounted = false
+
+key = key_jg_om7_to_or_hq_unlock
+docks = jg_om7_to_or_hq
+mounted = false
+
+key = key_rh_kgb_jh_to_sig8_unlock
+docks = rh_kgb_jh_to_sig8
+mounted = false
+
+key = key_rh_kgb_jg_to_rh_mnh_unlock
+docks = rh_kgb_jg_to_rh_mnh
+mounted = false
+
+key = key_co_cur_61_base_unlock
+docks = co_cur_61
+mounted = false
+
+key = key_co_cur_62_base_unlock
+docks = co_cur_62
+mounted = false
+
+key = key_co_cur_51_base_unlock
+docks = co_cur_51
+mounted = false
+
+key = key_co_och_51_base_unlock
+docks = co_och_51
+mounted = false
+
+key = key_co_och_52_base_unlock
+docks = co_och_52
+mounted = false
+
+key = key_co_och_90_base_unlock
+docks = co_och_90
+mounted = false
+
+key = key_co_och_91_base_unlock
+docks = co_och_91
+mounted = false
+
+key = key_arch_dangeon_tlr_7_unlock
+docks = arch_dangeon_tlr_8
+mounted = false
+
+key = key_arch_dangeon_tlr_1_unlock
+docks = arch_dangeon_tlr_1
+mounted = false
+
+key = key_arch_dangeon_tlr_3_unlock
+docks = arch_dangeon_tlr_3
+mounted = false
+
+key = key_arch_dangeon_tlr_5_unlock
+docks = arch_dangeon_tlr_5
+docks = arch_dangeon_tlr_8
+mounted = false
+
+key = key_arch_01_base_unlock
+docks = arch_01
+mounted = false
+
+key = key_heavy_barrel1_01_base_unlock
+docks = heavy_barrel1_01
+mounted = false
+
+key = key_heavy_barrel2_01_base_unlock
+docks = heavy_barrel2_01
+mounted = false
+
+key = key_heavy_barrel2_dangeon_tlr_7_unlock
+docks = heavy_barrel2_dangeon_tlr_7
+docks = heavy_barrel2_dangeon_tlr_8
+docks = heavy_barrel2_dangeon_tlr_7
+mounted = false
+
+key = key_heavy_barrel2_02_base_unlock
+docks = heavy_barrel2_02
+mounted = false

@@ -1,0 +1,2428 @@
+
+[SystemInfo]
+space_color = 0, 0, 0
+local_faction = fc_n_grp
+space_farclip = 30000
+
+[TexturePanels]
+file = universe\heavens\shapes.ini
+
+[Music]
+space = music_omicron_space
+danger = music_omicron_danger
+battle = music_omicron_battle
+
+[Dust]
+spacedust = Dust
+
+[Ambient]
+color = 30, 30, 30
+
+[Background]
+basic_stars = solar\stars_mod\new_generic.cmp
+complex_stars = solar\stars_mod\new_generic.cmp
+nebulae = solar\stars_mod\arch_nebula.cmp
+
+[LightSource]
+nickname = arch_system_light
+pos = 0, 0, 0
+color = 225, 255, 243
+range = 70000
+type = DIRECTIONAL
+atten_curve = DYNAMIC_DIRECTION
+
+
+
+
+[EncounterParameters]
+nickname = arch_enc_npc_2_1
+filename = missions\NPC\GENERATED\arch_enc_npc_2_1.ini
+
+[EncounterParameters]
+nickname = arch_enc_npc_3_1
+filename = missions\NPC\GENERATED\arch_enc_npc_3_1.ini
+
+[EncounterParameters]
+nickname = arch_enc_npc_4_1
+filename = missions\NPC\GENERATED\arch_enc_npc_4_1.ini
+
+[Asteroids]
+file = solar\ASTEROIDS_MOD\GENERATED\arch_rubic1_asteroids.ini
+zone = Zone_arch_rubic1_asteroids
+
+[Asteroids]
+file = solar\ASTEROIDS_MOD\GENERATED\arch_rubic2_asteroids.ini
+zone = Zone_arch_rubic2_asteroids
+
+[Asteroids]
+file = solar\ASTEROIDS_MOD\GENERATED\arch_rubic3_asteroids.ini
+zone = Zone_arch_rubic3_asteroids
+
+[Nebula]
+file = solar\NEBULA_MOD\GENERATED\gen_arch_neb1_nebula.ini
+zone = Zone_arch_neb1_nebula
+
+[Nebula]
+file = solar\NEBULA_MOD\GENERATED\gen_arch_neb2_nebula.ini
+zone = Zone_arch_neb2_nebula
+
+[Nebula]
+file = solar\NEBULA_MOD\GENERATED\gen_arch_neb3_nebula.ini
+zone = Zone_arch_neb3_nebula
+
+[Object]
+nickname = arch_sun_1
+pos = 0.0, 0.0, 0.0
+rotate = 0.0, -89.0, 0.0
+archetype = sun_2000
+loadout = small_yellow_sun_fx
+
+star = Ku07_Sun
+atmosphere_range = 11000
+ids_name = 160410
+ids_info = 160411
+
+[zone]
+nickname = Zone_arch_bgcmx_01_stop_01
+pos = 0.00000, 10.00000, 0.00000
+rotate = 0, 45, 0
+shape = BOX
+size = 6000, 100000, 300000
+damage = 100
+drag_modifier = 2
+
+[zone]
+nickname = Zone_arch_bgcmx_01_stop_02
+pos = 0.00000, -10.00000, 0.00000
+rotate = 0, -45, 0
+shape = BOX
+size = 6000, 100000, 300000
+damage = 100
+drag_modifier = 2
+
+[zone]
+nickname = Zone_arch_bgcmx_01_stop_03
+pos = -100000.00000, 0.00000, 0.00000
+rotate = 0, 0, 0
+shape = BOX
+size = 10000, 100000, 200000
+damage = 100
+drag_modifier = 2
+
+[zone]
+nickname = Zone_arch_bgcmx_01_stop_04
+pos = 100000.00000, 0.00000, 0.00000
+rotate = 0, 0, 0
+shape = BOX
+size = 10000, 100000, 200000
+damage = 100
+drag_modifier = 2
+
+[zone]
+nickname = Zone_arch_bgcmx_01_stop_05
+pos = 0.00000, 0.00000, 100000.00000
+rotate = 0, 90, 0
+shape = BOX
+size = 10000, 100000, 200000
+damage = 100
+drag_modifier = 2
+
+[zone]
+nickname = Zone_arch_bgcmx_01_stop_06
+pos = 0.00000, 0.00000, -100000.00000
+rotate = 0, 90, 0
+shape = BOX
+size = 10000, 100000, 200000
+damage = 100
+drag_modifier = 2
+
+[zone]
+nickname = Zone_arch_bgcmx_01_stop_07
+pos = 0.00000, -50000.00000, 0.00000
+rotate = 0, 0, 90
+shape = BOX
+size = 10000, 250000, 250000
+damage = 100
+drag_modifier = 2
+
+[zone]
+nickname = Zone_arch_bgcmx_01_stop_08
+pos = 0.00000, 50000.00000, 0.00000
+rotate = 0, 0, 90
+shape = BOX
+size = 10000, 250000, 250000
+damage = 100
+drag_modifier = 2
+
+[zone]
+nickname = Zone_arch_bgcmx_01_damage_01
+pos = 0.00000, 5.00000, 0.00000
+rotate = 0, 45, 0
+shape = BOX
+size = 3000, 100000, 300000
+damage = 100000000000
+
+[zone]
+nickname = Zone_arch_bgcmx_01_damage_02
+pos = 0.00000, -5.00000, 0.00000
+rotate = 0, -45, 0
+shape = BOX
+size = 3000, 100000, 300000
+damage = 100000000000
+
+[zone]
+nickname = Zone_arch_bgcmx_01_damage_03
+pos = -100000.00000, 2.00000, 0.00000
+rotate = 0, 0, 0
+shape = BOX
+size = 5000, 100000, 200000
+damage = 100000000000
+
+[zone]
+nickname = Zone_arch_bgcmx_01_damage_04
+pos = 100000.00000, 2.00000, 0.00000
+rotate = 0, 0, 0
+shape = BOX
+size = 5000, 100000, 200000
+damage = 100000000000
+
+[zone]
+nickname = Zone_arch_bgcmx_01_damage_05
+pos = 0.00000, 1.00000, 100000.00000
+rotate = 0, 90, 0
+shape = BOX
+size = 5000, 100000, 200000
+damage = 100000000000
+
+[zone]
+nickname = Zone_arch_bgcmx_01_damage_06
+pos = 0.00000, 1.00000, -100000.00000
+rotate = 0, 90, 0
+shape = BOX
+size = 5000, 100000, 200000
+damage = 100000000000
+
+[zone]
+nickname = Zone_arch_bgcmx_01_damage_07
+pos = 0.00000, -50001.00000, 0.00000
+rotate = 0, 0, 90
+shape = BOX
+size = 5000, 250000, 250000
+damage = 100000000000
+
+[zone]
+nickname = Zone_arch_bgcmx_01_damage_08
+pos = 0.00000, 50001.00000, 0.00000
+rotate = 0, 0, 90
+shape = BOX
+size = 5000, 250000, 250000
+damage = 100000000000
+
+
+[Object]
+nickname = arch_dangeon_tlr_7
+ids_name = 068025
+pos = -24934.00, 0.00, 40040.00
+rotate = -180.00, -45.00, 180.00
+archetype = dangeon_tradelane
+jump_effect = jump_effect_dangeon_tlr
+ids_info = 068003
+goto = arch, arch_dangeon_tlr_8, gate_tunnel_airlock
+
+[Object]
+nickname = arch_dangeon_tlr_8
+ids_name = 068025
+pos = -39959.00, 0.00, 25065.00
+rotate = 1.00, 45.00, 0.00
+archetype =  dangeon_tradelane
+jump_effect = jump_effect_dangeon_tlr
+ids_info = 068003
+goto = arch, arch_dangeon_tlr_7, gate_tunnel_airlock
+ 
+
+
+[Object]
+nickname = arch_dangeon_tlr_1
+ids_name = 068025
+pos = -40040.00, 0.00, -24934.00
+rotate = -180.00, 44.00, 180.00
+archetype = dangeon_tradelane
+jump_effect = jump_effect_dangeon_tlr
+ids_info = 068003
+goto = arch, arch_dangeon_tlr_2, gate_tunnel_airlock
+
+[Object]
+nickname = arch_dangeon_tlr_2
+ids_name = 068025
+pos = -25065.00, 0.00, -39959.00
+rotate = 0.00, -44.00, 0.00
+archetype =  dangeon_tradelane
+jump_effect = jump_effect_dangeon_tlr
+ids_info = 068003
+goto = arch, arch_dangeon_tlr_1, gate_tunnel_airlock
+ 
+
+
+[Object]
+nickname = arch_dangeon_tlr_3
+ids_name = 068025
+pos = 24934.00, 0.00, -40040.00
+rotate = 1.00, 45.00, 5.00
+archetype = dangeon_tradelane
+jump_effect = jump_effect_dangeon_tlr
+ids_info = 068003
+goto = arch, arch_dangeon_tlr_4, gate_tunnel_airlock
+
+[Object]
+nickname = arch_dangeon_tlr_4
+ids_name = 068025
+pos = 39959.00, 0.00, -25065.00
+rotate = -180.00, -45.00, 180.00
+archetype =  dangeon_tradelane
+jump_effect = jump_effect_dangeon_tlr
+ids_info = 068003
+goto = arch, arch_dangeon_tlr_3, gate_tunnel_airlock
+ 
+
+
+[Object]
+nickname = arch_dangeon_tlr_5
+ids_name = 068025
+pos = 40040.00, 0.00, 24934.00
+rotate = 0.00, -44.00, 0.00
+archetype = dangeon_tradelane
+jump_effect = jump_effect_dangeon_tlr
+ids_info = 068003
+goto = arch, arch_dangeon_tlr_6, gate_tunnel_airlock
+
+[Object]
+nickname = arch_dangeon_tlr_6
+ids_name = 068025
+pos = 25065.00, 0.00, 39959.00
+rotate = -180.00, 44.00, 180.00
+archetype =  dangeon_tradelane
+jump_effect = jump_effect_dangeon_tlr
+ids_info = 068003
+goto = arch, arch_dangeon_tlr_5, gate_tunnel_airlock
+ 
+
+[Object]
+nickname = arch_auto_arrow_1
+pos = -52500.0, 0.0, 5000.0
+rotate = 0.0, -9.0, 0.0
+archetype = target_arrow_front
+
+[Object]
+nickname = arch_auto_arrow_2
+pos = -49817.0, 500.0, -10918.0
+rotate = 0.0, -44.0, 0.0
+archetype = target_arrow_front
+
+[Object]
+nickname = arch_auto_arrow_3
+pos = -2406.0, 0.0, -41460.0
+rotate = 0.0, -79.0, 0.0
+archetype = target_arrow_front
+
+[Object]
+nickname = arch_auto_arrow_4
+pos = 1417.0, 500.0, -50502.0
+rotate = -180.0, -65.0, 180.0
+archetype = target_arrow_front
+
+[Object]
+nickname = arch_auto_arrow_5
+pos = 43960.0, 0.0, -20566.0
+rotate = -180.0, -30.0, 180.0
+archetype = target_arrow_front
+
+[Object]
+nickname = arch_auto_arrow_6
+pos = 48994.0, 500.0, -3579.0
+rotate = -180.0, 4.0, 180.0
+archetype = target_arrow_front
+
+[Object]
+nickname = arch_auto_arrow_7
+pos = 46000.0, 500.0, 12000.0
+rotate = 0.0, 170.0, 0.0
+archetype = target_arrow_front
+
+[Object]
+nickname = arch_auto_arrow_8
+pos = 20065.0, 500.0, 41000.0
+rotate = 0.0, 90.0, 0.0
+archetype = target_arrow_front
+
+[Object]
+nickname = arch_help_help_1
+pos = -51483.0, -500.0, 10083.0
+rotate = 0.0, -9.0, 0.0
+archetype = dangeon_infocard
+
+[Object]
+nickname = arch_help_help_1_playback
+pos = -51483.0, -400.0, 10083.0
+rotate = 180, 0, 0
+archetype = help_playback
+
+loadout = infocard_playback_dangeon_rules
+
+visit = 0
+
+reputation = fc_n_grp
+
+behavior = NOTHING
+
+pilot = pilot_solar_ultimate
+
+[Object]
+nickname = arch_help_help_2
+pos = -50016.0, 1000.0, -9918.0
+rotate = 0.0, -89.0, 0.0
+archetype = dangeon_infocard
+
+[Object]
+nickname = arch_help_help_2_playback
+pos = -50016.0, 1100.0, -9918.0
+rotate = 180, 0, 0
+archetype = help_playback
+
+loadout = infocard_playback_dyson_rubic
+
+visit = 0
+
+reputation = fc_n_grp
+
+behavior = NOTHING
+
+pilot = pilot_solar_ultimate
+
+[Object]
+nickname = arch_help_help_3
+pos = -40539.0, -200.0, -24434.0
+rotate = 0.0, -89.0, 0.0
+archetype = dangeon_infocard
+
+[Object]
+nickname = arch_help_help_3_playback
+pos = -40539.0, -100.0, -24434.0
+rotate = 180, 0, 0
+archetype = help_playback
+
+loadout = infocard_playback_dangeon_forward
+
+visit = 0
+
+reputation = fc_n_grp
+
+behavior = NOTHING
+
+pilot = pilot_solar_ultimate
+
+[Object]
+nickname = arch_help_help_4
+pos = -40359.0, -300.0, 25065.0
+rotate = 0.0, -89.0, 0.0
+archetype = dangeon_infocard
+
+[Object]
+nickname = arch_help_help_4_playback
+pos = -40359.0, -200.0, 25065.0
+rotate = 180, 0, 0
+archetype = help_playback
+
+loadout = infocard_playback_dangeon_final_exit
+
+visit = 0
+
+reputation = fc_n_grp
+
+behavior = NOTHING
+
+pilot = pilot_solar_ultimate
+
+[Object]
+nickname = arch_help_help_5
+pos = -24865.0, -200.0, -40159.0
+rotate = 0.0, -9.0, 0.0
+archetype = dangeon_infocard
+
+[Object]
+nickname = arch_help_help_5_playback
+pos = -24865.0, -100.0, -40159.0
+rotate = 180, 0, 0
+archetype = help_playback
+
+loadout = infocard_playback_arch_step2
+
+visit = 0
+
+reputation = fc_n_grp
+
+behavior = NOTHING
+
+pilot = pilot_solar_ultimate
+
+[Object]
+nickname = arch_help_help_6
+pos = 45027.0, -300.0, 16926.0
+rotate = 0.0, -9.0, 0.0
+archetype = dangeon_infocard
+
+[Object]
+nickname = arch_help_help_6_playback
+pos = 45027.0, -200.0, 16926.0
+rotate = 180, 0, 0
+archetype = help_playback
+
+loadout = infocard_playback_battleship_shield_lock
+
+visit = 0
+
+reputation = fc_n_grp
+
+behavior = NOTHING
+
+pilot = pilot_solar_ultimate
+
+[Object]
+nickname = arch_help_help_7
+pos = -81.0, 10000.0, -49999.0
+rotate = 0.0, -89.0, 0.0
+archetype = dangeon_infocard
+
+[Object]
+nickname = arch_help_help_7_playback
+pos = -81.0, 10100.0, -49999.0
+rotate = 180, 0, 0
+archetype = help_playback
+
+loadout = infocard_playback_dyson_rubic
+
+visit = 0
+
+reputation = fc_n_grp
+
+behavior = NOTHING
+
+pilot = pilot_solar_ultimate
+
+[Object]
+nickname = arch_help_help_8
+pos = 49991.0, 10000.0, -5081.0
+rotate = 0.0, -89.0, 0.0
+archetype = dangeon_infocard
+
+[Object]
+nickname = arch_help_help_8_playback
+pos = 49991.0, 10100.0, -5081.0
+rotate = 180, 0, 0
+archetype = help_playback
+
+loadout = infocard_playback_dyson_rubic
+
+visit = 0
+
+reputation = fc_n_grp
+
+behavior = NOTHING
+
+pilot = pilot_solar_ultimate
+
+[Object]
+nickname = arch_help_help_9
+pos = 41960.0, 0.0, -24066.0
+rotate = 0.0, -89.0, 0.0
+archetype = dangeon_infocard
+
+[Object]
+nickname = arch_help_help_9_playback
+pos = 41960.0, 100.0, -24066.0
+rotate = 180, 0, 0
+archetype = help_playback
+
+loadout = infocard_playback_arch_step3
+
+visit = 0
+
+reputation = fc_n_grp
+
+behavior = NOTHING
+
+pilot = pilot_solar_ultimate
+
+[Object]
+nickname = arch_help_help_10
+pos = 24065.0, 0.0, 39959.0
+rotate = 0.0, -89.0, 0.0
+archetype = dangeon_infocard
+
+[Object]
+nickname = arch_help_help_10_playback
+pos = 24065.0, 100.0, 39959.0
+rotate = 180, 0, 0
+archetype = help_playback
+
+loadout = infocard_playback_arch_step4
+
+visit = 0
+
+reputation = fc_n_grp
+
+behavior = NOTHING
+
+pilot = pilot_solar_ultimate
+
+[Object]
+nickname = arch_01
+pos = 10081.00000, 1000.00000, 40000.00000
+rotate = 0, -71, 2
+archetype = space_arch
+ids_name = 69984
+ids_info = 69985
+dock_with = arch_01_base
+reputation = co_grp
+behavior = NOTHING
+base = arch_01_base
+voice = dispatcher03
+space_costume = , robot_body_D
+
+[Object]
+nickname = arch_01_Asteroid
+ids_name = 196765
+pos = 10081.00000, 1000.00000, 40000.00000
+rotate = 0, -71, 2
+archetype = space_arch_asteroid2
+ids_info = 65879
+visit = 128
+behavior = NOTHING
+parent = arch_01
+
+[Object]
+nickname = arch_01_space_arch_chunk1a_1
+pos = 8738.00000, 0.00000, 30982.00000
+rotate = 0, -70, 0
+archetype = space_arch_chunk1a
+
+[Object]
+nickname = arch_01_space_arch_chunk1b_1
+pos = 2645.00000, 1200.00000, 26180.00000
+rotate = 0, -60, 0
+archetype = space_arch_chunk1b
+
+[Object]
+nickname = arch_01_space_arch_chunk2a_1
+pos = 256.00000, 1000.00000, 22240.00000
+rotate = 20, -20, 0
+archetype = space_arch_chunk2a
+
+[Object]
+nickname = arch_01_space_arch_chunk2b_1
+pos = 5160.00000, -300.00000, 35178.00000
+rotate = -110, -49, 102
+archetype = space_arch_chunk2b
+
+[Object]
+nickname = arch_01_space_arch_chunk3a_1
+pos = 11358.00000, 1000.00000, 24569.00000
+rotate = 30, 60, 0
+archetype = space_arch_chunk3a
+
+[Object]
+nickname = arch_01_space_arch_chunk3b_1
+pos = 7177.00000, 1000.00000, 21655.00000
+rotate = 0, -20, 0
+archetype = space_arch_chunk3b
+
+[Object]
+nickname = arch_01_space_arch_chunk3c_1
+pos = 7945.00000, 1000.00000, 28751.00000
+archetype = space_arch_chunk3c
+
+[Object]
+nickname = arch_01_space_arch_chunk3d_1
+pos = 8475.00000, 1000.00000, 26714.00000
+rotate = 0, -20, 0
+archetype = space_arch_chunk3d
+
+[Object]
+nickname = arch_01_space_arch_chunk3e_1
+pos = 2494.00000, 1000.00000, 31725.00000
+rotate = 115, -20, 0
+archetype = space_arch_chunk3e
+
+[Object]
+nickname = arch_gen_staticobj_1
+pos = -50016.0, 0.0, -9918.0
+rotate = 0, 0, 0
+archetype = dyson_city_generator
+
+
+[Object]
+nickname = arch_gen_staticobj_2
+pos = -81.0, 0.0, -49999.0
+rotate = 0, 0, 0
+archetype = dyson_city_generator
+
+
+[Object]
+nickname = arch_gen_staticobj_3
+pos = 49991.0, 0.0, -5081.0
+rotate = 0, 0, 0
+archetype = dyson_city_generator
+
+
+[Object]
+nickname = arch_jg_staticobj_1
+pos = -51982.0, 0.0, 11084.0
+rotate = 0.0, -9.0, 0.0
+archetype = jumpgate
+
+
+[Object]
+nickname = arch_jg_staticobj_2
+pos = 0.0, 1000.0, 51019.0
+rotate = 0.0, -59.0, 0.0
+archetype = nomad_gate
+
+
+[Object]
+nickname = arch_shield_staticobj_1
+pos = 40040.0, 0.0, 24934.0
+rotate = 0.0, -59.0, 0.0
+archetype = br_heavy_barrel_target_planet_shield
+
+
+[Object]
+nickname = arch_shield_staticobj_2
+pos = 40040.0, 0.0, 24934.0
+rotate = 0.0, 140.0, 0.0
+archetype = dangeon_damage_box_7000
+
+
+[Object]
+nickname = arch_bship_staticobj_1
+pos = 44540.0, 0.0, 19574.0
+rotate = 0.0, 40.0, 0.0
+archetype = dread_destr_test
+
+
+[Object]
+nickname = arch_field_rubic1_reward_field_dyson_rubic_1
+pos = -50951.00000, 39.00000, -10857.00000
+rotate = 0, 134, 0
+archetype = dyson_rubic_valid_glyph02
+loadout = arch_rubic_key_arch_dangeon_tlr_1_unlock_loadout_1
+
+[Object]
+nickname = arch_field_rubic1_reward_field_dyson_rubic_2
+pos = -50945.00000, -47.00000, -8817.00000
+rotate = 0, 110, 0
+archetype = dyson_rubic_invalid_glyph02
+loadout = arch_rubic_low_loadout_1
+
+[Object]
+nickname = arch_field_rubic1_reward_field_dyson_rubic_3
+pos = -49111.00000, 1.00000, -10920.00000
+rotate = 0, -147, 0
+archetype = dyson_rubic_invalid_glyph02
+loadout = arch_rubic_low_loadout_1
+
+[Object]
+nickname = arch_field_rubic1_reward_field_dyson_rubic_4
+pos = -49039.00000, -11.00000, -8991.00000
+rotate = 0, -35, 0
+archetype = dyson_rubic_invalid_glyph02
+loadout = arch_rubic_low_loadout_1
+
+[Object]
+nickname = arch_field_rubic2_reward_field_dyson_rubic_1
+pos = -1089.00000, -10.00000, -50971.00000
+rotate = 0, -118, 0
+archetype = dyson_rubic_invalid_glyph04
+loadout = arch_rubic_low_loadout_1
+
+[Object]
+nickname = arch_field_rubic2_reward_field_dyson_rubic_2
+pos = -1042.00000, -36.00000, -49062.00000
+rotate = 0, 156, 0
+archetype = dyson_rubic_invalid_glyph04
+loadout = arch_rubic_low_loadout_1
+
+[Object]
+nickname = arch_field_rubic2_reward_field_dyson_rubic_3
+pos = 851.00000, -35.00000, -51042.00000
+rotate = 0, -43, 0
+archetype = dyson_rubic_valid_glyph04
+loadout = arch_rubic_key_arch_dangeon_tlr_3_unlock_loadout_1
+
+[Object]
+nickname = arch_field_rubic2_reward_field_dyson_rubic_4
+pos = 826.00000, -18.00000, -48955.00000
+rotate = 0, -109, 0
+archetype = dyson_rubic_invalid_glyph04
+loadout = arch_rubic_low_loadout_1
+
+[Object]
+nickname = arch_field_rubic3_reward_field_dyson_rubic_1
+pos = 49025.00000, -9.00000, -6100.00000
+rotate = 0, -35, 0
+archetype = dyson_rubic_invalid_glyph06
+loadout = arch_rubic_low_loadout_1
+
+[Object]
+nickname = arch_field_rubic3_reward_field_dyson_rubic_2
+pos = 49043.00000, -42.00000, -4026.00000
+rotate = 0, -65, 0
+archetype = dyson_rubic_invalid_glyph06
+loadout = arch_rubic_low_loadout_1
+
+[Object]
+nickname = arch_field_rubic3_reward_field_dyson_rubic_3
+pos = 51014.00000, 18.00000, -6170.00000
+rotate = 0, 60, 0
+archetype = dyson_rubic_valid_glyph06
+loadout = arch_rubic_key_arch_dangeon_tlr_5_unlock_loadout_1
+
+[Object]
+nickname = arch_field_rubic3_reward_field_dyson_rubic_4
+pos = 50935.00000, -36.00000, -4060.00000
+rotate = 0, 29, 0
+archetype = dyson_rubic_invalid_glyph06
+loadout = arch_rubic_low_loadout_1
+
+[Zone]
+nickname = Zone_arch_neb1_nebula
+pos = -50016.0, 0.0, -9918.0
+rotate = 0.0, -44.0, 0.0
+shape = ELLIPSOID
+size = 12000.0, 12000.0, 12000.0
+music = zone_field_asteroid_nomad
+property_flags = 32768
+property_fog_color = 40, 80, 60
+spacedust = attractdust_green
+spacedust_maxparticles = 100
+interference = 0.5
+
+
+[Zone]
+nickname = Zone_arch_neb2_nebula
+pos = -81.0, 0.0, -49999.0
+rotate = 0.0, -44.0, 0.0
+shape = ELLIPSOID
+size = 12000.0, 12000.0, 12000.0
+music = zone_field_asteroid_nomad
+property_flags = 32768
+property_fog_color = 40, 80, 60
+spacedust = attractdust_green
+spacedust_maxparticles = 100
+interference = 0.5
+
+
+[Zone]
+nickname = Zone_arch_neb3_nebula
+pos = 49991.0, 0.0, -5081.0
+rotate = 0.0, -44.0, 0.0
+shape = ELLIPSOID
+size = 12000.0, 12000.0, 12000.0
+music = zone_field_asteroid_nomad
+property_flags = 32768
+property_fog_color = 40, 80, 60
+spacedust = attractdust_green
+spacedust_maxparticles = 100
+interference = 0.5
+
+
+[Zone]
+nickname = Zone_arch_rubic1_asteroids
+pos = -50016.0, 0.0, -9918.0
+rotate = 0.0, -89.0, 0.0
+shape = ELLIPSOID
+size = 9000.0, 9000.0, 9000.0
+property_flags = 66
+spacedust = attractdust_purple
+spacedust_maxparticles = 200
+interference = 0.5
+drag_modifier = 1.3
+
+
+[Zone]
+nickname = Zone_arch_rubic2_asteroids
+pos = -81.0, 0.0, -49999.0
+rotate = 0.0, -89.0, 0.0
+shape = ELLIPSOID
+size = 9000.0, 9000.0, 9000.0
+property_flags = 66
+spacedust = attractdust_purple
+spacedust_maxparticles = 200
+interference = 0.5
+drag_modifier = 1.3
+
+
+[Zone]
+nickname = Zone_arch_rubic3_asteroids
+pos = 49991.0, 0.0, -5081.0
+rotate = 0.0, -89.0, 0.0
+shape = ELLIPSOID
+size = 9000.0, 9000.0, 9000.0
+property_flags = 66
+spacedust = attractdust_purple
+spacedust_maxparticles = 200
+interference = 0.5
+drag_modifier = 1.3
+
+
+[Zone]
+nickname = Zone_arch_sun_1_drag
+pos = 0.0, 0.0, 0.0
+shape = SPHERE
+size = 10500
+interference = 0.001
+sort = 99.5
+drag_modifier = 5
+
+
+[Zone]
+nickname = Zone_arch_sun_1_death
+pos = 0.0, 0.0, 0.0
+shape = SPHERE
+size = 7000
+damage = 200000000
+
+
+[Zone]
+nickname = Zone_arch_gen_staticobj_1_ast_rubic1_exclusion
+pos = -50016.0, 0.0, -9918.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_arch_gen_staticobj_1_nebula_exclusion
+pos = -50016.0, 0.0, -9918.0
+shape = SPHERE
+size = 3000
+music = zone_nebula_nomad
+edge_fraction = 0.3
+
+
+[Zone]
+nickname = Zone_arch_gen_staticobj_2_ast_rubic2_exclusion
+pos = -81.0, 0.0, -49999.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_arch_gen_staticobj_2_nebula_exclusion
+pos = -81.0, 0.0, -49999.0
+shape = SPHERE
+size = 3000
+music = zone_nebula_nomad
+edge_fraction = 0.3
+
+
+[Zone]
+nickname = Zone_arch_gen_staticobj_3_ast_rubic3_exclusion
+pos = 49991.0, 0.0, -5081.0
+shape = SPHERE
+size = 3500
+
+
+[Zone]
+nickname = Zone_arch_gen_staticobj_3_nebula_exclusion
+pos = 49991.0, 0.0, -5081.0
+shape = SPHERE
+size = 3000
+music = zone_nebula_nomad
+edge_fraction = 0.3
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A01
+ids_name = 260920
+ids_info = 66170
+pos = -51942, 19, 10111
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A02
+ids_name = 260920
+ids_info = 66170
+pos = -51924, 45, 9305
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A03
+ids_name = 260920
+ids_info = 66170
+pos = -51910, 12, 8468
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A04
+ids_name = 260920
+ids_info = 66170
+pos = -51905, 45, 7655
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A05
+ids_name = 260920
+ids_info = 66170
+pos = -51891, 33, 6847
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A06
+ids_name = 260920
+ids_info = 66170
+pos = -51844, 37, 6062
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A07
+ids_name = 260920
+ids_info = 66170
+pos = -51845, 26, 5248
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A08
+ids_name = 260920
+ids_info = 66170
+pos = -51804, 9, 4442
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A09
+ids_name = 260920
+ids_info = 66170
+pos = -51804, 6, 3625
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A010
+ids_name = 260920
+ids_info = 66170
+pos = -51764, 46, 2807
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A011
+ids_name = 260920
+ids_info = 66170
+pos = -51779, 42, 1981
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A012
+ids_name = 260920
+ids_info = 66170
+pos = -51727, 23, 1165
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A013
+ids_name = 260920
+ids_info = 66170
+pos = -51717, 45, 359
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A014
+ids_name = 260920
+ids_info = 66170
+pos = -51698, 24, -476
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A015
+ids_name = 260920
+ids_info = 66170
+pos = -51691, 32, -1243
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A016
+ids_name = 260920
+ids_info = 66170
+pos = -51641, 18, -2095
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A017
+ids_name = 260920
+ids_info = 66170
+pos = -51630, 36, -2913
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A018
+ids_name = 260920
+ids_info = 66170
+pos = -51627, 28, -3685
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A019
+ids_name = 260920
+ids_info = 66170
+pos = -51589, 21, -4491
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A020
+ids_name = 260920
+ids_info = 66170
+pos = -51582, 21, -5329
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A021
+ids_name = 260920
+ids_info = 66170
+pos = -51557, 22, -6148
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A022
+ids_name = 260920
+ids_info = 66170
+pos = -51565, 13, -6972
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A023
+ids_name = 260920
+ids_info = 66170
+pos = -51549, 26, -7745
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A024
+ids_name = 260920
+ids_info = 66170
+pos = -51504, 2, -8557
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_A025
+ids_name = 260920
+ids_info = 66170
+pos = -51487, 42, -9390
+rotate = 0, -1, 0
+archetype = m10_buoy
+
+
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B01
+ids_name = 260920
+ids_info = 66170
+pos = -48986, 15, -11888
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B02
+ids_name = 260920
+ids_info = 66170
+pos = -48556, 10, -12553
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B03
+ids_name = 260920
+ids_info = 66170
+pos = -48129, 11, -13250
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B04
+ids_name = 260920
+ids_info = 66170
+pos = -47676, 16, -13919
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B05
+ids_name = 260920
+ids_info = 66170
+pos = -47229, 27, -14588
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B06
+ids_name = 260920
+ids_info = 66170
+pos = -46795, 14, -15208
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B07
+ids_name = 260920
+ids_info = 66170
+pos = -46310, 47, -15891
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B08
+ids_name = 260920
+ids_info = 66170
+pos = -45884, 23, -16567
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B09
+ids_name = 260920
+ids_info = 66170
+pos = -45422, 12, -17216
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B010
+ids_name = 260920
+ids_info = 66170
+pos = -45013, 9, -17912
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B011
+ids_name = 260920
+ids_info = 66170
+pos = -44577, 36, -18591
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B012
+ids_name = 260920
+ids_info = 66170
+pos = -44142, 8, -19220
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B013
+ids_name = 260920
+ids_info = 66170
+pos = -43650, 39, -19886
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B014
+ids_name = 260920
+ids_info = 66170
+pos = -43246, 20, -20592
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B015
+ids_name = 260920
+ids_info = 66170
+pos = -42768, 36, -21259
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B016
+ids_name = 260920
+ids_info = 66170
+pos = -42331, 48, -21911
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B017
+ids_name = 260920
+ids_info = 66170
+pos = -41886, 0, -22560
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B018
+ids_name = 260920
+ids_info = 66170
+pos = -41433, 41, -23254
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_B019
+ids_name = 260920
+ids_info = 66170
+pos = -41001, 9, -23897
+rotate = 0, -34, 0
+archetype = m10_buoy
+
+
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C01
+ids_name = 260920
+ids_info = 66170
+pos = -24032, 41, -40911
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C02
+ids_name = 260920
+ids_info = 66170
+pos = -23271, 14, -41229
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C03
+ids_name = 260920
+ids_info = 66170
+pos = -22549, 46, -41482
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C04
+ids_name = 260920
+ids_info = 66170
+pos = -21768, 19, -41769
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C05
+ids_name = 260920
+ids_info = 66170
+pos = -21023, 15, -42019
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C06
+ids_name = 260920
+ids_info = 66170
+pos = -20242, 29, -42325
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C07
+ids_name = 260920
+ids_info = 66170
+pos = -19486, 6, -42607
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C08
+ids_name = 260920
+ids_info = 66170
+pos = -18757, 17, -42857
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C09
+ids_name = 260920
+ids_info = 66170
+pos = -17990, 10, -43127
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C010
+ids_name = 260920
+ids_info = 66170
+pos = -17204, 20, -43431
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C011
+ids_name = 260920
+ids_info = 66170
+pos = -16456, 17, -43723
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C012
+ids_name = 260920
+ids_info = 66170
+pos = -15686, 13, -43987
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C013
+ids_name = 260920
+ids_info = 66170
+pos = -14957, 30, -44240
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C014
+ids_name = 260920
+ids_info = 66170
+pos = -14181, 10, -44557
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C015
+ids_name = 260920
+ids_info = 66170
+pos = -13410, 10, -44794
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C016
+ids_name = 260920
+ids_info = 66170
+pos = -12657, 1, -45090
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C017
+ids_name = 260920
+ids_info = 66170
+pos = -11918, 8, -45354
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C018
+ids_name = 260920
+ids_info = 66170
+pos = -11161, 20, -45637
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C019
+ids_name = 260920
+ids_info = 66170
+pos = -10371, 20, -45906
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C020
+ids_name = 260920
+ids_info = 66170
+pos = -9637, 48, -46208
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C021
+ids_name = 260920
+ids_info = 66170
+pos = -8900, 23, -46477
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C022
+ids_name = 260920
+ids_info = 66170
+pos = -8100, 12, -46762
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C023
+ids_name = 260920
+ids_info = 66170
+pos = -7378, 0, -47052
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C024
+ids_name = 260920
+ids_info = 66170
+pos = -6625, 18, -47290
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C025
+ids_name = 260920
+ids_info = 66170
+pos = -5863, 29, -47592
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C026
+ids_name = 260920
+ids_info = 66170
+pos = -5099, 7, -47857
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C027
+ids_name = 260920
+ids_info = 66170
+pos = -4335, 26, -48143
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C028
+ids_name = 260920
+ids_info = 66170
+pos = -3569, 3, -48421
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C029
+ids_name = 260920
+ids_info = 66170
+pos = -2797, 32, -48695
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_C030
+ids_name = 260920
+ids_info = 66170
+pos = -2072, 28, -48981
+rotate = 0, -70, 0
+archetype = m10_buoy
+
+
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D01
+ids_name = 260920
+ids_info = 66170
+pos = 2463, 38, -49960
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D02
+ids_name = 260920
+ids_info = 66170
+pos = 3204, 3, -49684
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D03
+ids_name = 260920
+ids_info = 66170
+pos = 3909, 36, -49354
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D04
+ids_name = 260920
+ids_info = 66170
+pos = 4673, 39, -49069
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D05
+ids_name = 260920
+ids_info = 66170
+pos = 5388, 20, -48762
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D06
+ids_name = 260920
+ids_info = 66170
+pos = 6138, 33, -48443
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D07
+ids_name = 260920
+ids_info = 66170
+pos = 6894, 22, -48105
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D08
+ids_name = 260920
+ids_info = 66170
+pos = 7638, 12, -47816
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D09
+ids_name = 260920
+ids_info = 66170
+pos = 8356, 49, -47499
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D010
+ids_name = 260920
+ids_info = 66170
+pos = 9131, 19, -47178
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D011
+ids_name = 260920
+ids_info = 66170
+pos = 9870, 3, -46866
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D012
+ids_name = 260920
+ids_info = 66170
+pos = 10625, 50, -46584
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D013
+ids_name = 260920
+ids_info = 66170
+pos = 11339, 11, -46246
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D014
+ids_name = 260920
+ids_info = 66170
+pos = 12072, 39, -45982
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D015
+ids_name = 260920
+ids_info = 66170
+pos = 12831, 13, -45649
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D016
+ids_name = 260920
+ids_info = 66170
+pos = 13565, 28, -45316
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D017
+ids_name = 260920
+ids_info = 66170
+pos = 14307, 18, -45022
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D018
+ids_name = 260920
+ids_info = 66170
+pos = 15056, 9, -44712
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D019
+ids_name = 260920
+ids_info = 66170
+pos = 15802, 36, -44429
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D020
+ids_name = 260920
+ids_info = 66170
+pos = 16557, 49, -44128
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D021
+ids_name = 260920
+ids_info = 66170
+pos = 17271, 33, -43820
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D022
+ids_name = 260920
+ids_info = 66170
+pos = 18043, 35, -43476
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D023
+ids_name = 260920
+ids_info = 66170
+pos = 18779, 34, -43200
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D024
+ids_name = 260920
+ids_info = 66170
+pos = 19490, 19, -42886
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D025
+ids_name = 260920
+ids_info = 66170
+pos = 20243, 0, -42540
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D026
+ids_name = 260920
+ids_info = 66170
+pos = 20986, 43, -42250
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D027
+ids_name = 260920
+ids_info = 66170
+pos = 21707, 32, -41964
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D028
+ids_name = 260920
+ids_info = 66170
+pos = 22491, 23, -41639
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D029
+ids_name = 260920
+ids_info = 66170
+pos = 23229, 4, -41347
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_D030
+ids_name = 260920
+ids_info = 66170
+pos = 23972, 34, -41023
+rotate = 0, -113, 0
+archetype = m10_buoy
+
+
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E01
+ids_name = 260920
+ids_info = 66170
+pos = 40982, 22, -24045
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E02
+ids_name = 260920
+ids_info = 66170
+pos = 41422, 25, -23398
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E03
+ids_name = 260920
+ids_info = 66170
+pos = 41879, 1, -22705
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E04
+ids_name = 260920
+ids_info = 66170
+pos = 42347, 50, -22024
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E05
+ids_name = 260920
+ids_info = 66170
+pos = 42780, 41, -21365
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E06
+ids_name = 260920
+ids_info = 66170
+pos = 43192, 37, -20714
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E07
+ids_name = 260920
+ids_info = 66170
+pos = 43658, 31, -20070
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E08
+ids_name = 260920
+ids_info = 66170
+pos = 44112, 19, -19380
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E09
+ids_name = 260920
+ids_info = 66170
+pos = 44531, 35, -18707
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E010
+ids_name = 260920
+ids_info = 66170
+pos = 44981, 6, -18061
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E011
+ids_name = 260920
+ids_info = 66170
+pos = 45428, 5, -17396
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E012
+ids_name = 260920
+ids_info = 66170
+pos = 45897, 24, -16700
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E013
+ids_name = 260920
+ids_info = 66170
+pos = 46329, 42, -16059
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E014
+ids_name = 260920
+ids_info = 66170
+pos = 46774, 15, -15388
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E015
+ids_name = 260920
+ids_info = 66170
+pos = 47236, 43, -14713
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E016
+ids_name = 260920
+ids_info = 66170
+pos = 47644, 37, -14058
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E017
+ids_name = 260920
+ids_info = 66170
+pos = 48106, 46, -13379
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E018
+ids_name = 260920
+ids_info = 66170
+pos = 48559, 50, -12732
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_E019
+ids_name = 260920
+ids_info = 66170
+pos = 48997, 12, -12071
+rotate = 0, -146, 0
+archetype = m10_buoy
+
+
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F01
+ids_name = 260920
+ids_info = 66170
+pos = 49499, 1, -2561
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F02
+ids_name = 260920
+ids_info = 66170
+pos = 49251, 43, -1772
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F03
+ids_name = 260920
+ids_info = 66170
+pos = 48991, 34, -1018
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F04
+ids_name = 260920
+ids_info = 66170
+pos = 48742, 23, -263
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F05
+ids_name = 260920
+ids_info = 66170
+pos = 48475, 5, 509
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F06
+ids_name = 260920
+ids_info = 66170
+pos = 48251, 6, 1308
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F07
+ids_name = 260920
+ids_info = 66170
+pos = 47967, 50, 2081
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F08
+ids_name = 260920
+ids_info = 66170
+pos = 47714, 37, 2864
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F09
+ids_name = 260920
+ids_info = 66170
+pos = 47460, 5, 3621
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F010
+ids_name = 260920
+ids_info = 66170
+pos = 47206, 25, 4387
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F011
+ids_name = 260920
+ids_info = 66170
+pos = 46953, 30, 5160
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F012
+ids_name = 260920
+ids_info = 66170
+pos = 46701, 1, 5910
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F013
+ids_name = 260920
+ids_info = 66170
+pos = 46471, 15, 6704
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F014
+ids_name = 260920
+ids_info = 66170
+pos = 46176, 31, 7487
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F015
+ids_name = 260920
+ids_info = 66170
+pos = 45930, 41, 8268
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F016
+ids_name = 260920
+ids_info = 66170
+pos = 45697, 40, 9010
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F017
+ids_name = 260920
+ids_info = 66170
+pos = 45401, 22, 9776
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F018
+ids_name = 260920
+ids_info = 66170
+pos = 45168, 10, 10561
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F019
+ids_name = 260920
+ids_info = 66170
+pos = 44939, 43, 11325
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F020
+ids_name = 260920
+ids_info = 66170
+pos = 44657, 41, 12101
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F021
+ids_name = 260920
+ids_info = 66170
+pos = 44380, 17, 12895
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F022
+ids_name = 260920
+ids_info = 66170
+pos = 44136, 12, 13634
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F023
+ids_name = 260920
+ids_info = 66170
+pos = 43896, 30, 14433
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F024
+ids_name = 260920
+ids_info = 66170
+pos = 43626, 46, 15199
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F025
+ids_name = 260920
+ids_info = 66170
+pos = 43358, 27, 15944
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F026
+ids_name = 260920
+ids_info = 66170
+pos = 43119, 35, 16761
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F027
+ids_name = 260920
+ids_info = 66170
+pos = 42887, 2, 17507
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F028
+ids_name = 260920
+ids_info = 66170
+pos = 42611, 50, 18279
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F029
+ids_name = 260920
+ids_info = 66170
+pos = 42333, 49, 19080
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F030
+ids_name = 260920
+ids_info = 66170
+pos = 42090, 46, 19841
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F031
+ids_name = 260920
+ids_info = 66170
+pos = 41856, 47, 20579
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F032
+ids_name = 260920
+ids_info = 66170
+pos = 41589, 12, 21390
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F033
+ids_name = 260920
+ids_info = 66170
+pos = 41321, 42, 22138
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F034
+ids_name = 260920
+ids_info = 66170
+pos = 41072, 22, 22934
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F035
+ids_name = 260920
+ids_info = 66170
+pos = 40822, 6, 23703
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+[Object]
+nickname = ARCH_broken_Trade_Lane_Ring_F036
+ids_name = 260920
+ids_info = 66170
+pos = 40548, 32, 24434
+rotate = 0, 162, 0
+archetype = m10_buoy
+
+
+
+
+[zone]
+nickname = Zone_arch_enc_npc_2_enc
+pos = -81.00, 0.00, -49999.00
+rotate = 0.00, -89.00, 0.00
+shape = sphere
+size = 4000.0
+toughness = 20
+density = 3
+repop_time = 10
+max_battle_size = 4
+relief_time = 25
+
+encounter = arch_enc_npc_2_1, 1, 1
+faction = fc_n_grp, 1
+
+[zone]
+nickname = Zone_arch_enc_npc_3_enc
+pos = 49991.00, 0.00, -5081.00
+rotate = 0.00, -89.00, 0.00
+shape = sphere
+size = 4000.0
+toughness = 20
+density = 3
+repop_time = 10
+max_battle_size = 4
+relief_time = 25
+
+encounter = arch_enc_npc_3_1, 1, 1
+faction = fc_n_grp, 1
+
+[zone]
+nickname = Zone_arch_enc_npc_4_enc
+pos = 45030.00, 0.00, 18926.00
+rotate = 0.00, -89.00, 0.00
+shape = sphere
+size = 4000.0
+toughness = 20
+density = 10
+repop_time = 10
+max_battle_size = 4
+relief_time = 25
+
+encounter = arch_enc_npc_4_1, 1, 1
+faction = fc_n_grp, 1
