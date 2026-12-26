@@ -1,0 +1,720 @@
+[Mission]
+npc_ship_file = missions\m01a\npcships.ini
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = dark_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = dark_base
+; Act_AddRTC = missions\custom\demo_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = dark_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = dark_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+
+; [  ;; msn1 - intro
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = the_intro_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = the_intro_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [  ;; msn6 -- lab mission
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = sphere_99_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = sphere_99_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+
+; [ ;; msn6 -- mount scene
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = sphere_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = sphere_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [ ;; msn6 -- offer scene
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = li_mnh_02_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = li_mnh_02_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [ ;; msn6 - lab entry scene
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = sphere_99_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = sphere_99_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+
+
+[ ;; msn6 -- prison scene
+[Trigger]
+nickname = init_DEMO_SCENE
+InitState = ACTIVE
+Cnd_InSpace = true
+Act_ActTrig = run
+Act_ForceLand = sphere_cruiser_base
+
+[Trigger]
+nickname = run
+Cnd_BaseEnter = sphere_cruiser_base
+Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [ ;; msn6 -- prison scene
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = sphere_cruiser_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = sphere_cruiser_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+; Act_ActTrig = CRUISER_CONVOY_SCENE
+
+
+; [Trigger]
+; nickname = CRUISER_CONVOY_SCENE
+; Cnd_LocEnter = Equipment, sphere_cruiser_base
+; Act_AddRTC = missions\m06\cruiser_deck_rtc.ini
+; Act_ActTrig = PRISON_SCENE
+
+; [Trigger]
+; nickname = PRISON_SCENE
+; Cnd_LocEnter = Bar, sphere_cruiser_base
+; Act_AddRTC = missions\m06\prison_in_rtc.ini
+; Act_ActTrig = PRISON_NEXT_SCENE
+
+; [Trigger]
+; nickname = PRISON_NEXT_SCENE
+; Cnd_RTCDone = missions\m06\prison_in_rtc.ini
+; Act_AddRTC = missions\m06\prison_out_rtc.ini
+; Act_ActTrig = PRISON_COMPLETE
+
+
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = sig13_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = sig13_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = rh_ber_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = rh_ber_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = rh_biz_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = rh_biz_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [ ;; msn2 bar
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = rh_biz_03_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = rh_biz_03_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [ ;; msn2 miner
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = om15_66_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = om15_66_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [ ;; msn3 bar
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = sig8_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = sig8_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+
+; [ ;; msn3 final
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = rh_mnh_03_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = rh_mnh_03_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [ ;; msn4 bar
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = rh_mnh_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = rh_mnh_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+
+; [ ;; msn5 bar
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = li_for_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = li_for_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [ ;; msn5 pirate bar
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = li_for_08_Base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = li_for_08_Base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [ ;; msn5 detroit bar
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = li_for_05_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = li_for_05_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+
+
+
+
+; [ ;; msn1 -- belin
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = rh_ber_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = rh_ber_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [ ;; msn7 -- death scene /// omega 13
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = tau23_m7_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = tau23_m7_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+; Act_ActTrig = tau23_next_Scene
+
+; [Trigger]
+; nickname = tau23_next_Scene
+; Cnd_RTCDone = missions\custom\demo_scene_rtc.ini
+; Act_AddRTC = missions\custom\demo_scene_rtc2.ini
+
+
+; [ ;; msn7 -- death scene /// tau arrival (ressurection)
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = tau23_m7_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = tau23_m7_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [ ;; msn7 -- offer scene
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = co_cad_03_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = co_cad_03_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+; Act_ActTrig = CRUISER_CONVOY_SCENE
+
+
+; [ ;; msn7 -- battleship scene
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = br_avl_99_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = br_avl_99_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [ ;; msn7 -- battleship scene
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = tau23_03_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = tau23_03_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+; Act_ActTrig = CRUISER_CONVOY_SCENE
+
+
+
+; [ ;; demo - sprauge scene
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = bw01_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = bw01_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [ ;; msn7 -- gunners scene
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = co_cad_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = co_cad_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = sig42_99_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = sig42_99_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = br_avl_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = br_avl_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = br_avl_99_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = br_avl_99_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = ku_tgk_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = ku_tgk_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = xen_99_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = xen_99_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = sig42_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = sig42_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = om7_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = om7_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = sphere2_99_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = sphere2_99_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = co_och_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = co_och_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = ku_tgk_01_base  ; temporary om7 kyoto
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = ku_tgk_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = ku_ksu_01_base  ; temporary hokkaido
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = ku_ksu_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = co_cad_03_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = co_cad_03_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = rh_biz_01_base  ; temporary palace
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = rh_biz_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = rh_ber_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = rh_ber_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = li_col_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = li_col_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = sig42_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = sig42_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = dark_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = dark_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = br_avl_01_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = br_avl_01_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = br_avl_06_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = br_avl_06_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini
+
+
+
+; [Trigger]
+; nickname = init_DEMO_SCENE
+; InitState = ACTIVE
+; Cnd_InSpace = true
+; Act_ActTrig = run
+; Act_ForceLand = br_avl_99_base
+
+; [Trigger]
+; nickname = run
+; Cnd_BaseEnter = br_avl_99_base
+; Act_AddRTC = missions\custom\demo_scene_rtc.ini

@@ -1,0 +1,45 @@
+// One depth-tested sprite per ship [Light]. Both colours already include the native blink.
+struct LampPixel
+{
+    float4 Position : POSITION;
+    float3 Bulb : TEXCOORD0;
+    float3 Glow : TEXCOORD1;
+    float2 Offset : TEXCOORD2;
+    float2 Radius : TEXCOORD3;
+};
+
+LampPixel VSMain(float3 position : POSITION, float4 bulb : COLOR0, float4 glow : COLOR1,
+                 float2 offset : TEXCOORD0, float2 radius : TEXCOORD1)
+{
+    LampPixel result;
+    result.Position = float4(position, 1.0);
+    result.Bulb = bulb.rgb;
+    result.Glow = glow.rgb;
+    result.Offset = offset;
+    result.Radius = radius;
+    return result;
+}
+
+float4 PSMain(LampPixel lamp) : COLOR0
+{
+    float d2 = dot(lamp.Offset, lamp.Offset);
+    float bulb = lamp.Radius.x;
+    float glow = lamp.Radius.y;
+    // The large docking-light presets describe the old shine sprite, including its rays.
+    float lens = min(bulb, max(0.26 * glow, 0.32 * bulb));
+    float lens2 = lens * lens;
+    float footprint = lens2 + 0.85;
+    float coverage = saturate(lens2 / (lens2 + 0.23));
+    float energy = max(lamp.Bulb.r, max(lamp.Bulb.g, lamp.Bulb.b));
+    float3 core = lerp(lamp.Bulb, energy.xxx, 0.70 * energy);
+    float3 colour = core * (1.25 * exp2(-3.8 * d2 / (0.25 * lens2 + 1.1)));
+    colour += lamp.Bulb * (0.88 * exp2(-2.2 * d2 / footprint));
+    colour *= coverage;
+
+    // The camera cone only affects the optical halo. Taper both lobes to zero at glow_size.
+    float t = d2 / max(glow * glow, 0.01);
+    float edge = saturate(1.0 - t);
+    float halo = 0.46 * exp2(-30.0 * t) + 0.20 * exp2(-4.2 * t);
+    colour += lamp.Glow * (halo * edge * edge * smoothstep(0.0, 3.0, glow));
+    return float4(colour, 0.0);
+}

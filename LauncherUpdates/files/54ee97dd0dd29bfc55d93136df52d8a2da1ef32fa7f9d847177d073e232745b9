@@ -1,0 +1,82 @@
+; One animated stream per section. Both ends are live object positions.
+; system uses solar nicknames. scene uses entity names from the same THN.
+; replace is optional and names only the old decorative mesh in that system.
+; A signed sweep_degrees ends tangent to a circle of turn_radius metres.
+; normal sets its plane. arch_height lifts the middle along the normal.
+; bend (0..1) controls how much of the turn starts at the source.
+; width multiplies source_radius. speed is the flow rate. Colours are linear RGB.
+; A wide mouth gradually changes a surface stream into a diffuse wind (width 1.25..4).
+; Set sweep_degrees, turn_radius and bend to zero for a straight connection.
+
+[TidalStream]
+system = om13
+enabled = false
+source = om13_planet01
+target = om13_bh
+replace = om13_bhflute
+source_radius = 5000
+turn_radius = 9960
+sweep_degrees = -145
+target_clearance = 1500
+normal = 0.459, 0.833, 0.307
+bend = 0.22
+width = 0.82
+speed = 0.20
+brightness = 0.65
+source_color = 0.94, 0.23, 0.065
+target_color = 1.65, 1.04, 0.46
+
+; Solar wind. Both layers leave the corona, turn to the left of the menu
+; and spread along the near side of the disc. Planets are independent.
+[TidalStream]
+scene = mod_intro.thn
+source = intro_mod_sun
+target = intro_blackhole_ring
+source_radius = 1500
+turn_radius = 9320
+sweep_degrees = -154.6
+arch_height = -1390
+target_clearance = 0
+normal = -0.079, -1, -0.017
+bend = 0.232
+width = 11.066667
+speed = 0.061
+brightness = 0.1617
+source_color = 1.60, 1.09, 0.64
+target_color = 1.45, 0.39, 0.12
+
+; Slower, broader outer strands.
+[TidalStream]
+scene = mod_intro.thn
+source = intro_mod_sun
+target = intro_blackhole_ring
+source_radius = 1500
+turn_radius = 9220
+sweep_degrees = -156.5
+arch_height = -1360
+target_clearance = 0
+normal = -0.093, -1, -0.010
+bend = 0.234
+width = 15.533333
+speed = 0.043
+brightness = 0.12495
+source_color = 1.46, 0.74, 0.34
+target_color = 1.48, 0.32, 0.07
+
+[TidalStream]
+system = intro_demo
+source = intro_planet01
+target = intro_bh
+replace = intro_bh_flute
+source_radius = 4000
+turn_radius = 6200
+sweep_degrees = 105
+arch_height = 0
+target_clearance = 1500
+normal = 0, -1, 0
+bend = 0.045
+width = 1.18
+speed = 0.20
+brightness = 0.57
+source_color = 0.66, 0.50, 0.42
+target_color = 1.14, 0.38, 0.10

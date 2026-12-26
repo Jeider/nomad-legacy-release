@@ -1,0 +1,168 @@
+// Unit rings from the hot inner end (t=0) to the donor (t=1).
+float4 ViewRow[3] : register(c0);
+float4 ProjectionRow[4] : register(c3);
+float4 Remap : register(c7);
+float4 Size : register(c8);     // turn radius, depth min, depth span, mouth radius
+float4 Donor : register(c9);    // relative to the target, metres
+float4 Pole : register(c10);    // turn plane normal, signed curvature
+float4 Motion : register(c11);  // phase, signed sweep in radians, arch height
+
+struct Stream
+{
+    float4 Position : POSITION;
+    float4 Bounds : TEXCOORD0;
+    float4 Tube : TEXCOORD1;
+    float3 View : TEXCOORD2;
+    float3 Wind : TEXCOORD3; // sheared cross-section, mouth radius
+};
+
+Stream VSMain(float3 Ring : POSITION)
+{
+    float t = Ring.z, u = 1-t;
+    float3 axis = normalize(Donor.xyz);
+    float3 pole = Pole.xyz;
+    if (abs(dot(pole,axis)) > .9999)
+        pole = abs(axis.y) < .9 ? float3(0,1,0) : float3(1,0,0);
+    float3 side = normalize(cross(pole,axis));
+    float3 radial = cross(side,pole);
+    float3 p, dp;
+    if (Motion.y != 0)
+    {
+        // At t=0 both radial and vertical velocity vanish. Only the
+        // tangent of the receiving circle remains, even for an inclined donor.
+        float sweep = Motion.y * u * (u + Pole.w*t);
+        float rate = -Motion.y * (2*u + Pole.w*(t-u));
+        float sn, cs;
+        sincos(sweep, sn, cs);
+        float3 r = cs*radial + sn*side;
+        float3 azimuth = cs*side - sn*radial;
+        float dr = dot(Donor.xyz,radial) - Size.x;
+        float3 rise = pole * dot(Donor.xyz,pole);
+        float orbitRadius = Size.x + t*t*dr;
+        // The arch has zero slope at both anchors.
+        float3 arch = pole * (16*Motion.z*t*u);
+        p = orbitRadius*r + t*t*rise + arch*(t*u);
+        dp = 2*t*(dr*r + rise) + orbitRadius*rate*azimuth + 2*(u-t)*arch;
+    }
+    else
+    {
+        // Direct connection to the target origin.
+        float3 b = Size.x > 0 ? Size.x * (.46*radial - 1.25*side) : .30*Donor.xyz;
+        float3 c = .60*Donor.xyz - side * (Pole.w * length(Donor.xyz));
+        p = 3*t*u*u*b + 3*t*t*u*c + t*t*t*Donor.xyz;
+        dp = 3*(u*u*b + 2*t*u*(c-b) + t*t*(Donor.xyz-c));
+    }
+    float speed = max(length(dp),1.e-4);
+    float3 tangent = dp / speed;
+    float3 across = Motion.y != 0 ? normalize(cross(pole,tangent))
+                                  : normalize(side - tangent*dot(side,tangent));
+    // The stream leaves a wide area of the donor and settles into a sheet
+    // in the receiving plane. Spread it radially as it loses height.
+    float3 up = cross(tangent,across);
+    // Keep the profile derivatives next to the dimensions they describe.
+    const float settle = .4, spread = .027, taper = .95, flatten = .945;
+    float f = Motion.y != 0 ? saturate(t/settle) : 1;
+    float plane = 1-smoothstep(0,1,f);
+    float dPlane = -6*f*(1-f)/settle;
+    float radius = Size.w * (.048 + taper*t*t + spread*plane);
+    float dRadius = Size.w * (2*taper*t + spread*dPlane);
+    // Let a broad corona fan out at the source without inflating the
+    // entire orbit. The surface normal needs the same radial derivative.
+    float fan = smoothstep(.13,.25,Size.w/length(Donor.xyz));
+    float fanRadius = .018 + .18*t*t + .80*t*t*t*t + .014*plane;
+    float fanSlope = .36*t + 3.2*t*t*t + .014*dPlane;
+    radius = lerp(radius,Size.w*fanRadius,fan);
+    dRadius = lerp(dRadius,Size.w*fanSlope,fan);
+    float thickness = 1 - flatten*plane;
+    float3 x = across*radius;
+    float3 y = up*(radius*thickness);
+    float4 m = float4(p + x*Ring.x + y*Ring.y,1);
+    float4 v = float4(dot(m,ViewRow[0]),dot(m,ViewRow[1]),dot(m,ViewRow[2]),1);
+    Stream o;
+    o.Position = float4(dot(v,ProjectionRow[0]),dot(v,ProjectionRow[1]),
+                        dot(v,ProjectionRow[2]),dot(v,ProjectionRow[3]));
+    o.Bounds = o.Position.w * 1.00001 + float4(o.Position.xy,-o.Position.xy);
+    o.Position.xy = o.Position.xy * Remap.xy + o.Position.w * Remap.zw;
+    // The local ship projection ends well before the distant planet.
+    // Keep its depth mapping for all foreground occluders.
+    o.Position.z = min(o.Position.z,o.Position.w) * Size.z + o.Position.w * Size.y;
+    // Bring the view direction back into the stream's frame.
+    float3 ray = v.x*ViewRow[0].xyz + v.y*ViewRow[1].xyz + v.z*ViewRow[2].xyz;
+    float2 sideRay = float2(dot(ray,across)*thickness,dot(ray,up));
+    // Include the changing radii in the surface normal. A grazing view
+    // can otherwise see a hard circular edge on the inside of a turn.
+    float slope = (dRadius*thickness - flatten*radius*dPlane*Ring.y*Ring.y)/speed;
+    float axial = dot(ray,tangent);
+    float face = dot(Ring.xy,sideRay) - axial*slope;
+    float chord = face * rsqrt(max(dot(sideRay,sideRay) + axial*axial*slope*slope,1.e-6));
+    o.Tube = float4(Ring,chord);
+    o.View = v.xyz;
+    // The outer material lags behind the hot gas. Twist the noise coordinates
+    // along the orbit, without moving the boundary or tying it to the eye.
+    float sn, cs;
+    sincos(1.25*u*u,sn,cs);
+    o.Wind = float3(cs*Ring.x-sn*Ring.y, sn*Ring.x+cs*Ring.y, Size.w);
+    return o;
+}
+
+sampler3D Noise : register(s0);
+float4 Flow : register(c0); // phase, brightness, extra detail, near fade distance
+float4 Cool : register(c1);
+float4 Hot : register(c2);
+float4 Planet : register(c3); // view-space centre, radius
+float4 Target : register(c4); // optional soft clearance around the receiving object
+
+float4 PSMain(Stream s) : COLOR0
+{
+    clip(s.Bounds);
+    // The planet can be in a separate far depth partition. Restrict the
+    // ray to the segment ending at this fragment, including inside the limb.
+    float invDistanceSq = rcp(max(dot(s.View,s.View),1.e-6));
+    float planetDepth = max(0,dot(Planet.xyz,s.View)*invDistanceSq);
+    float3 closest = s.View*min(planetDepth,1);
+    float3 delta = closest-Planet.xyz;
+    clip(dot(delta,delta)-Planet.w*Planet.w);
+    float t = s.Tube.z;
+    float width = s.Wind.z/Planet.w;
+    float wind = smoothstep(1.25,4,width);
+    float weight = smoothstep(0,1,abs(s.Tube.w));
+    weight *= smoothstep(0,lerp(.18,.09,wind),t);
+    weight *= 1-smoothstep(lerp(.78,.86,wind),lerp(.97,1,wind),t);
+    float3 offset = s.View*saturate(dot(Target.xyz,s.View)*invDistanceSq)-Target.xyz;
+    weight *= smoothstep(Target.w, max(1,Target.w*1.6), length(offset));
+    float3 fromPlanet = s.View-Planet.xyz;
+    weight *= smoothstep(1,1.30,length(fromPlanet)/Planet.w);
+    // In a view down the stream, let the flow emerge at the donor's limb.
+    float3 limb = s.View*planetDepth-Planet.xyz;
+    float mouth = smoothstep(.32,.55,t)*smoothstep(2,5,length(Planet.xyz)/Planet.w);
+    // An outflow much wider than its donor is a diffuse wind. Its light
+    // builds up as the material falls in, without outlining a second limb.
+    weight *= lerp(1,smoothstep(.78,1.06,length(limb)/Planet.w),mouth*(1-wind));
+    weight *= 1-.55*wind*smoothstep(.35,1,t);
+    weight *= smoothstep(0,Flow.w,length(s.View));
+    // Advect long, uneven strands along the stream. Positive phase moves
+    // towards decreasing t. The last part fans out into orbital bands.
+    float travel = t*lerp(2.3-1.1*t,1.42-.56*t,wind);
+    // Sample different strands in layers that share the same source.
+    travel += wind*.11*width;
+    float2 q = lerp(s.Tube.xy,s.Wind.xy,wind);
+    float4 bank = tex3D(Noise,float3(q*.46,travel+.57*Flow.x));
+    q += (.18+.32*wind)*(bank.gb-.5);
+    float3 uv = float3(q*float2(1.38,.83),travel*1.6+Flow.x);
+    float4 body = tex3D(Noise,uv);
+    float fibre = body.a;
+    [branch] if (Flow.z > 0)
+        fibre = lerp(fibre,tex3Dlod(Noise,float4(uv*float3(2.6,2.3,1.3),0)).a,.38*Flow.z);
+    float density = .32*bank.r + .44*body.r + .24*fibre;
+    float heat = 1-smoothstep(.13,.70,t+(.11+.21*wind)*(bank.b-.5));
+    float3 light = lerp(Cool.rgb,Hot.rgb,heat);
+    float clumps = smoothstep(.23,.77,.42*bank.g+.36*body.b+.22*fibre);
+    density *= lerp(1,.50+1.05*clumps,wind);
+    // Let the fine strands condense out of a faint, diffuse corona.
+    // Blend the existing broad noise instead of stretching the moving UVs.
+    float corona = wind*smoothstep(.48,.91,t);
+    density = lerp(density,.27+.34*bank.r,.80*corona);
+    weight *= 1-.78*corona;
+    weight *= lerp(1,smoothstep(.16,1,abs(s.Tube.w)),wind);
+    return float4(light * (weight*Flow.y*density*density*2),0);
+}

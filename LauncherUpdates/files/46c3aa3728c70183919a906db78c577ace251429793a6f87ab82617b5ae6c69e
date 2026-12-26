@@ -1,0 +1,640 @@
+; [CharacterEncounter]
+; Location = the_intro_base, Bar
+; action = scripts\generated\m01_intro_en.thn
+; autoplay = true
+; start_room = Bar
+
+; [CharacterEncounter]
+; Location = the_intro_base, Cityscape
+; action = scripts\generated\m01_cityscape_en.thn
+; autoplay = true
+
+; [CharacterEncounter]
+; Location = Dark_Base, Deck
+; action = scripts\demo.thn
+; autoplay = true
+
+; [CharacterEncounter]
+; Location = sig13_01_base, Bar
+; offer = scripts\generated\m01_offer.thn
+; decision = scripts\generated\m01_offer_decision.thn
+; accept = scripts\generated\m01_offer_accept.thn
+; autoplay = true
+; start_room = Bar
+
+
+; [CharacterEncounter]
+; Location = rh_ber_01_base, Bar
+; action = scripts\generated\m01_berlin.thn
+; autoplay = true
+; start_room = Bar
+
+
+
+; [CharacterEncounter]
+; Location = rh_biz_01_base, Bar
+; action = scripts\generated\m01_bizmark.thn
+; autoplay = true
+; start_room = Bar
+
+
+; [CharacterEncounter]
+; Location = rh_biz_03_base, Bar
+; offer = scripts\generated\m02_offer.thn
+; decision = scripts\generated\m02_offer_decision.thn
+; accept = scripts\generated\m02_offer_accept.thn
+; autoplay = true
+; start_room = Bar
+
+
+
+; [CharacterEncounter]
+; Location = om15_66_base, Deck
+; action = scripts\generated\m02_miner_en.thn
+; autoplay = true
+
+
+
+; [CharacterEncounter]
+; Location = rh_biz_03_base, Deck2
+; action = scripts\generated\m02_done_en.thn
+; autoplay = true
+; start_room = Deck2
+
+
+
+; action = scripts\generated\m03_offer_accept.thn
+
+; [CharacterEncounter]
+; Location = sig8_01_base, Bar
+; offer = scripts\generated\m03_offer.thn
+; decision = scripts\mod\m03_offer_decision.thn
+; accept = scripts\generated\m03_offer_accept.thn
+; autoplay = true
+; start_room = Bar
+
+
+; [CharacterEncounter]
+; Location = rh_mnh_03_base, Deck2
+; action = scripts\generated\m03_reward_en.thn
+; autoplay = true
+; start_room = Deck2
+
+
+; [CharacterEncounter]
+; Location = rh_mnh_01_base, Bar
+; offer = scripts\generated\m04_offer_en.thn
+; decision = scripts\generated\m04_offer_decision.thn
+; accept = scripts\generated\m04_offer_accept_en.thn
+; autoplay = true
+; start_room = Bar
+
+
+
+; [CharacterEncounter]
+; Location = li_for_01_base, Bar
+; action = scripts\generated\m04_reward.thn
+; autoplay = true
+; start_room = Bar
+
+; [CharacterEncounter]
+; Location = li_for_01_base, Cityscape
+; action = scripts\generated\m04_final_en.thn
+; autoplay = true
+; start_room = Cityscape
+
+
+
+; [CharacterEncounter]
+; Location = li_for_01_base, Bar
+; offer = scripts\generated\m05_offer_en.thn
+; decision = scripts\generated\m05_offer_decision.thn
+; accept = scripts\generated\m05_offer_accept_en.thn
+; autoplay = true
+; start_room = Bar
+
+
+; [CharacterEncounter]
+; Location = li_for_08_Base, Bar
+; start_room = Bar
+; action = scripts\generated\m05_piratebar_en.thn
+; autoplay = true
+
+
+; [CharacterEncounter]
+; Location = li_for_05_base, Bar
+; start_room = Bar
+; action = scripts\generated\m05_detroit_en.thn
+; autoplay = true
+
+; [CharacterEncounter]
+; Location = li_for_01_base, Equipment2
+; action = scripts\generated\m05_equip_en.thn
+; autoplay = true
+; start_room = Equipment2
+
+
+
+
+; [CharacterEncounter]
+; Location = sphere_99_base, Trader
+; offer = scripts\mod\m06_lab_room.thn
+; autoplay = true
+; start_room = Trader
+
+; [CharacterEncounter]
+; Location = sphere_99_base, Trader
+; offer = scripts\holo_test.thn
+; autoplay = true
+; start_room = Trader
+
+
+; [CharacterEncounter]
+; Location = sphere_01_base, Deck3
+; offer = scripts\generated\m06_briefing.thn
+; autoplay = true
+; start_room = Deck3
+; relocate_player = Deck
+
+
+; [CharacterEncounter]
+; Location = sphere_01_base, Deck3
+; offer = scripts\generated\m06_torpedo_alert_en.thn
+; autoplay = true
+; start_room = Deck3
+; relocate_player = Deck
+
+; [CharacterEncounter]
+; Location = sphere_01_base, Deck3
+; offer = scripts\generated\m06_mount_en.thn
+; autoplay = true
+; start_room = Deck3
+; relocate_player = Deck
+
+; [CharacterEncounter]
+; Location = li_mnh_02_base, Bar
+; offer = scripts\generated\m06_offer_en.thn
+; decision = scripts\generated\m06_offer_decision_en.thn
+; accept = scripts\generated\m06_offer_accept_en.thn
+; autoplay = true
+; start_room = Bar
+
+; [CharacterEncounter]
+; Location = sphere_99_base, Deck
+; action = scripts\mod\m06_lab_land.thn
+; autoplay = true
+; relocate_player = Trader
+
+; [CharacterEncounter]
+; Location = sphere_99_base, Trader
+; offer = scripts\mod\m06_lab_room.thn
+; autoplay = true
+; start_room = Trader
+
+
+
+; [CharacterEncounter]
+; Location = sphere_cruiser_base, Bar
+; action = scripts\mod\m06_prison_in.thn
+; autoplay = true
+; start_room = Bar
+
+[CharacterEncounter]
+Location = sphere_cruiser_base, Deck
+action = scripts\mod\m06_omicron_major.thn
+autoplay = true
+start_room = Deck
+relocate_player = Equipment
+
+; [CharacterEncounter]
+; Location = sphere_cruiser_base, Equipment
+; offer = scripts\mod\m06_order_deck_en.thn
+; autoplay = true
+; start_room = Equipment
+
+; [CharacterEncounter]
+; Location = sphere_cruiser_base, Bar
+; offer = scripts\generated\m06_order_prison.thn
+; autoplay = true
+; start_room = Bar
+
+
+
+; [CharacterEncounter]
+; Location = rh_ber_01_base, Bar
+; action = scripts\mod\m01_berlin_bar.thn
+; autoplay = true
+; start_room = Bar
+
+; [CharacterEncounter]
+; Location = dark_base, Deck
+; offer = scripts\mod\m07_omega13.thn
+; autoplay = true
+; start_room = Deck
+; relocate_player = Bar
+
+; [CharacterEncounter]
+; Location = br_avl_m7_base, Deck
+; offer = scripts\mod\m07_tau_arrival.thn
+; autoplay = true
+; start_room = Deck
+; relocate_player = Bar
+
+
+
+
+
+
+
+; [CharacterEncounter]
+; Location = br_avl_99_base, Bar
+; offer = scripts\generated\m07_battleship_en.thn
+; autoplay = true
+; start_room = Bar
+
+
+; [CharacterEncounter]
+; Location = br_avl_01_base, Trader2
+; offer = scripts\generated\m07_check_artifact_en.thn
+; autoplay = true
+; start_room = Trader2
+
+; [CharacterEncounter]
+; Location = br_avl_01_base, Trader2
+; offer = scripts\generated\m07_reward_en.thn
+; autoplay = true
+; start_room = Trader2
+; relocate_player = Cityscape
+
+
+; [CharacterEncounter]
+; Location = co_cad_03_base, Bar
+; offer = scripts\generated\m07_offer_en.thn
+; decision = scripts\generated\m07_offer_decision_en.thn
+; accept = scripts\generated\m07_offer_accept_en.thn
+; start_room = Bar
+; autoplay = True
+
+
+
+; [CharacterEncounter]
+; Location = co_cad_01_base, Bar2
+; offer = scripts\mod\m07_gunners_en.thn
+; autoplay = true
+; start_room = Bar2
+
+
+; [CharacterEncounter]
+; Location = sig42_99_base, Bar
+; offer = scripts\generated\m08_osiris_en.thn
+; autoplay = true
+; start_room = Bar
+; relocate_player = spaceflight
+
+
+
+; [CharacterEncounter]
+; Location = br_avl_01_base, Bar
+; offer = scripts\generated\m08_offer_en.thn
+; decision = scripts\generated\m08_offer_decision.thn
+; accept = scripts\generated\m08_offer_accept_en.thn
+; autoplay = true
+; start_room = Bar
+
+
+; [CharacterEncounter]
+; Location = ku_tgk_01_base, Deck
+; action = scripts\generated\m09_deck_en.thn
+; autoplay = true
+; start_room = Deck
+; relocate_player = Bar
+
+; [CharacterEncounter]
+; Location = ku_tgk_01_base, Bar
+; action = scripts\generated\m09_yokohama_en.thn
+; autoplay = true
+; start_room = Bar
+; relocate_player = Palace
+
+; [CharacterEncounter]
+; Location = ku_tgk_01_base, Palace
+; offer = scripts\generated\m09_order_en.thn
+; decision = scripts\generated\m09_order_decision_en.thn
+; accept = scripts\generated\m09_order_accept_en.thn
+; autoplay = true
+; start_room = Palace
+
+; [CharacterEncounter]
+; Location = xen_99_base, Deck
+; action = scripts\generated\m09_reward.thn
+; autoplay = true
+; start_room = Deck
+
+; [CharacterEncounter]
+; Location = xen_99_base, Deck
+; offer = scripts\generated\m10_rescued_en.thn
+; decision = scripts\generated\m10_rescued_decision_en.thn
+; accept = scripts\generated\m10_rescued_accept_en.thn
+; autoplay = true
+; start_room = Deck
+
+; [CharacterEncounter]
+; Location = xen_99_base, Bar
+; offer = scripts\generated\m10_offer_en.thn
+; decision = scripts\generated\m10_offer_decision.thn
+; accept = scripts\generated\m10_offer_accept_en.thn
+; autoplay = true
+; start_room = Bar
+
+; [CharacterEncounter]
+; Location = xen_99_base, Bar
+; action = scripts\generated\m11_drink_en.thn
+; autoplay = true
+; start_room = Bar
+; relocate_player = Deck
+
+; [CharacterEncounter]
+; Location = xen_99_base, Bar
+; action = scripts\generated\m10_final_en.thn
+; autoplay = true
+; start_room = Bar
+; relocate_player = Deck
+
+; [CharacterEncounter]
+; Location = om7_01_base, Bar
+; action = scripts\generated\m11_ambush_en.thn
+; autoplay = true
+; start_room = Bar
+; relocate_player = Deck
+
+; [CharacterEncounter]
+; Location = xen_99_base, Bar
+; action = scripts\generated\m11_drink_en.thn
+; autoplay = true
+; start_room = Bar
+; relocate_player = Deck
+
+; [CharacterEncounter]
+; Location = sig42_01_base, Digsite
+; action = scripts\generated\m12_sprague_en.thn
+; autoplay = true
+; start_room = Digsite
+
+; [CharacterEncounter]
+; Location = sphere2_99_base, Bar
+; offer = scripts\generated\m12_captured_en.thn
+; decision = scripts\generated\m12_captured_decision_en.thn
+; accept = scripts\generated\m12_captured_accept_en.thn
+; autoplay = true
+; start_room = Bar
+
+
+
+; [CharacterEncounter]
+; Location = sphere2_99_base, Deck2
+; action = scripts\generated\m13_osiris_en.thn
+; autoplay = true
+; start_room = Deck2
+
+; [CharacterEncounter]
+; Location = sphere2_99_base, Bar
+; action = scripts\generated\m14_intro.thn
+; autoplay = true
+; start_room = Bar
+
+
+; [CharacterEncounter]
+; Location = co_och_01_base, Cityscape
+; action = scripts\generated\m15_intro.thn
+; autoplay = true
+; start_room = Cityscape
+
+
+; [CharacterEncounter]
+; Location = ku_tgk_01_base, Bar
+; action = scripts\generated\m15_kyoto.thn
+; autoplay = true
+
+
+; [CharacterEncounter]
+; Location = ku_ksu_01_base, Bar
+; action = scripts\generated\m15_hokk.thn
+; autoplay = true
+; start_room = Bar
+
+
+
+
+; [CharacterEncounter]
+; Location = Dark_Base, Deck
+; action = scripts\generated\m13_csv.thn
+; autoplay = true
+
+
+; [CharacterEncounter]
+; Location = Dark_Base, Deck
+; action = scripts\generated\m13_death.thn
+; autoplay = true
+
+
+; [CharacterEncounter]
+; Location = co_cad_03_base, Bar
+; action = scripts\generated\m16_tripoli.thn
+; start_room = Bar
+; autoplay = True
+
+; [CharacterEncounter]
+; Location = co_cad_03_base, Bar
+; action = scripts\generated\m17_intro.thn
+; start_room = Bar
+; autoplay = True
+
+
+; [CharacterEncounter]
+; Location = co_cad_03_base, Bar
+; action = scripts\generated\m99_debug.thn
+; autoplay = true
+; start_room = Bar
+
+
+; [CharacterEncounter]
+; Location = rh_ber_01_base, Bar
+; action = scripts\generated\m26_berlin.thn
+; autoplay = true
+; start_room = Bar
+
+
+; [CharacterEncounter]
+; Location = li_col_01_base, Bar
+; action = scripts\generated\m24_reward.thn
+; autoplay = true
+; start_room = Bar
+
+; [CharacterEncounter]
+; Location = sig42_01_base, Digsite
+; action = scripts\generated\m23_pygar.thn
+; autoplay = true
+; start_room = Digsite
+
+; [CharacterEncounter]
+; Location = sig42_01_base, Digsite
+; action = scripts\generated\m08_sprague.thn
+; autoplay = true
+; start_room = Digsite
+
+
+; [CharacterEncounter]
+; Location = br_avl_01_base, Trader2
+; action = scripts\generated\m20_collection.thn
+; autoplay = true
+; start_room = Trader2
+
+
+; [CharacterEncounter]
+; Location = br_avl_06_base, Deck
+; action = scripts\generated\m18_reunion.thn
+; autoplay = true
+
+
+; [CharacterEncounter]
+; Location = br_avl_99_base, Deck
+; action = scripts\generated\m19_reactor.thn
+; autoplay = true
+
+
+; [CharacterEncounter]
+; Location = br_avl_99_base, Deck
+; action = scripts\generated\m08_prince_wales_en.thn
+; autoplay = true
+
+
+
+
+[Char]
+npc = Alaric
+actor = Alaric
+fidget = scripts\extras\fidget_stand_male_NULL.thn
+
+[Char]
+npc = Hatcher
+actor = Hatcher
+fidget = scripts\extras\fidget_stand_female_NULL.thn
+
+[Reserve11]
+
+spot =Zg/NPC/mFloor2/01/A/Stand
+spot =Zg/NPC/mFloor2/02/A/Stand
+spot =Zg/NPC/mFloor2/03/A/Stand
+spot =Zg/NPC/mFloor2/04/A/Stand
+
+spot = Zg/NPC/mTable4/01/A/SitLow
+spot = Zg/NPC/mTable4/02/A/SitLow
+spot = Zg/NPC/mTable4/03/A/SitLow
+;spot = Zg/NPC/mTable4/04/A/SitLow
+;spot = Zg/NPC/mTable4/05/A/SitLow
+;spot = Zg/NPC/mTable4/06/A/SitLow
+;spot = Zg/NPC/mTable4/07/A/SitLow
+
+
+[Reserve]
+spot = Zg/NPC/mTable1/01/A/SitLow
+spot = Zg/NPC/mTable2/02/A/SitLow
+spot = Zg/NPC/mTable3/03/A/SitLow
+spot = Zg/NPC/mTable2/01/A/SitLow
+spot = Zg/NPC/mTable3/01/A/SitLow
+spot = Zg/NPC/mTable4/01/A/SitLow
+spot = Zg/NPC/mTable4/03/A/SitLow
+spot = Zg/NPC/mTable4/02/A/SitLow
+spot = Zg/NPC/mTable4/03/A/SitLow
+spot = Zg/NPC/mTable4/04/A/SitLow
+spot = Zg/NPC/mTable4/05/A/SitLow
+spot = Zg/NPC/mTable4/06/A/SitLow
+spot = Zg/NPC/mTable4/07/A/SitLow
+spot = Zg/NPC/mTable4/08/A/SitLow
+
+
+;princess
+spot = Zg/NPC/mTable3/04/A/SitLow
+
+
+;;KU m09 yoko
+spot = Zg/NPC/mFloor2/01/A/Stand
+spot = Zg/NPC/mFloor2/01/B/Stand
+spot = Zg/NPC/mTable2/01/A/SitLow
+spot = Zs/NPC/Bartender/01/A/Stand
+spot = Zg/NPC/mTable2/01/B/SitLow
+spot = Zg/NPC/mTable2/02/A/SitLow
+spot = Zg/NPC/mTable2/02/B/SitLow
+spot = Zg/NPC/mTable2/03/A/SitLow
+spot = Zg/NPC/mTable2/03/B/SitLow
+spot = Zg/NPC/mTable2/04/A/SitLow
+spot = Zg/NPC/mTable2/04/B/SitLow
+spot = Zg/NPC/mTable2/05/A/SitLow
+
+;; KU m10 Musashi
+
+spot = Zg/NPC/mTable4/07/A/SitLow
+
+spot = Zg/NPC/mTable4/04/A/SitLow
+spot = Zg/NPC/mTable4/09/A/SitLow
+spot = Zg/NPC/mTable4/10/A/SitLow
+spot =Zg/NPC/mFloor2/01/A/Stand
+spot =Zg/NPC/mFloor2/02/A/Stand
+spot =Zg/NPC/mFloor2/03/A/Stand
+spot =Zg/NPC/mFloor2/04/A/Stand
+
+spot = Zg/NPC/mTable4/01/A/SitLow
+spot = Zg/NPC/mTable4/02/A/SitLow
+spot = Zg/NPC/mTable4/03/A/SitLow
+spot = Zg/NPC/mTable4/04/A/SitLow
+spot = Zg/NPC/mTable4/05/A/SitLow
+spot = Zg/NPC/mTable4/06/A/SitLow
+spot = Zg/NPC/mTable4/07/A/SitLow
+
+spot = Zg/NPC/mTable4/01/B/SitLow
+spot = Zg/NPC/mTable4/02/B/SitLow
+spot = Zg/NPC/mTable4/03/B/SitLow
+spot = Zg/NPC/mTable4/04/B/SitLow
+spot = Zg/NPC/mTable4/05/B/SitLow
+spot = Zg/NPC/mTable4/06/B/SitLow
+spot = Zg/NPC/mTable4/07/B/SitLow
+spot = Zg/NPC/mTable4/08/B/SitLow
+
+spot = Zg/NPC/mTable4/01/C/SitLow
+spot = Zg/NPC/mTable4/02/C/SitLow
+spot = Zg/NPC/mTable4/03/C/SitLow
+spot = Zg/NPC/mTable4/04/C/SitLow
+spot = Zg/NPC/mTable4/05/C/SitLow
+spot = Zg/NPC/mTable4/06/C/SitLow
+spot = Zg/NPC/mTable4/08/C/SitLow
+
+spot = Zg/NPC/mTable4/01/D/SitLow
+spot = Zg/NPC/mTable4/02/D/SitLow
+spot = Zg/NPC/mTable4/03/D/SitLow
+spot = Zg/NPC/mTable4/04/D/SitLow
+spot = Zg/NPC/mTable4/05/D/SitLow
+spot = Zg/NPC/mTable4/06/D/SitLow
+spot = Zg/NPC/mTable4/08/D/SitLow
+
+
+
+spot =Zg/NPC/mFloor2/01/A/Stand
+spot =Zg/NPC/mFloor2/02/A/Stand
+spot =Zg/NPC/mFloor2/03/A/Stand
+spot =Zg/NPC/mFloor2/04/A/Stand
+
+;avalon
+
+spot = Zg/NPC/mTable3/01/A/SitLow
+spot = Zg/NPC/mTable3/02/A/SitLow
+spot = Zg/NPC/mTable3/03/A/SitLow
+;;; spot = Zg/NPC/mTable3/04/A/SitLow ;;;<<correct
+spot = Zg/NPC/mTable3/05/A/SitLow
+spot = Zg/NPC/mTable3/06/A/SitLow
+spot = Zg/NPC/mTable3/07/A/SitLow
+
+
+spot = Zg/NPC/mTable4/01/A/SitLow
+spot = Zg/NPC/mTable4/01/B/SitLow
+spot = Zg/NPC/mTable4/01/C/SitLow
+spot = Zg/NPC/mTable4/01/D/SitLow
