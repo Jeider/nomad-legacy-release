@@ -1,0 +1,49 @@
+; Permanent holes supply both the radar map and the honeycomb.
+; distance follows anomaly quality. mine_distance follows nebula quality
+; and the asteroid detail slider. Both are in metres, low / medium / high.
+; Nebula quality, low / medium / high. Keep the profile's step limit along
+; passages. Pair distant intervals down to mine_steps towards the mines.
+; passage_distribution concentrates the samples near the camera. At 64
+; steps the original 1.52 gave a steadier transition than a steeper curve.
+; Omit mine_steps to keep the ordinary nebula sampling in this field.
+[PassageBoundary]
+system = asf_hq
+field = Zone_m13_asf_hq_mines01
+mine_steps = 24, 50, 92
+passage_distribution = 2.2, 1.52, 2.4
+enabled = true
+cell_size = 38
+distance = 420, 565, 720
+radar = true
+mine_distance = 1250, 1450, 1600
+
+[PassageBoundary]
+system = m8_asf_hq
+field = Zone_m8_asf_hq_mines01
+mine_steps = 24, 50, 92
+passage_distribution = 2.2, 1.52, 2.4
+enabled = true
+cell_size = 38
+distance = 420, 565, 720
+radar = true
+mine_distance = 1250, 1450, 1600
+
+[PassageBoundary]
+system = asf_prom
+field = Zone_m13_asf_prom_mines01
+mine_steps = 24, 50, 92
+passage_distribution = 2.2, 1.52, 2.4
+enabled = true
+cell_size = 38
+distance = 420, 565, 720
+radar = true
+mine_distance = 1250, 1450, 1600
+
+; Xen uses only the ASF mine fade. No passage grid, radar overlay or sampling changes.
+[PassageBoundary]
+system = xen
+field = Zone_xenos_MAIN_mines
+enabled = true
+distance = 0, 0, 0
+radar = false
+mine_distance = 1250, 1450, 1600

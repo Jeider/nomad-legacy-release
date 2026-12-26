@@ -1,0 +1,72 @@
+// Static passage coordinates in metres. Tunnels and spherical pockets, depth-tested,
+// no depth writes. Additive RGB, no refraction or scene textures.
+float4 Projection[4] : register(c0);
+float4 Remap : register(c4);
+float4 Depth : register(c5);
+
+struct Boundary
+{
+    float4 Position : POSITION;
+    float3 View : TEXCOORD0;
+    float4 Local : TEXCOORD1; // along, height, normalised height, camera distance to plane
+    float2 Ends : TEXCOORD2;
+    float4 Bounds : TEXCOORD3;
+};
+
+Boundary VSMain(float3 position : POSITION, float2 metres : TEXCOORD0,
+                float2 side : TEXCOORD1, float2 ends : TEXCOORD2)
+{
+    Boundary o;
+    float4 p = float4(position,1);
+    o.Position = float4(dot(p,Projection[0]),dot(p,Projection[1]),
+                        dot(p,Projection[2]),dot(p,Projection[3]));
+    o.Bounds = o.Position.w * 1.00001 + float4(o.Position.xy,-o.Position.xy);
+    o.Position.xy = o.Position.xy * Remap.xy + o.Position.w * Remap.zw;
+    o.Position.z = o.Position.z * Depth.y + o.Position.w * Depth.x;
+    o.View = position;
+    o.Local = float4(metres,side);
+    o.Ends = ends;
+    return o;
+}
+
+float4 Range : register(c0); // seconds, inverse cell pitch, fade start, fade end
+
+float4 Safety(Boundary i, bool pulse, bool nodes)
+{
+    clip(i.Bounds);
+    float2 uv = i.Local.xy * Range.y;
+    float2 spacing = float2(1,1.7320508);
+    float2 a = uv - spacing*floor(uv/spacing + 0.5);
+    float2 b = uv - spacing*(floor(uv/spacing) + 0.5);
+    float2 h = dot(a,a)<dot(b,b) ? a : b;
+    float2 q = abs(h);
+    float edge = 0.5 - max(q.x,dot(q,float2(0.5,0.8660254)));
+    // Differentiate the continuous metre coordinates, never the cell ID.
+    float pixel = max(0.002,length(fwidth(uv))*0.56);
+    float stroke = saturate(1.0-edge/pixel) * min(1.0,0.014/pixel);
+    float extent = 1-smoothstep(Range.z,Range.w,length(i.View));
+    float cap = 1-0.42*smoothstep(0.81,1.0,abs(i.Local.z));
+    float junction = smoothstep(0,32,min(i.Ends.x,i.Ends.y));
+    float proximity = 1-smoothstep(18,134,i.Local.w);
+    float mask = 0.66;
+    if (pulse)
+    {
+        float2 c = uv-h;
+        float patch = sin(dot(c,float2(0.82,1.2))-Range.x*0.36)
+                    + cos(dot(c,float2(1.73,-1.34)));
+        mask = 0.21+0.79*smoothstep(-1.1,1.2,patch);
+    }
+    float light = stroke*lerp(0.56,0.72,proximity);
+    if (nodes)
+    {
+        float corner = 1-smoothstep(0.0,0.036+pixel,0.57735-length(h));
+        light += (corner*0.24 + 0.055*exp2(-edge*29))*min(1.0,0.035/pixel);
+    }
+    // Fade while crossing the plane so one magnified edge cannot fill the screen.
+    float strength = mask*extent*cap*junction*smoothstep(1,9,i.Local.w);
+    return float4(float3(0.26,0.96,0.86)*light*strength,0);
+}
+
+float4 PSLow(Boundary i):COLOR0    { return Safety(i,false,false); }
+float4 PSMedium(Boundary i):COLOR0 { return Safety(i,true,false); }
+float4 PSHigh(Boundary i):COLOR0   { return Safety(i,true,true); }
