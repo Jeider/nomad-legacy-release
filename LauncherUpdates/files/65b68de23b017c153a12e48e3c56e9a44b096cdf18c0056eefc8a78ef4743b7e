@@ -1,0 +1,96 @@
+// M13. The hollow toroid flares into both Dyson collectors at |Y| = 212.58.
+// The two native UV islands meet at the waist. Work in model space so the
+// same current runs the full distance, including the seam and the returns.
+row_major float4x4 WorldView : register(c0);
+row_major float4x4 Projection : register(c4);
+row_major float4x4 NormalView : register(c8);
+row_major float4x4 TextureMatrix : register(c12);
+float4 VertexOptions : register(c16);
+
+struct Input { float4 p:POSITION; float3 n:NORMAL; float2 uv:TEXCOORD0; float4 colour:COLOR0; };
+struct Output {
+    float4 p:POSITION;
+    float3 view:TEXCOORD0;
+    float3 local:TEXCOORD1;
+    float3 normal:TEXCOORD2;
+    float2 clockAlpha:TEXCOORD3;
+};
+
+Output VSMain(Input i)
+{
+    Output o;
+    float4 p=mul(float4(i.p.xyz,1),WorldView);
+    o.p=mul(p,Projection);
+    o.view=p.xyz;
+    o.normal=mul(float4(i.n,0),NormalView).xyz;
+    o.local=i.p.xyz;
+    // MaterialAnim advances 0.4 UV units/sec, wrapping at 8.
+    o.clockAlpha=float2(TextureMatrix[2].x*0.125,VertexOptions.y>0.5 ? i.colour.a : 1);
+    return o;
+}
+
+sampler2D Toroid : register(s0);
+float4 Effect : register(c0);
+float4 FogColour : register(c1);
+float4 Fog : register(c2);
+float4 Options : register(c3);
+static const float tau=6.2831853;
+
+float turbulence(float2 uv,float bias)
+{
+    return tex2Dbias(Toroid,float4(uv,0,bias)).r-0.39;
+}
+
+// Integrate a narrow white filament and its wider incandescent sheath.
+float2 current(float phase)
+{
+    float d=abs(frac(phase+0.5)-0.5);
+    // Remove the integer angular jump across atan2's branch cut.
+    float2 delta=float2(ddx(phase),ddy(phase));
+    delta=abs(delta)>1.0 ? delta-round(delta) : delta;
+    float pixel=max(abs(delta.x)+abs(delta.y),0.002);
+    float filament=saturate(0.026/pixel)*(1-smoothstep(0.004,0.026+pixel,d));
+    return float2(exp2(-d*10),filament);
+}
+
+float4 PSMain(Output i):COLOR0
+{
+    float t=i.clockAlpha.x;
+    float h=i.local.y/212.576;
+    float2 axis=normalize(i.local.xz);
+    float u=atan2(axis.y,axis.x)/tau;
+    float face=saturate(abs(dot(normalize(i.normal),normalize(i.view))));
+    // Use two continuous projections for the turbulence. Integer frequencies
+    // wrap around the vessel and return to the same phase at 20 seconds.
+    float wave=sin(tau*(u*2-h*0.43+t*2));
+    float bend=0.075*wave+0.029*sin(tau*(h*2.7+u*3-t*5));
+    float cloud=turbulence(float2(axis.x*0.68+bend,h*0.64-3*t),3);
+    float fine=turbulence(float2(axis.y*1.6+0.055*cloud,h*0.9-5*t),1.25);
+    float swirl=0.18*cloud+0.075*fine;
+    float flux=0.5+0.5*cos(tau*(h*1.56-t*9+bend+swirl));
+    float pulse=flux*flux*flux;
+    float body=saturate(0.48+0.78*cloud+0.5*fine+0.14*wave);
+
+    // Inner currents appear behind the outer cables on oblique views.
+    float depth=1-face;
+    float arc=0.075*sin(tau*(h*0.74-t*2+u));
+    float2 outer=current(u*9-h*0.64+arc+1.15*bend+swirl);
+    float2 inner=current(u*5+h*0.31+depth*0.60-bend+0.13*cloud+t);
+    float2 hair=current(u*23-h*1.37+3*arc+2.7*bend+2*swirl);
+    float gather=smoothstep(0.69,0.94,abs(h));
+    float heat=0.29+0.62*body+0.49*pulse+0.16*gather;
+    float3 colour=lerp(float3(0.018,0.11,0.105),float3(0.43,0.25,0.019),body);
+    colour+=float3(1,0.62,0.12)*face*face*(0.14+0.57*body+0.27*pulse);
+    colour+=float3(1,0.68,0.16)*heat*(0.72*outer.x+0.55*inner.x+0.16*hair.x);
+    colour+=float3(1.05,0.95,0.67)*heat*(outer.y+0.68*inner.y+0.44*hair.y);
+    colour+=float3(0.4,0.9,0.67)*depth*depth*(0.20+0.78*body+0.32*pulse);
+    colour+=float3(1,0.84,0.42)*gather*(0.11+0.31*pulse);
+    colour*=0.68+0.48*Effect.y;
+
+    float distance=Options.x>0.5 ? length(i.view) : abs(i.view.z);
+    float visibility=1;
+    if(Fog.w>2.5) visibility=saturate((Fog.y-distance)/max(Fog.y-Fog.x,0.001));
+    else if(Fog.w>1.5) visibility=exp(-pow(distance*Fog.z,2));
+    else if(Fog.w>0.5) visibility=exp(-distance*Fog.z);
+    return float4(lerp(FogColour.rgb,colour,visibility),Effect.w*saturate(i.clockAlpha.y));
+}

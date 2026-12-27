@@ -1,0 +1,190 @@
+// M13. The ship is already inside. Rays, lights and hull bounds share Thorn space.
+float4 Rect     : register(c0);
+float4 Eye      : register(c1); // xyz position, w scene seconds
+float4 Right    : register(c2); // half view width, w number of radial samples
+float4 Down     : register(c3); // half view height, w 1/target width
+float4 Forward  : register(c4); // unit view direction, w 1/target height
+float4 Depth    : register(c5);
+float4 TintA    : register(c6);
+float4 TintB    : register(c7);
+float4 KeyA     : register(c8); // directions to the two moving walls, w radiance
+float4 KeyB     : register(c9);
+float4 Hull     : register(c10);
+float4 Phase    : register(c11); // crystal, sea, last, longitudinal drift
+float4 Axis     : register(c12); // rotation, light phase, fringe phase
+float4 Fold     : register(c13); // mirror positions and ellipse scale
+sampler3D Noise : register(s0);
+sampler2D ZBuffer : register(s1);
+
+struct Vertex { float3 Position : POSITION0; float4 Color : COLOR0; float2 UV : TEXCOORD0; };
+struct Pixel { float4 Position : POSITION0; float3 Ray : TEXCOORD0; float2 UV : TEXCOORD1; };
+
+Pixel VSMain(Vertex In)
+{
+    Pixel Out;
+    float2 xy = In.Position.xy * Rect.xy + Rect.zw;
+    Out.Position = float4(xy,0,1);
+    Out.Ray = Forward.xyz + In.Position.x * Right.xyz - In.Position.y * Down.xyz;
+    Out.UV = xy*float2(.5,-.5)+.5+.5*float2(Down.w,Forward.w);
+    return Out;
+}
+
+float2 turn(float2 p)
+{
+    return float2(dot(p,Axis.xy), dot(p,float2(-Axis.y, Axis.x)));
+}
+
+float4 field(float3 p)
+{
+    return tex3Dlod(Noise,float4(p,0));
+}
+
+float glow(float v)
+{
+    return exp2(-v*v);
+}
+
+// A pocket of folded space tilted below the ship's -Z axis. A translation of
+// the camera changes the near walls much more than the far end of the tunnel.
+float3 tunnel(float3 v)
+{
+    return float3(v.x, .96*v.y-.28*v.z, -.28*v.y-.96*v.z);
+}
+
+float4 PSMain(Pixel In) : COLOR0
+{
+    float3 eye = tunnel(Eye.xyz)/64;
+    float3 ray = tunnel(normalize(In.Ray));
+    float fold = Phase.x, melt = Phase.y, end = Phase.z, drift = Phase.w;
+    float2 transverse = turn(ray.xy);
+    float2 origin = turn(eye.xy);
+    // Opposed mirrors close over the view. Each fold is continuous at the crease.
+    // Rays across a crease progressively share a new vanishing point.
+    transverse = Fold.xy - abs(transverse-Fold.xy);
+    transverse = abs(transverse+Fold.xy)-Fold.xy;
+    float2 o = origin*Fold.zw;
+    float2 d = transverse*Fold.zw;
+    float a = max(dot(d,d),.0001);
+    float b = dot(o,d);
+    float c = dot(o,o);
+    float3 sum = 0;
+    float transmission = 1;
+    float stepSize = 1/Right.w;
+    float3 A = TintA.rgb*KeyA.w;
+    float3 B = TintB.rgb*KeyB.w;
+    float pixel = length(Down.xyz)*Forward.w*2/Rect.y;
+    [loop] for (int i=0; i<(int)Right.w; ++i)
+    {
+        float layer = (i+.5)*stepSize;
+        float radius = .84+.36*layer;
+        float distance = (sqrt(max(.00001,b*b + a*(radius*radius-c))) - b)/a;
+        float2 wall = (o+d*distance)/radius;
+        float z = eye.z + distance*ray.z;
+        float farFade = 1-smoothstep(5,14,distance);
+        float fine = 1-smoothstep(.012,.065,pixel*distance*distance);
+        // Parallel time slices start to mirror and multiply, then dissolve
+        // into iridescent contours. Use integer harmonics across the polar seam.
+        float angle = atan2(wall.y,wall.x+.00001);
+        // Compress the most distant turns so their rings do not sparkle in motion.
+        z = z/(1+.075*abs(z));
+        float s = z + drift;
+        float2 sea = float2(origin.x+transverse.x*distance, z)*.39;
+        float2 horizon = lerp(wall*.61,sea,melt);
+        float4 cloud = field(float3(horizon,.117*s+.16*layer));
+        float bend = .27*sin(s*.87+angle*2)+.9*(cloud.g-.5);
+        float phi = angle + .26*layer + bend*(.18+1.3*melt) + .21*fold*z;
+        float2 slit = float2(sin(phi),cos(phi));
+        float2 crystal = float2(cos(6*phi),sin(3*phi+.45*s));
+        float2 uv = lerp(slit,crystal*.57,fold);
+        uv = lerp(uv,sea+.44*cloud.gb,melt);
+        float4 ink = field(float3(uv*1.12, s*.24+layer*.33));
+        float4 grain = field(float3(uv*float2(5.5,1.2)+melt*ink.gb*1.7, s*.31+ink.r*.47));
+        float side = .5+.5*cos(angle+Axis.z);
+        float mixRGB = smoothstep(.18,.84,side+.46*(ink.b-.5)+.33*fold*crystal.x);
+        float3 tint = lerp(B,A,lerp(mixRGB,saturate(.5+wall.y),melt));
+        float v = uv.x + .21*(ink.g-.5) + melt*(ink.r+cloud.r-1);
+        float slitWave = abs(sin(13*v + 3.4*ink.b + .71*s));
+        float iris = abs(sin(3.14*s + 3*uv.x + 2.5*ink.r));
+        float river = abs(ink.r+.42*grain.r-.72);
+        float lines = glow(9*slitWave) + .48*glow(7*iris)*fold;
+        float veins = glow(38*river);
+        float body = saturate(1.73*ink.r + 1.15*cloud.b + .86*grain.r - 1.38);
+        float filaments = lerp(lines,veins*1.45,melt)*fine;
+        float beam = glow(4.5*sin(3*phi+1.42*ink.g+.36*s)) * (1-melt);
+        float light = .055 + .89*body*body + 1.85*beam + 2.45*filaments;
+        float3 spectrum = .5+.5*cos(float3(0,2.1,4.2) + v*12 + 7*ink.r + .41*s);
+        float3 dye = lerp(tint, spectrum*spectrum, (.08+.54*melt+.25*fold)*(1-end));
+        float density = (.065 + body*.77 + .71*filaments + .6*beam)*farFade;
+        float opacity = 1-exp2(-density*stepSize*2.35);
+        sum += transmission*opacity*(dye*light + (.09+.91*tint)*filaments*1.65);
+        transmission *= 1-opacity;
+    }
+
+    // Thin spectral caustics over the integral. The slit splits into multiple
+    // reflections and closes again without a cut or a full-frame flash.
+    float nearD = (sqrt(max(.00001,b*b+a*(1-c)))-b)/a;
+    float2 hit = o+d*nearD;
+    float2 twice = float2(hit.x*hit.x-hit.y*hit.y,2*hit.x*hit.y);
+    float z = nearD*ray.z + eye.z;
+    float4 warp = field(float3(hit*.84,(z+drift)*.17));
+    float bend = Axis.w + 1.75*fold*twice.x*twice.y + warp.g*.45;
+    float gate = dot(twice,float2(sin(bend),cos(bend)));
+    float k = gate + .13*sin(3.2*z+drift) + .06*warp.r;
+    float width = .009+pixel*(2+nearD*nearD);
+    float caustic = glow(k/width)*.011/width + .22*glow(k*16);
+    float colour = .5+.5*dot(hit,turn(KeyA.xy));
+    float3 seam = lerp(B,A,colour);
+    sum += (.23+seam)*caustic*2.9*(1-smoothstep(4,12,nearD))*(1-melt);
+    float equator = transverse.y*(1-.5*origin.y);
+    // Narrow curtains of light stretch across the new horizon. The same
+    // discontinuity in depth flares in each mirror as the axes pull apart.
+    float4 arc = field(float3(transverse.x*1.35,abs(equator)*.15,.18*drift));
+    float rays = glow(23*(arc.r-.46));
+    float haze = glow(equator*11);
+    sum += melt*((.72+rays)*glow(equator*136) + (.24+seam)*haze*(.59+1.4*rays));
+    float radius = dot(abs(transverse),float2(.7,1));
+    float ring = glow(145*(radius-.054-.036*warp.b));
+    float burst = glow(transverse.y*152)*glow(transverse.x*7);
+    sum += TintA.w*((A+B+.35)*(3*burst+1.7*glow(radius*27))+3*seam*ring*warp.r);
+    float3 fog = lerp(TintB.rgb,TintA.rgb,warp.b)*(.035+.22*warp.r);
+    sum += transmission*fog;
+    sum *= TintB.w;
+    return float4(1-exp2(-max(sum,0)*1.46),1);
+}
+
+float linearZ(float2 uv)
+{
+    float v = tex2Dlod(ZBuffer,float4(uv,0,0)).r;
+    float f = saturate((v-Depth.z)/max(Depth.w-Depth.z,.000001));
+    return Depth.x*Depth.y / max(Depth.y-f*(Depth.y-Depth.x),.00001);
+}
+
+// Only the lit player hull in this shot. Use the closer depth neighbour on
+// each side of a crease to avoid pulling sky normals onto thin wings.
+float4 PSHull(Pixel In) : COLOR0
+{
+    float z = linearZ(In.UV);
+    float3 pos = Eye.xyz + z*In.Ray - Hull.xyz;
+    clip(Hull.w*Hull.w-dot(pos,pos));
+    float2 dx = float2(Down.w,0);
+    float2 dy = float2(0,Forward.w);
+    float l = linearZ(In.UV-dx), r = linearZ(In.UV+dx);
+    float u = linearZ(In.UV-dy), v = linearZ(In.UV+dy);
+    float zx = abs(r-z)<abs(l-z) ? r-z : z-l;
+    float zy = abs(v-z)<abs(u-z) ? v-z : z-u;
+    clip(z*.05-max(abs(zx),abs(zy)));
+    float3 tx = z*Right.xyz*(2*Down.w/Rect.x)+In.Ray*zx;
+    float3 ty = z*Down.xyz*(2*Forward.w/Rect.y)+In.Ray*zy;
+    float3 N = normalize(cross(ty,tx));
+    float3 V = normalize(In.Ray);
+    float3 R = reflect(V,N);
+    float edge = 1-saturate(abs(dot(N,V)));
+    float3 p = pos/max(Hull.w,.01);
+    float t = Eye.w;
+    float4 ice = field(float3(R.xy*.82 + p.xy*.18, R.z*.53 + t*.25));
+    float shine = sin(3.3*R.z + 1.62*p.z + 2.1*t + .64*ice.g);
+    float band = glow(5.2*shine);
+    float3 colour = TintA.rgb*KeyA.w*pow(saturate(.5+.5*dot(R,KeyA.xyz)),4)
+                  + TintB.rgb*KeyB.w*pow(saturate(.5+.5*dot(R,KeyB.xyz)),4);
+    return float4(colour*(.08 + edge*edge*.46 + .25*band)*(.45+ice.a),0);
+}
