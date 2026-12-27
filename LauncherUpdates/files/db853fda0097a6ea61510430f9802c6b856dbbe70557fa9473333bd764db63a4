@@ -1,0 +1,104 @@
+#include "effect_surface.hlsli"
+
+// Two curved layers follow the local axes of the solar. A current narrows
+// into a hot strand where the displaced field changes sign.
+float3 Current(float3 P, float Radius, float Time, float Width)
+{
+    P.xz = Swirl(P.xz, Flow.y * Time + Flow.z * Radius);
+    P.y -= Flow.x * Time;
+    float3 Q = P / Noise.x;
+    float T = Time * Flow.w;
+    float4 Eddy = tex3Dlod(NoiseMap, float4(Q * Turbulence.x + float3(T,0,0), 0));
+    Q += (Eddy.gbr - 0.5) * Turbulence.y;
+    float4 Fold = tex3Dlod(NoiseMap, float4(Q + float3(0,0,T), 0));
+    Q += (Fold.brg - 0.5) * Noise.z;
+    float4 Fine = tex3Dlod(NoiseMap, float4(Q * Noise.y - float3(0,T,0), 0));
+    float4 Spark = tex3Dlod(NoiseMap, float4(Q.zxy * Noise.y * 2.7 + float3(T,0,0), 0));
+    float4 Field = tex3Dlod(NoiseMap, float4(Q + (Fine.gbr-0.5)*0.024, 0));
+    float D = Field.g - 0.5 + (Fine.b - 0.5 + (Spark.g-0.5) * 0.16) * Noise.w;
+    float Line = exp2(-abs(D) * Turbulence.z / Width) / Width;
+    float Heat = smoothstep(Density.x,Density.y,Field.b + (Fine.r-0.5)*Noise.w);
+    float Mass = smoothstep(Density.x,Density.y,Field.r + (Fine.g-0.5)*Noise.w);
+    float Stream = exp2(-abs(D)*12) * (0.13 + Mass);
+    float Branch = exp2(-abs(D + (Fine.r - 0.5)*0.53) * 94 / Width) / Width;
+    float Hot = Line * (0.20 + Heat) + Branch * Mass * (0.34 + Spark.b);
+    float Wisps = exp2(-abs(Fine.g - 0.5 + (Spark.b-0.5)*0.34) * 47 / Width) / Width;
+    float Embers = smoothstep(0.75, 0.91, Spark.r) * smoothstep(0.58, 0.76, Spark.g);
+    Hot += (Wisps * 0.40 + Embers * 1.65) * (Stream + Mass * Heat);
+    return float3(Mass * (0.47 + Fine.r), Stream, Hot * Turbulence.w);
+}
+
+float4 PSMain(Surface In) : COLOR0
+{
+    // Keep a pass directly through the source from filling the entire view.
+    float Distance = length(EyeTime.xyz);
+    float Scale = max(1, Edge.w / max(Distance, 0.001));
+    float U = length(In.UV) * Scale;
+    clip(In.Bounds);
+    clip(1 - U);
+    // This root billboard has no exclusion wall. The CPU already applied
+    // the M13 cloud column, so fade the whole source at the same distance.
+    float Span = rcp(Visibility.z);
+    float End = min(Visibility.y + Span, Visibility.w);
+    float Weight = Visibility.x * (1 - smoothstep(max(0,End-Span), End, Distance));
+    Weight *= smoothstep(NearFade.x, NearFade.y, Distance) * (1 - smoothstep(0.65, 1, U));
+    float Phase = NearFade.w;
+    float Pull = smoothstep(0.05, 0.73, Phase);
+    float3 World = In.P * Scale;
+    float3 P = World / (1 - 0.93 * Pull);
+    float R = length(P);
+    float X = R / Edge.x;
+    float T = EyeTime.w + Pull * 1.6;
+    float Halo = exp2(-R / Edge.z);
+    float3 Red = Color.rgb * Color.a;
+    float3 Amber = Glow.rgb * Glow.a;
+    float3 Hot = Accent.rgb * Accent.a;
+
+    // At range the strands are smaller than a pixel. Preserve their combined
+    // light and a compact white centre without sampling the noise volume.
+    float Body = exp2(-X*X * 2.65);
+    float Spot = exp2(-X*X * 13);
+    float3 Light = Red * (Body * 0.70 + Halo * 0.31) + Amber * Spot + Hot * Spot * Spot;
+    // The engine can also submit a far attachment after a near one.
+    // Keep distant sparks additive so they cannot cut into another core.
+    float Opacity = 0;
+    // SM3 gradients must be evaluated before the distance branch.
+    float Width = 1 + length(fwidth(P)) * Turbulence.z / Noise.x;
+    [branch] if (NearFade.z < 1)
+    {
+        float3 ToEye = normalize(EyeTime.xyz);
+        float3 Offset = ToEye * Edge.x * (0.56 / (1 + X*X));
+        float3 A = Current(P + Offset, R, T, Width);
+        float3 B = Current(P - Offset, R, T, Width);
+        float Shell = 1 - smoothstep(0.49, 1.10, X + 0.38*(0.5-A.x));
+        float Veil = 1 - smoothstep(0.42, 1.60, X);
+        float Core = exp2(-R / Edge.y * (1.94 - A.y * 0.52 - B.x * 0.53));
+        float Plasma = (Density.z + A.x * 0.37 + B.x * 0.17) * Shell;
+        float GlowLine = (A.y + B.y * 0.65) * Veil;
+        float Filament = (A.z + B.z * 0.65) * Veil;
+        float3 Near = Red * (Plasma + GlowLine * 0.73 + Halo * 0.35);
+        Near += Amber * (GlowLine * 0.24 + Filament * 0.86 + Core * 1.95);
+        Near += Hot * (Filament * Filament * 0.92 + Core * (2.42 + A.y + B.y));
+        Light = lerp(Near, Light, NearFade.z);
+        Opacity = saturate(Shell * 1.1 + GlowLine) * (1 - NearFade.z);
+    }
+    [branch] if (Phase > 0)
+    {
+        // The last detached arcs fall in behind the core. Their leading
+        // edge brightens as the two currents meet, then decays to a pinprick.
+        float Radius = length(World) / Edge.x;
+        float3 Direction = World / max(0.5, length(World));
+        Direction.xz = Swirl(Direction.xz, Pull * 2.8 + Radius * 1.7);
+        float4 Eddy = tex3Dlod(NoiseMap, float4(Direction * 0.46 + T * 0.027, 0));
+        float Front = 1 - smoothstep(0.09, 0.79, Phase);
+        float Arc = Radius - Front * (1.36 + 0.35 * (Eddy.g - 0.5));
+        float Inrush = exp2(-abs(Arc) * 57) + 0.39 * exp2(-abs(Arc) * 10);
+        float Tail = exp2(-abs(Eddy.b-0.5) * 47 - abs(Arc-0.1)*4.6);
+        float Charge = smoothstep(0, 0.18, Phase) * (1 - smoothstep(0.56, 0.80, Phase));
+        float Flash = exp2(-abs(Phase-0.74) * 17);
+        Light += (Amber + Hot * Eddy.g) * (Inrush * Eddy.r + Tail) * Charge;
+        Light += (Hot * 3.1 + Red) * Flash * exp2(-Radius * 6.8);
+        Weight *= 1 - smoothstep(0.78, 1, Phase);
+    }
+    return float4(Light, Opacity * Density.w) * Weight;
+}

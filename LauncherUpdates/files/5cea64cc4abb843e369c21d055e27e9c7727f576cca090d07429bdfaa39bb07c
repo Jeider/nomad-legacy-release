@@ -1,0 +1,191 @@
+// The generator's VisEffect selects the colour keys and surface pattern.
+// All contacts are in root space. One opaque-scene copy serves every visible field.
+float4 ModelView[3] : register(c0);
+float4 Projection[4] : register(c3);
+float4 Remap : register(c7);
+float4 Depth : register(c8);           // minimum, range, inverse size factor
+float4 Dent[4] : register(c9);
+
+struct Surface
+{
+    float4 Position : POSITION;
+    float3 Rest : TEXCOORD0;
+    float3 N : TEXCOORD1;
+    float4 Bounds : TEXCOORD2;
+};
+
+Surface VSMain(float3 P : POSITION, float3 Normal : NORMAL)
+{
+    float Push = 0;
+    [unroll] for (int i=0; i<4; ++i)
+    {
+        float3 D = (P-Dent[i].xyz)*Depth.z;
+        Push += Dent[i].w*exp2(-dot(D,D)*.13);
+    }
+    float4 Q = float4(P-Normal*(min(.23,Push)/Depth.z),1);
+    float4 V = float4(dot(ModelView[0],Q),dot(ModelView[1],Q),dot(ModelView[2],Q),1);
+    float4 H = float4(dot(V,Projection[0]),dot(V,Projection[1]),dot(V,Projection[2]),dot(V,Projection[3]));
+    Surface Out;
+    Out.Bounds = H.w+float4(H.xy,-H.xy);
+    H.xy = H.xy*Remap.xy + H.w*Remap.zw;
+    H.z = H.z*Depth.y + H.w*Depth.x;
+    Out.Position = H;
+    Out.Rest = P;
+    Out.N = Normal;
+    return Out;
+}
+
+sampler3D Noise : register(s0);
+sampler2D Scene : register(s1);
+float4 Eye : register(c0);
+float4 Centre : register(c1);         // xyz centre, w inverse size factor
+float4 Right : register(c2);          // camera axes and inverse scene dimensions
+float4 Up : register(c3);
+float4 Impact[4] : register(c4);      // xyz contact, w age
+float4 Strength : register(c8);
+float4 State : register(c9);          // unused, recovery, refraction scale, opacity
+float4 ViewRect : register(c10);
+float4 Tint : register(c11);          // xyz field colour, w outside / inside
+float4 Flash : register(c12);         // xyz hot colour, w pattern
+float4 Burst : register(c13);
+
+float2 Screen(float3 V)
+{
+    return float2(dot(Right.xyz,V),-dot(Up.xyz,V));
+}
+
+// Nearest cell of the two staggered grids. The second component is constant
+// across a cell so adjacent faces can catch the wave at different intensities.
+float2 Hex(float2 Q, float Width)
+{
+    float2 Grid=float2(1,1.73205);
+    float2 A=(frac(Q/Grid)-.5)*Grid;
+    float2 B=(frac(Q/Grid+.5)-.5)*Grid;
+    float2 H=dot(A,A)<dot(B,B) ? A : B;
+    float Edge=.5-max(abs(H.x),dot(abs(H),float2(.5,.866025)));
+    float Face=frac(dot(Q-H,float2(.38197,.213)));
+    return float2(exp2(-abs(Edge)/Width),Face);
+}
+
+float4 PSMain(Surface In, float2 Pixel : VPOS) : COLOR0
+{
+    clip(In.Bounds);
+    float3 P=In.Rest;
+    float3 N=normalize(In.N);
+    float Facing=dot(N,normalize(Eye.xyz-P))*Tint.w;
+    clip(Facing-.015);
+    float Rim=(1-Facing)*(1-Facing);
+    float3 Local=(P-Centre.xyz)*Centre.w;
+    float3 Drift=float3(.021,-.035,.014)*Eye.w;
+    float3 Curl=tex3D(Noise,Local*.062+Drift).rgb-.5;
+    float4 Fold=tex3D(Noise,Local*.151-Curl*.29-Drift)-.5;
+    float4 Thin=tex3D(Noise,Local*.37+Fold.xyz*.47+Drift)-.5;
+    float Field=Curl.x+.58*Fold.y+.22*Thin.z;
+    float Grain=Fold.w+.44*Thin.w;
+    float Pattern=Flash.w;
+    float Variation=(Pattern>.5 && Pattern<1.5) ? .21 : .76;
+
+    // Share only the impact timing and refraction. Front tracks the crest,
+    // Wake follows behind it, and Spread stays around the contact.
+    // Each lane represents one hit. Keep the four independent clocks, even
+    // when several hits land on the same spot in a single frame.
+    float3 D0=(P-Impact[0].xyz)*Centre.w;
+    float3 D1=(P-Impact[1].xyz)*Centre.w;
+    float3 D2=(P-Impact[2].xyz)*Centre.w;
+    float3 D3=(P-Impact[3].xyz)*Centre.w;
+    float4 R2=float4(dot(D0,D0),dot(D1,D1),dot(D2,D2),dot(D3,D3));
+    float4 Age=float4(Impact[0].w,Impact[1].w,Impact[2].w,Impact[3].w);
+    float4 x=sqrt(R2)-Age*(19-7*Age)+saturate(Age*7)*Variation*Field;
+    float4 Hot=Strength*exp2(-R2*(1.9-Age)-Age*13);
+    float4 Band=Strength*exp2(-x*x*1.4);
+    float Contact=dot(Hot,1);
+    float Spread=dot(Strength,exp2(-R2/(1.25+Age*26)-Age*3.1));
+    float Glow=dot(Strength,exp2(-R2*.032-Age*3.2));
+    float Front=dot(Strength,exp2(-abs(x)*8));
+    float Wake=dot(Band,1);
+    float Trail=dot(Strength,exp2(-abs(x+1.24)*7));
+    float4 Force=rsqrt(R2+.11)*(x*Band*34+Hot*24);
+    float3 Push=D0*Force.x+D1*Force.y+D2*Force.z+D3*Force.w;
+
+    // Only the recharge travels along the whole ship. Offline particles
+    // are played separately by the shield generator.
+    float F=State.y;
+    float Sweep=Local.z+Field*1.14-lerp(11.8,-11.8,F);
+    float Recover=smoothstep(0,.09,F)*(1-smoothstep(.91,1,F));
+    float Crest=exp2(-abs(Sweep)*1.05)*Recover;
+    float Residue=saturate(Sweep*2)*exp2(-abs(Sweep)*.27)*Recover;
+    float Light=Wake+.92*Spread+.70*Crest+.28*Residue;
+    float Body=Glow+.58*Residue;
+    float Edge=Rim*(Light+.38*Body);
+    float2 Bend=Screen(Push)+Screen(N)*(Edge*6+Wake*6+Contact*12+Crest*8);
+    float PixelSize=length(fwidth(Local));
+    float3 Emission;
+
+    [branch] if (Pattern<.5) // Rheinland - smokecard
+    {
+        // Turbulent banks roll past the impact. Only freshly lit smoke
+        // turns yellow, leaving a broken green plume as the wave widens.
+        float Vapour=Field+.34*Grain+.28*Fold.z;
+        float Density=smoothstep(-.20,.31,Vapour)*saturate(.75+Fold.x+.72*Grain);
+        float Curls=exp2(-abs(Vapour-.055)*8);
+        float Cloud=(Light*.72+Body*.54)*(.055+.89*Density+.61*Curls);
+        float Sunlit=(Spread*.44+Wake*.15+Crest*.15)*(.15+.80*Density+.32*Curls);
+        Emission=Tint.rgb*(Cloud+.52*Edge)+Flash.rgb*Sunlit;
+        Bend+=Fold.xy*Cloud*15;
+    }
+    else if (Pattern<1.5) // Liberty - kioncanring
+    {
+        float Ring=Front+1.08*Crest*Crest;
+        float Echo=Trail+.66*Recover*exp2(-abs(Sweep-1.6)*4);
+        Emission=Tint.rgb*(Light*.41+Body*.17+Edge+.86*Echo);
+        Emission+=Flash.rgb*(Ring*.94+Echo*.34)+Burst.rgb*Residue*.27;
+    }
+    else if (Pattern<2.5) // Kusari - lightningaxm
+    {
+        float Channel=Fold.x-.40*Curl.z+.23*Thin.y+.15*Grain;
+        float Sharpness=1/(1+PixelSize*2.7);
+        float Arc=exp2(-abs(Channel)*54*Sharpness);
+        float Fork=exp2(-abs(Channel+.54*Thin.z+.12*Thin.w)*75*Sharpness);
+        float Spark=saturate(.64+1.9*Curl.y+Fold.y+.32*sin(Eye.w*34+Fold.z*9));
+        float Charge=(Light+Body*.55)*(.28+Spark);
+        float Bolt=Charge*(Arc+.68*Fork)*Sharpness;
+        Emission=Tint.rgb*(.12*Light+.33*Edge+Charge*exp2(-abs(Channel)*9));
+        Emission+=Flash.rgb*(Bolt*2.7+.23*Front)+Burst.rgb*(Bolt*Bolt);
+        Bend+=Thin.xy*Bolt*13;
+    }
+    else if (Pattern<3.5) // Bretonia and civilian generators - planetflare
+    {
+        float Halo=Body*.28+Light*.46+Edge*.95;
+        float Glint=Spread*Spread+.42*Front+.55*Crest*Crest;
+        Emission=Tint.rgb*Halo+Flash.rgb*Glint+Burst.rgb*(.35*Wake+.27*Residue);
+    }
+    else // Corsairs and pirates - hexagon2
+    {
+        float3 W=N*N;
+        W*=W;
+        W*=W;
+        W/=dot(W,1);
+        float3 Q=Local*.86;
+        float Width=min(.14,.021+.19*PixelSize);
+        float2 Cell=W.x*Hex(Q.yz,Width)+W.y*Hex(Q.xz,Width)+W.z*Hex(Q.xy,Width);
+        float Grid=Cell.x*min(1,.029/Width);
+        float Face=Cell.y*Cell.y;
+        float Frame=Grid*(Light+.59*Body);
+        // The white core of each lit edge fades first, leaving a red outline.
+        float White=smoothstep(.09,.55,Cell.x)*saturate(1.85*(Wake+Spread+Crest));
+        float3 Outline=lerp(Tint.rgb,Flash.rgb,White);
+        Emission=Outline*(2.08*Frame)+Tint.rgb*((.04+.25*Face)*Light+.23*Edge);
+        Emission+=Flash.rgb*(.18*Spread+Grid*(Front+Crest)*(.34+.68*Face));
+        Bend+=Screen(N)*Frame*6;
+    }
+    Emission+=Flash.rgb*(1.85*Contact)+Contact*Contact*2.35;
+    float Fade=smoothstep(.015,.19,Facing)*State.w;
+    float2 Step=float2(Right.w,Up.w);
+    float2 Offset=clamp(Bend,-22,22)*State.z*Fade;
+    float2 UV=clamp((Pixel+.5+Offset)*Step,ViewRect.xy,ViewRect.zw);
+    float3 Background=tex2D(Scene,UV).rgb;
+    // Leave unperturbed pixels alone, including other overlapping shields.
+    float Mask=saturate(dot(Offset,Offset)*.9);
+    float3 Radiance=(1-Background)*(1-exp2(-Emission*1.75*Fade));
+    return float4(Background*Mask+Radiance,Mask);
+}
