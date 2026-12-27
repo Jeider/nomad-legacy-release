@@ -1,0 +1,790 @@
+[SystemInfo]
+space_farclip = 100000
+space_color = 10, 10, 10
+
+[TexturePanels]
+file = universe\heavens\shapes.ini
+
+[Dust]
+spacedust = Dust
+
+[Background]
+basic_stars = solar\stars_mod\new_generic.cmp
+complex_stars = solar\stars_mod\new_generic.cmp
+nebulae = solar\stars_mod\rh_kgb_nebula.cmp
+
+[Ambient]
+color = 55, 55, 55
+
+[Music]
+space = music_iw_space
+danger = music_iw_danger
+battle = music_iw_battle
+
+[Nebula]
+file = solar\nebula_mod\m11_vienna_nebula.ini
+zone = Zone_m11_rh_vienna_CORE_nebula
+
+[LightSource]
+nickname = m11_vienn_system_light1
+pos = -80000, 80000, 0
+color = 65, 207, 212
+range = 200000
+type = DIRECTIONAL
+atten_curve = DYNAMIC_DIRECTION
+
+[LightSource]
+nickname = m11_vienn_system_light2
+pos = 80000, -80000, 0
+color = 242, 157, 47
+range = 200000
+type = DIRECTIONAL
+atten_curve = DYNAMIC_DIRECTION
+
+[zone]
+nickname = Zone_m11_rh_vienna_CORE_nebula
+pos = 0, 0, 0
+rotate = 0, 0, 0
+shape = ELLIPSOID
+size = 2400000, 2400000, 2400000
+property_flags = 32768
+property_fog_color = 68, 33, 15
+
+[zone]
+nickname = Zone_m11_rh_vienna_CORE_exclusion
+pos = 0, 0, 0
+rotate = 0, 0, 0
+shape = SPHERE
+size = 8000
+property_flags = 65536
+edge_fraction = 0.2
+
+[Object]
+nickname = rh_vien_station_1
+ids_name = 238129
+pos = 0, 0, 0
+rotate = 0, 0, 0
+archetype = vienna_core
+ids_info = 1
+
+[Object]
+nickname = rh_vien_vienna_core_1
+pos = 0.000, 0.000, 2.349
+rotate = 0, 0, 0
+archetype = vienna_core_1
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_front_1
+pos = 1.273, -958.446, 2061.341
+rotate = 0, 0, 0
+archetype = vienna_front_1
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_front_2
+pos = 11.270, 67.224, 2060.000
+rotate = 0, 0, 0
+archetype = vienna_front_2
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_front_3
+pos = -1.341, 1027.798, 2058.727
+rotate = 0, 0, 0
+archetype = vienna_front_3
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_back_1
+pos = 1.273, -958.446, -2058.659
+rotate = 0, 0, 0
+archetype = vienna_back_1
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_back_2
+pos = 11.270, 67.224, -2060.000
+rotate = 0, 0, 0
+archetype = vienna_back_2
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_back_3
+pos = -1.341, 1027.798, -2061.273
+rotate = 0, 0, 0
+archetype = vienna_back_3
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_left_1
+pos = -3466.935, -958.446, -30.013
+rotate = 0, 0, 0
+archetype = vienna_left_1
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_left_2
+pos = -1829.684, -185.578, 0.000
+rotate = 0, 0, 0
+archetype = vienna_left_2
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_left_3
+pos = -1921.341, 957.798, -1.273
+rotate = 0, 0, 0
+archetype = vienna_left_3
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_right_1
+pos = 1921.273, -958.446, 1.341
+rotate = 0, 0, 0
+archetype = vienna_right_1
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_right_2
+pos = 1829.559, 185.703, 0.001
+rotate = 0, 0, 0
+archetype = vienna_right_2
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_right_3
+pos = 3466.401, 957.798, 0.013
+rotate = 0, 0, 0
+archetype = vienna_right_3
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_top_1
+pos = -80.013, 2835.142, 0.043
+rotate = 0, 0, 0
+archetype = vienna_top_1
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_bottom_1
+pos = -0.013, -2835.111, 0.043
+rotate = 0, 0, 0
+archetype = vienna_bottom_1
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_vienna_root_1
+pos = -0.501, -0.159, -0.269
+rotate = 0, 0, 0
+archetype = vienna_root_1
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder01
+pos = -150, -850, 0
+rotate = 0, 90, -30
+archetype = space_girder
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder02
+pos = 150, -850, 0
+rotate = 0, 90, 30
+archetype = space_girder
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder03
+pos = 0, -790, 0
+rotate = 60, 0, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder04
+pos = 0, -790, 0
+rotate = 60, 180, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder05
+pos = 0, -100, 0
+rotate = 10, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder06
+pos = 0, -100, 0
+rotate = 10, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder07
+pos = 0, 100, 0
+rotate = -10, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder08
+pos = 0, 100, 0
+rotate = -10, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder09
+pos = -150, 850, 0
+rotate = 0, 90, 30
+archetype = space_girder
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder10
+pos = 150, 850, 0
+rotate = 0, 90, -30
+archetype = space_girder
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder11
+pos = 0, 790, 0
+rotate = -60, 0, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder12
+pos = 0, 790, 0
+rotate = -60, 180, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder13
+pos = 350, -450, 0
+rotate = 90, 0, 10
+archetype = space_girder
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder14
+pos = -350, -450, 0
+rotate = 90, 0, -10
+archetype = space_girder
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder15
+pos = 350, 450, 0
+rotate = 90, 0, -10
+archetype = space_girder
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_DETAIL_girder16
+pos = -350, 450, 0
+rotate = 90, 0, 10
+archetype = space_girder
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_tube05
+pos = -3050, -610, 0
+rotate = 45, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder01
+pos = -1348, 0, 132
+rotate = 0, -30, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder02
+pos = -1734, 0, 557
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder03
+pos = -2470, 0, 132
+rotate = 0, 30, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder04
+pos = -1348, 0, -132
+rotate = 0, 210, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder05
+pos = -2470, 0, -132
+rotate = 0, 150, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder06
+pos = -1734, 0, -557
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder07
+pos = -1400, 0, 0
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder08
+pos = -1400, 0, 85
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder09
+pos = -1400, 0, -85
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder10
+pos = -2418, 0, 0
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder11
+pos = -2418, 0, 85
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder12
+pos = -2418, 0, -85
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder13
+pos = -3046, -550, -120
+rotate = 180, 45, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_LEFT_girder14
+pos = -3050, -548, 118
+rotate = 45, 0, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder01
+pos = 1348, 0, 132
+rotate = 0, 30, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder02
+pos = 1734, 0, 557
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder03
+pos = 2470, 0, 132
+rotate = 0, -30, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder04
+pos = 1348, 0, -132
+rotate = 0, -210, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder05
+pos = 2470, 0, -132
+rotate = 0, -150, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder06
+pos = 1734, 0, -557
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder07
+pos = 1400, 0, 0
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder08
+pos = 1400, 0, 85
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder09
+pos = 1400, 0, -85
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder10
+pos = 2418, 0, 0
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder11
+pos = 2418, 0, 85
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder12
+pos = 2418, 0, -85
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder13
+pos = 3047, 540, -120
+rotate = 180, -45, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_RIGHT_girder14
+pos = 3047, 540, 120
+rotate = 0, 45, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_SIDES_gird01
+pos = 0, 0, 1560
+rotate = 0, 0, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_SIDES_gird02
+pos = -80, 0, 1550
+rotate = 0, 0, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_SIDES_gird03
+pos = 80, 0, 1550
+rotate = 0, 0, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_SIDES_gird05
+pos = 0, 0, -1550
+rotate = 0, 180, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_SIDES_gird06
+pos = -80, 0, -1550
+rotate = 0, 180, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_SIDES_gird07
+pos = 80, 0, -1550
+rotate = 0, 180, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_FRONT_girder01
+pos = 572, 0, 2192
+rotate = 0, -30, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_FRONT_girder02
+pos = 186, 0, 2617
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_FRONT_girder03
+pos = -550, 0, 2192
+rotate = 0, 30, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_FRONT_girder04
+pos = 572, 0, 1928
+rotate = 0, 210, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_FRONT_girder05
+pos = -550, 0, 1928
+rotate = 0, 150, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_FRONT_girder06
+pos = 186, 0, 1503
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_FRONT_girder07
+pos = 520, 0, 2060
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_FRONT_girder08
+pos = 520, 0, 2145
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_FRONT_girder09
+pos = 520, 0, 1975
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_FRONT_girder10
+pos = -498, 0, 2060
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_FRONT_girder11
+pos = -498, 0, 2145
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_FRONT_girder12
+pos = -498, 0, 1975
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_BACK_girder01
+pos = 572, 0, -1928
+rotate = 0, -30, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_BACK_girder02
+pos = 186, 0, -1503
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_BACK_girder03
+pos = -550, 0, -1928
+rotate = 0, 30, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_BACK_girder04
+pos = 572, 0, -2192
+rotate = 0, 210, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_BACK_girder05
+pos = -550, 0, -2192
+rotate = 0, 150, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_BACK_girder06
+pos = 186, 0, -2617
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_BACK_girder07
+pos = 520, 0, -2060
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_BACK_girder08
+pos = 520, 0, -1975
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_BACK_girder09
+pos = 520, 0, -2145
+rotate = 0, -90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_BACK_girder10
+pos = -498, 0, -2060
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_BACK_girder11
+pos = -498, 0, -1975
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_BACK_girder12
+pos = -498, 0, -2145
+rotate = 0, 90, 0
+archetype = space_girdera
+parent = rh_vien_station_1
+
+[Object]
+nickname = jg_rh_vienna_to_or_hq
+ids_name = 238130
+pos = -10000, -8000, 10000
+rotate = 30, -45, 0
+archetype = jumpgate
+jump_effect = jump_effect_corsair_walker
+ids_info = 1
+reputation = or_grp
+goto = or_hq, jg_or_hq_to_rh_vienna, gate_tunnel_walker
+loadout = jumpgate_special
+
+[Object]
+nickname = rh_vien_station_1_CORE_sphere01
+pos = -500, 0, 0
+rotate = 0, 0, 0
+archetype = sw_center_300
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_CORE_sphere02
+pos = 500, 0, 0
+rotate = 0, 0, 0
+archetype = sw_center_300
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_PAD01
+pos = 150, 465, -2060
+rotate = 90, 0, 90
+archetype = docking_fixture_mountpoint
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_PAD02
+pos = -150, 465, -2060
+rotate = 90, 0, -90
+archetype = docking_fixture_mountpoint
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_PAD03
+pos = 150, 465, 2060
+rotate = 90, 0, 90
+archetype = docking_fixture_mountpoint
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_PAD04
+pos = -150, 465, 2060
+rotate = 90, 0, -90
+archetype = docking_fixture_mountpoint
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_PAD05
+pos = 1920, 465, 150
+rotate = 0, 0, 90
+archetype = docking_fixture_mountpoint
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_PAD06
+pos = 1920, 465, -150
+rotate = 180, 0, 90
+archetype = docking_fixture_mountpoint
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_PAD07
+pos = -1920, 465, 150
+rotate = 0, 0, 90
+archetype = docking_fixture_mountpoint
+parent = rh_vien_station_1
+
+[Object]
+nickname = rh_vien_station_1_PAD08
+pos = -1920, 465, -150
+rotate = 180, 0, 90
+archetype = docking_fixture_mountpoint
+parent = rh_vien_station_1
+
+
+
