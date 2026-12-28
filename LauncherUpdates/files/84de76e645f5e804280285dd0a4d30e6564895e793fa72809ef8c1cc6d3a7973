@@ -1,0 +1,105 @@
+// M08 Escape. Follow the airway until opaque depth or the first wall of
+// the baked passage. One layer of the atlas is distance, the other perfusion.
+#include "nebula_volume.hlsli"
+
+sampler2D SceneDepth : register(s0);
+sampler3D Noise : register(s1);
+sampler3D Pages : register(s3);
+sampler3D Field : register(s4);
+
+float4 ProjZ : register(c0);
+float4 ViewRect : register(c1);
+float4 ProjInv : register(c2);
+float4 CamRow[3] : register(c3);
+float4 March : register(c10);  // max steps, fog end, density, exposure
+float4 Medium : register(c11); // debug, eye outside airway, fog near, debug view 1/2
+float4 Eye : register(c12);    // world position and a 256 s clock
+float4 Grid : register(c13);   // world origin and inverse brick width
+float4 Texel : register(c14);  // inverse page counts and inverse atlas edge
+float4 Blood : register(c15);  // warm scatter, vessel emission
+float4 Bone : register(c16);   // cool scatter, pulse strength
+float4 Shape : register(c17);  // inverse period, detail frequency, warp, wisps
+
+FFullscreenVertex VSMain(float3 Position : POSITION, float2 TexCoord : TEXCOORD0)
+{
+    return RPExFullscreenVS(Position, TexCoord);
+}
+
+float4 PSRaymarch(float2 TexCoord : TEXCOORD0) : COLOR0
+{
+    float2 Uv = (TexCoord - ViewRect.xy) / ViewRect.zw;
+    if (any(Uv < 0) || any(Uv > 1)) return float4(0, 0, 0, 1);
+    float2 DepthUv = NebulaDepthSampleUv(TexCoord, ProjInv.zw);
+    float Depth = tex2Dlod(SceneDepth, float4(DepthUv, 0, 0)).r;
+    float2 XY = (Uv * float2(2, -2) + float2(-1, 1)) * ProjInv.xy;
+    float3 Ray = XY.x * CamRow[0].xyz + XY.y * CamRow[1].xyz - CamRow[2].xyz;
+    float L = length(Ray);
+    Ray /= L;
+    float End = min(March.y, RPExLinearDepth(Depth, ProjZ) * L);
+    float Start = Medium.z;
+    if (End <= Start || Medium.x == 3) return float4(0, 0, 0, 1);
+
+    // Short, oblique rays close to the ribs need only a few samples.
+    // Integrate the partial last interval so the pattern stays still as
+    // the camera approaches a wall and the step count changes.
+    float Step = max(13.0, (End - Start) / March.x);
+    int Count = min(64, (int)ceil((End - Start) / Step));
+    float3 Drift = Eye.w * float3(-2, -1, 1);
+    float3 Eddy = Eye.w * float3(-3, 2, -2);
+    float3 Scatter = 0;
+    float Transmission = 1;
+    bool Entered = Medium.y < 0.5;
+    [loop] for (int I = 0; I < Count; ++I)
+    {
+        float T = Start + I * Step;
+        float Ds = min(Step, End - T);
+        float3 P = Eye.xyz + Ray * (T + Ds * 0.5);
+
+        // A guaranteed empty border surrounds the page table. Point/clamp
+        // rejects both empty bricks and samples beyond the world bounds.
+        float3 Cell = (P - Grid.xyz) * Grid.w;
+        float4 Page = tex3Dlod(Pages, float4((floor(Cell) + 0.5) * Texel.xyz, 0));
+        float3 Coord = (Page.rgb * (255 * 9) + frac(Cell) * 8 + 0.5) * Texel.w;
+        Coord.z *= 0.5;
+        float Air = 0;
+        [branch] if (Page.a >= 0.5) Air = tex3Dlod(Field, float4(Coord, 0)).r;
+        // A free camera behind a wall can see the first passage through its
+        // back face. Never add density to the gap, or cross the opposite wall.
+        // FXC ps_3_0 can fall through a nested continue in a dynamic loop.
+        // Keep all light and extinction work inside the occupied branch.
+        [branch] if (Air >= 16.0 / 255.0)
+        {
+            Entered = true;
+
+            float Warm = tex3Dlod(Field, float4(Coord + float3(0, 0, 0.5), 0)).r;
+            float Rim = 1.0 - smoothstep(0.13, 0.94, Air);
+            float3 Q = P * (Shape.x * float3(0.83, 1.27, 1.0));
+            float4 Base = tex3Dlod(Noise, float4(Q + Drift, 0));
+            float3 Curl = (Base.arg - 0.5) * Shape.z;
+            float4 Fold = tex3Dlod(Noise, float4(Q * Shape.y + Eddy + Curl, 0));
+            float F = Base.a + 0.32 * (Fold.r - 0.5) + 0.20 * (Base.g - Fold.b);
+            float Wisp = 1.0 - smoothstep(0.015, 0.15, abs(F - 0.53));
+            float Veil = smoothstep(0.26, 0.76, F) * (0.50 + 0.9 * Fold.a);
+            float Mist = 0.19 + 0.92 * Veil + Shape.w * Wisp * (0.3 + Rim);
+            // Keep the centre transparent. Most of the visible mist curls out
+            // between the ribs, so an approaching bone is dark against the fold.
+            float Density = Mist * (0.36 + 0.84 * Rim + 0.44 * Warm);
+            float Phase = frac(P.x / 384.0 - Eye.w * 64.0 + 0.18 * (Base.a - 0.5));
+            float Beat = 1.0 - smoothstep(0.025, 0.26, abs(Phase - 0.5));
+            float Pulse = 1.0 + Bone.w * (Beat - 0.30);
+            float Glow = Blood.w * Warm * Pulse * (0.65 + Fold.a);
+            // A faint petrol-blue undercurrent survives where the vessel light
+            // does not reach. Leave dark gaps between the two kinds of scatter.
+            float Cold = lerp(0.17 * Veil, 0.21 + Wisp * Base.r, Rim);
+            Cold *= 1.0 - smoothstep(0.03, 0.29, Warm);
+            float3 Light = Blood.rgb * (0.095 + 0.14 * Veil + Glow) + Bone.rgb * Cold;
+            float Alpha = 1.0 - exp2(-0.00220 * March.z * Density * Ds);
+            Scatter += Transmission * Alpha * Light;
+            Transmission *= 1.0 - Alpha;
+        }
+        else if (Entered) break;
+    }
+    if (Medium.w == 1) return float4((1.0 - Transmission).xxx, 1);
+    if (Medium.w == 2) return float4(Scatter, 1);
+    return float4(Scatter * March.w, Transmission);
+}

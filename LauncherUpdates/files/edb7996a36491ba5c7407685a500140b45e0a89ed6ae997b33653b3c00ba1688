@@ -1,0 +1,1386 @@
+;mountable - internal
+
+[RepairDroid]
+nickname = droid_test
+ids_name = 263704
+ids_info = 264704
+volume = 0.000000
+mass = 0
+lootable = false
+
+[RepairDroid]
+nickname = key_hole_1
+ids_name = 263161
+ids_info = 264282
+volume = 0.000000
+mass = 0
+lootable = false
+
+[RepairDroid]
+nickname = key_hole_2
+ids_name = 263162
+ids_info = 264283
+volume = 0.000000
+mass = 0
+lootable = false
+
+[RepairDroid]
+nickname = key_hole_3
+ids_name = 263163
+ids_info = 264284
+volume = 0.000000
+mass = 0
+lootable = false
+
+[RepairDroid]
+nickname = key_li_for_02_base
+ids_name = 263400
+ids_info = 263401
+DA_archetype = Equipment\models\hardware\li_free_flow_ion_drive.3db
+material_library = Equipment\models\hardware.mat
+volume = 0.000000
+mass = 10
+lootable = false
+hit_pts = 25000
+
+[RepairDroid]
+nickname = ms2_black_box
+ids_name = 217112
+ids_info = 217141
+DA_archetype = Equipment\models\hardware\li_free_flow_ion_drive.3db
+material_library = Equipment\models\hardware.mat
+volume = 0.000000
+mass = 0
+lootable = false
+
+
+;mountable - shield
+
+[ShieldGenerator]
+nickname = key_level_1
+hp_type = hp_elite_shield_special_10
+lootable = false
+
+[ShieldGenerator]
+nickname = key_level_2
+hp_type = hp_elite_shield_special_10
+lootable = false
+
+[ShieldGenerator]
+nickname = key_level_3
+hp_type = hp_elite_shield_special_10
+lootable = false
+
+[ShieldGenerator]
+nickname = key_level_4
+hp_type = hp_elite_shield_special_10
+lootable = false
+
+[ShieldGenerator]
+nickname = key_level_5
+hp_type = hp_elite_shield_special_10
+lootable = false
+
+;mass features
+
+[ShieldGenerator]
+nickname = engine_force_50
+HP_child = HpConnect
+hit_pts = 2000
+DA_archetype = polygon.cmp
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0
+regeneration_rate = 0
+max_capacity = 0
+toughness = 1.000000
+hp_type = hp_freighter_shield_special_1
+offline_rebuild_time = 0
+offline_threshold = 0.150000
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 20
+lootable = false
+ids_name = 263557
+ids_info = 264697
+linear_drag = -200
+
+[ShieldGenerator]
+nickname = engine_force_75
+HP_child = HpConnect
+hit_pts = 2000
+DA_archetype = polygon.cmp
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0
+regeneration_rate = 0
+max_capacity = 0
+toughness = 1.000000
+hp_type = hp_freighter_shield_special_1
+offline_rebuild_time = 0
+offline_threshold = 0.150000
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 20
+lootable = false
+ids_name = 263557
+ids_info = 264697
+linear_drag = -200
+
+[ShieldGenerator]
+nickname = engine_force_100
+HP_child = HpConnect
+hit_pts = 2000
+DA_archetype = polygon.cmp
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0
+regeneration_rate = 0
+max_capacity = 0
+toughness = 1.000000
+hp_type = hp_freighter_shield_special_1
+offline_rebuild_time = 0
+offline_threshold = 0.150000
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 20
+lootable = false
+ids_name = 263557
+ids_info = 264697
+linear_drag = -200
+
+[ShieldGenerator]
+nickname = engine_force_150
+HP_child = HpConnect
+hit_pts = 2000
+DA_archetype = polygon.cmp
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0
+regeneration_rate = 0
+max_capacity = 0
+toughness = 1.000000
+hp_type = hp_freighter_shield_special_1
+offline_rebuild_time = 0
+offline_threshold = 0.150000
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 20
+lootable = false
+ids_name = 263557
+ids_info = 264697
+linear_drag = -200
+
+[ShieldGenerator]
+nickname = engine_force_300
+HP_child = HpConnect
+hit_pts = 2000
+DA_archetype = polygon.cmp
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0
+regeneration_rate = 0
+max_capacity = 0
+toughness = 1.000000
+hp_type = hp_freighter_shield_special_1
+offline_rebuild_time = 0
+offline_threshold = 0.150000
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 20
+lootable = false
+ids_name = 263557
+ids_info = 264697
+linear_drag = -200
+
+
+
+[ShieldGenerator]
+nickname = engine_force_200
+HP_child = HpConnect
+hit_pts = 2000
+DA_archetype = polygon.cmp
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0
+regeneration_rate = 0
+max_capacity = 0
+toughness = 1.000000
+hp_type = hp_freighter_shield_special_1
+offline_rebuild_time = 0
+offline_threshold = 0.150000
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 20
+lootable = false
+ids_name = 263557
+ids_info = 264697
+linear_drag = -2000
+
+;---ENGINE FORCES---
+;SINGLE ENGINE         --- 200
+;SINGLE ENGINE WEIGHT  --- 200
+;---
+;DOUBLE SAME ENGINE    --- 150 x2
+;DOUBLE DIFF ENGINE    --- 100 and 200
+;DOUBLE ENGINE WEIGHT  --- 300
+;---
+;TRIPLE SAME ENGINE    --- 150 x3
+;TRIPLE DIFF ENGINE    --- 100x2 and 250
+;TRIPLE ENGINE WEIGHT  --- 450
+
+;SINGLE ENGINE
+[Light]
+nickname = single_eng_weight
+linear_drag = 200
+
+[Light]
+nickname = single_eng_force
+linear_drag = -200
+
+;DOUBLE ENGINE
+[Light]
+nickname = double_eng_weight
+linear_drag = 300
+
+[Light]
+nickname = double_same_eng_force
+linear_drag = -150
+
+[Light]
+nickname = double_diff_eng_force01
+linear_drag = -200
+
+[Light]
+nickname = double_diff_eng_force02
+linear_drag = -100
+
+;TRIPLE ENGINE
+[Light]
+nickname = triple_eng_weight
+linear_drag = 450
+
+[Light]
+nickname = triple_same_eng_force
+linear_drag = -150
+
+[Light]
+nickname = triple_diff_eng_force01
+linear_drag = -250
+
+[Light]
+nickname = triple_diff_eng_force02
+linear_drag = -100
+
+;LOADOUT TEXT
+[; SINGLE ENGINE
+equip = single_eng_force, HpEngine01
+equip = single_eng_weight, HpCockpit
+
+[; DOUBLE ENGINE DIFFERENT
+equip = double_diff_eng_force01, HpEngine01
+equip = double_diff_eng_force02, HpEngine02
+equip = double_eng_weight, HpCockpit
+
+[; DOUBLE ENGINE SAME
+equip = double_same_eng_force, HpEngine01
+equip = double_same_eng_force, HpEngine02
+equip = double_eng_weight, HpCockpit
+
+[Light]
+nickname = double_eng_weight_additional_power
+linear_drag = 30000
+
+
+
+[LootCrate]
+nickname = rh_military_key_loot
+DA_archetype = equipment\models\hardware\ge_chemical_storage_cells.3db
+material_library = equipment\models\hardware.mat
+
+LODranges = 0, 500
+hit_pts = 250
+mass = 1
+explosion_arch = debris_normal
+
+[LootCrate]
+nickname = li_military_key_loot
+DA_archetype = equipment\models\hardware\ge_high_temp_nuclear_core.3db
+material_library = equipment\models\hardware.mat
+LODranges = 0, 500
+hit_pts = 250
+mass = 1
+explosion_arch = debris_normal
+
+[LootCrate]
+nickname = br_military_key_loot
+DA_archetype = equipment\models\commodities\crates\crate_grey.3db
+LODranges = 0, 500
+hit_pts = 250
+mass = 1
+explosion_arch = debris_normal
+
+[LootCrate]
+nickname = ku_military_key_loot
+DA_archetype = equipment\models\hardware\ge_exhaust_dampening_field.3db
+material_library = equipment\models\hardware.mat
+LODranges = 0, 500
+hit_pts = 250
+mass = 1
+explosion_arch = debris_normal
+
+[ShieldGenerator]
+nickname = rh_military_key
+ids_name = 274000
+ids_info = 274010
+DA_archetype = equipment\models\hardware\ge_nano_weavers1.3db
+material_library = equipment\models\hardware.mat
+HP_child = HpConnect
+hit_pts = 5000
+hp_type = hp_fighter_shield_special_1
+lootable = true
+
+[ShieldGenerator]
+nickname = li_military_key
+ids_name = 274001
+ids_info = 274011
+DA_archetype = equipment\models\hardware\ge_nano_weavers1.3db
+material_library = equipment\models\hardware.mat
+HP_child = HpConnect
+hit_pts = 5000
+hp_type = hp_fighter_shield_special_1
+lootable = true
+
+[ShieldGenerator]
+nickname = br_military_key
+ids_name = 274002
+ids_info = 274012
+DA_archetype = equipment\models\hardware\ge_nano_weavers1.3db
+material_library = equipment\models\hardware.mat
+HP_child = HpConnect
+hit_pts = 5000
+hp_type = hp_elite_shield_special_1
+lootable = true
+
+[ShieldGenerator]
+nickname = ku_military_key
+ids_name = 274003
+ids_info = 274013
+DA_archetype = equipment\models\hardware\ge_nano_weavers1.3db
+material_library = equipment\models\hardware.mat
+HP_child = HpConnect
+hit_pts = 5000
+hp_type = hp_fighter_shield_special_1
+lootable = true
+
+[ShieldGenerator]
+nickname = ge_lightsource01
+ids_name = 274004
+ids_info = 274014
+DA_archetype = equipment\models\st\lightsource01.3db
+HP_child = HpConnect
+hit_pts = 5000
+hp_type = hp_freighter_shield_special_9
+lootable = false
+color = 255, 255, 255
+intensity =  300.000000
+lightsource_cone =  60
+
+[ShieldGenerator]
+nickname = ge_lightsource02
+ids_name = 274005
+ids_info = 274015
+DA_archetype = equipment\models\st\lightsource02.3db
+HP_child = HpConnect
+hit_pts = 5000
+hp_type = hp_freighter_shield_special_9
+lootable = false
+constant_power_draw = 200
+
+[ShieldGenerator]
+nickname = ge_lightsource03
+ids_name = 274006
+ids_info = 274016
+DA_archetype = equipment\models\st\lightsource03.3db
+HP_child = HpConnect
+hit_pts = 5000
+hp_type = hp_freighter_shield_special_9
+lootable = false
+constant_power_draw = 500
+
+;CARGO EXTENDING (freighter only)
+
+
+
+[ShieldGenerator]
+nickname = cargo_base_weight
+DA_archetype = equipment\models\st\extender.3db
+HP_child = HpConnect
+hit_pts = 500000000000
+lootable = false
+volume = 0
+;mass = 50000000
+;constant_power_draw = 5000
+;linear_drag = 500000
+
+
+
+
+[ShieldGenerator]
+nickname = freighter1_cargo_extender01
+ids_name = 274100
+ids_info = 274120
+DA_archetype = equipment\models\st\extender.3db
+HP_child = HpConnect
+hit_pts = 500000000000
+lootable = false
+;mass = -50000000
+;constant_power_draw = -5000
+;linear_drag = -500000
+;hp_type = hp_freighter_shield_special_1
+;volume = 200
+
+[ShieldGenerator]
+nickname = freighter1_cargo_extender02
+ids_name = 274101
+ids_info = 274121
+DA_archetype = equipment\models\st\extender.3db
+HP_child = HpConnect
+hit_pts = 500000000000
+lootable = false
+;mass = -50000000
+;constant_power_draw = -5000
+;linear_drag = -500000
+;hp_type = hp_freighter_shield_special_1
+;volume = 100
+
+[ShieldGenerator]
+nickname = freighter1_cargo_extender03
+ids_name = 274102
+ids_info = 274122
+DA_archetype = equipment\models\st\extender.3db
+HP_child = HpConnect
+hit_pts = 500000000000
+lootable = false
+;mass = -50000000
+;constant_power_draw = -5000
+;linear_drag = -500000
+;hp_type = hp_freighter_shield_special_1
+;volume = 0
+
+
+[ShieldGenerator]
+nickname = freighter2_cargo_extender01
+ids_name = 274103
+ids_info = 274123
+DA_archetype = equipment\models\st\extender.3db
+HP_child = HpConnect
+hit_pts = 500000000000
+lootable = false
+;mass = -50000000
+;constant_power_draw = -5000
+;linear_drag = -500000
+;hp_type = hp_freighter_shield_special_2
+;volume = 300
+
+[ShieldGenerator]
+nickname = freighter2_cargo_extender02
+ids_name = 274104
+ids_info = 274124
+DA_archetype = equipment\models\st\extender.3db
+HP_child = HpConnect
+hit_pts = 500000000000
+lootable = false
+;mass = -50000000
+;constant_power_draw = -5000
+;linear_drag = -500000
+;hp_type = hp_freighter_shield_special_2
+;volume = 200
+
+[ShieldGenerator]
+nickname = freighter2_cargo_extender03
+ids_name = 274105
+ids_info = 274125
+DA_archetype = equipment\models\st\extender.3db
+HP_child = HpConnect
+hit_pts = 500000000000
+lootable = false
+;mass = -50000000
+;constant_power_draw = -5000
+;linear_drag = -500000
+;hp_type = hp_freighter_shield_special_2
+;volume = 100
+
+[ShieldGenerator]
+nickname = freighter2_cargo_extender04
+ids_name = 274106
+ids_info = 274126
+DA_archetype = equipment\models\st\extender.3db
+HP_child = HpConnect
+hit_pts = 500000000000
+lootable = false
+;mass = -50000000
+;constant_power_draw = -5000
+;linear_drag = -500000
+;hp_type = hp_freighter_shield_special_2
+;volume = 0
+
+
+
+
+
+[RepairDroid]
+nickname = droid_test1
+ids_name = 263704
+ids_info = 264704
+volume = 0.000000
+mass = 0
+lootable = false
+
+[RepairDroid]
+nickname = droid_test2
+ids_name = 263704
+ids_info = 264704
+volume = 0.000000
+mass = 0
+lootable = false
+
+[RepairDroid]
+nickname = droid_test3
+ids_name = 263704
+ids_info = 264704
+volume = 0.000000
+mass = 0
+lootable = false
+
+[RepairDroid]
+nickname = droid_test4
+ids_name = 263704
+ids_info = 264704
+volume = 0.000000
+mass = 0
+lootable = false
+
+[RepairDroid]
+nickname = droid_test5
+ids_name = 263704
+ids_info = 264704
+volume = 0.000000
+mass = 0
+lootable = false
+
+
+
+
+
+
+
+[ShieldGenerator]
+nickname = module_speed01
+ids_name = 275200
+ids_info = 285200
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_fighter_shield_special_10
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+linear_drag_mod = 6
+
+[ShieldGenerator]
+nickname = module_speed01_free
+ids_name = 275200
+ids_info = 285200
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_fighter_shield_special_10
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+linear_drag_mod = 6
+
+[ShieldGenerator]
+nickname = module_speed02
+ids_name = 275201
+ids_info = 285201
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_fighter_shield_special_10
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+linear_drag_mod = 15
+
+[ShieldGenerator]
+nickname = module_speed03
+ids_name = 275202
+ids_info = 285202
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_fighter_shield_special_10
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+linear_drag_mod = 60
+
+
+[ShieldGenerator]
+nickname = module_mass01
+ids_name = 275203
+ids_info = 285203
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_fighter_shield_special_10
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = module_mass01_free
+ids_name = 275203
+ids_info = 285203
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_fighter_shield_special_10
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = module_mass02
+ids_name = 275204
+ids_info = 285204
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_fighter_shield_special_10
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = module_mass03
+ids_name = 275205
+ids_info = 285205
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_fighter_shield_special_10
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+
+[ShieldGenerator]
+nickname = module_power01
+ids_name = 275206
+ids_info = 285206
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_fighter_shield_special_10
+constant_power_draw = -10
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = module_power01_free
+ids_name = 275206
+ids_info = 285206
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_fighter_shield_special_10
+constant_power_draw = -10
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = module_power02
+ids_name = 275207
+ids_info = 285207
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_fighter_shield_special_10
+constant_power_draw = -25
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = module_power03
+ids_name = 275208
+ids_info = 285208
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_fighter_shield_special_10
+constant_power_draw = -100
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+
+
+[ShieldGenerator]
+nickname = rh_weapon_cooler01
+ids_name = 275210
+ids_info = 285210
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 25
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_elite_shield_generator
+constant_power_draw = 200
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = rh_weapon_cooler02
+ids_name = 275215
+ids_info = 285215
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_elite_shield_generator
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = li_weapon_cooler01
+ids_name = 275211
+ids_info = 285211
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 25
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_elite_shield_generator
+constant_power_draw = 200
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = li_weapon_cooler02
+ids_name = 275216
+ids_info = 285216
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_elite_shield_generator
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = br_weapon_cooler01
+ids_name = 275212
+ids_info = 285212
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 25
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_elite_shield_generator
+constant_power_draw = 200
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = br_weapon_cooler02
+ids_name = 275217
+ids_info = 285217
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_elite_shield_generator
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = ku_weapon_cooler01
+ids_name = 275213
+ids_info = 285213
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 25
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_elite_shield_generator
+constant_power_draw = 200
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = ku_weapon_cooler02
+ids_name = 275218
+ids_info = 285218
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_elite_shield_generator
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = co_weapon_cooler01
+ids_name = 275214
+ids_info = 285214
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 25
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_elite_shield_generator
+constant_power_draw = 200
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = co_weapon_cooler02
+ids_name = 275219
+ids_info = 285219
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_elite_shield_generator
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+
+
+[ShieldGenerator]
+nickname = surv1_anti_upgrade
+ids_name = 068113
+ids_info = 1
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 51111000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+constant_power_draw = 200
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = false
+linear_drag = 200
+
+
+
+
+
+
+[;trading props
+
+trade_license
+rh_trade_license
+li_trade_license
+br_trade_license
+ku_trade_license
+
+smuggler_license
+
+
+
+
+
+;Legacy
+[CargoPod]
+nickname = trade_license_ammo
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+
+[ShieldGenerator]
+nickname = trade_license
+ids_name = 275009
+ids_info = 285009
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_freighter_shield_generator
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = true
+
+[ShieldGenerator]
+nickname = trade_license_free
+ids_name = 275009
+ids_info = 285009
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_freighter_shield_generator
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = false
+
+[ShieldGenerator]
+nickname = rh_trade_license
+ids_name = 275011
+ids_info = 285011
+DA_archetype = polygon.cmp
+HP_child = HpConnect
+hit_pts = 5000
+explosion_resistance = 0
+debris_type = debris_normal
+parent_impulse = 20
+child_impulse = 80
+volume = 0.000000
+mass = 0.1
+regeneration_rate = 0
+max_capacity = 0
+toughness = 10
+hp_type = hp_freighter_shield_generator
+constant_power_draw = 0
+rebuild_power_draw = 0
+separation_explosion = sever_debris
+LODranges = 0, 1
+lootable = false
+
+
+
+
+
+;DOUBLE ENGINE
+[Light]
+nickname = ku_bship_m13_eng_weight
+linear_drag = 100000
+
+[Light]
+nickname = rockford_eng_weight
+linear_drag = 100000
+
+[Light]
+nickname = ku_bship_m13_eng_force
+linear_drag = -25000
+
+
+
+
+
+
+[ShieldGenerator]
+nickname = key_marker
+radar_valuable = true
+ids_name = 1
+ids_info = 1
+DA_archetype = equipment\models\hardware\ge_field_magnifier_coils.3db
+material_library = equipment\models\hardware.mat
+HP_child = HpMount
+hit_pts = 10000
+hp_type = hp_fighter_shield_special_1
+lootable = false
+
+
+
+
+
+
+    
+[LootCrate]
+nickname = loot_key_li_col_61_base_unlock
+DA_archetype = equipment\models\hardware\ge_shield_capacitor.3db
+material_library = equipment\models\ge_equip.mat
+LODranges = 0, 1
+hit_pts = 25000
+mass = 10
+explosion_arch = fx_mod_got_key_station
+tractored_explosion = fx_mod_got_key_station
+
+[Munition]
+nickname = key_li_col_61_base_unlock
+loot_appearance = loot_key_li_col_61_base_unlock
+units_per_container = 16
+hp_type = hp_gun
+requires_ammo = true
+hit_pts = 2
+one_shot_sound = fire_missile_regular
+detonation_dist = 4
+lifetime = 1
+Motor = rh_missile_01_motor
+force_gun_ori = false
+const_effect = rh_missile02_drive
+HP_trail_parent = HPExhaust
+seeker = LOCK
+time_to_lock = 0
+seeker_range = 1
+seeker_fov_deg = 1
+max_angular_velocity = 1
+DA_archetype = equipment\models\hardware\ge_shield_capacitor.3db
+material_library = equipment\models\ge_equip.mat
+ids_name = 315086
+ids_info = 1
+mass = 10
+volume = 0.000000
+tractored_explosion = fx_mod_got_key_station
+
+    
+[LootCrate]
+nickname = loot_key_li_col_63_base_unlock
+DA_archetype = equipment\models\hardware\ge_shield_capacitor.3db
+material_library = equipment\models\ge_equip.mat
+LODranges = 0, 1
+hit_pts = 25000
+mass = 10
+explosion_arch = fx_mod_got_key_station
+tractored_explosion = fx_mod_got_key_station
+
+[Munition]
+nickname = key_li_col_63_base_unlock
+loot_appearance = loot_key_li_col_63_base_unlock
+units_per_container = 16
+hp_type = hp_gun
+requires_ammo = true
+hit_pts = 2
+one_shot_sound = fire_missile_regular
+detonation_dist = 4
+lifetime = 1
+Motor = rh_missile_01_motor
+force_gun_ori = false
+const_effect = rh_missile02_drive
+HP_trail_parent = HPExhaust
+seeker = LOCK
+time_to_lock = 0
+seeker_range = 1
+seeker_fov_deg = 1
+max_angular_velocity = 1
+DA_archetype = equipment\models\hardware\ge_shield_capacitor.3db
+material_library = equipment\models\ge_equip.mat
+ids_name = 315086
+ids_info = 1
+mass = 10
+volume = 0.000000
+tractored_explosion = fx_mod_got_key_station
+
+    
+[LootCrate]
+nickname = loot_key_li_col_64_base_unlock
+DA_archetype = equipment\models\hardware\ge_shield_capacitor.3db
+material_library = equipment\models\ge_equip.mat
+LODranges = 0, 1
+hit_pts = 25000
+mass = 10
+explosion_arch = fx_mod_got_key_station
+tractored_explosion = fx_mod_got_key_station
+
+[Munition]
+nickname = key_li_col_64_base_unlock
+loot_appearance = loot_key_li_col_64_base_unlock
+units_per_container = 16
+hp_type = hp_gun
+requires_ammo = true
+hit_pts = 2
+one_shot_sound = fire_missile_regular
+detonation_dist = 4
+lifetime = 1
+Motor = rh_missile_01_motor
+force_gun_ori = false
+const_effect = rh_missile02_drive
+HP_trail_parent = HPExhaust
+seeker = LOCK
+time_to_lock = 0
+seeker_range = 1
+seeker_fov_deg = 1
+max_angular_velocity = 1
+DA_archetype = equipment\models\hardware\ge_shield_capacitor.3db
+material_library = equipment\models\ge_equip.mat
+ids_name = 315086
+ids_info = 1
+mass = 10
+volume = 0.000000
+tractored_explosion = fx_mod_got_key_station

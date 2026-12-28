@@ -1,0 +1,16 @@
+[CharacterEncounter]
+Location = om7_99_base, Deck
+offer = scripts\generated\m10_rescued.thn
+offer_en = scripts\generated\m10_rescued_en.thn
+decision = scripts\generated\m10_rescued_decision.thn
+decision_en = scripts\generated\m10_rescued_decision_en.thn
+accept = scripts\generated\m10_rescued_accept.thn
+accept_en = scripts\generated\m10_rescued_accept_en.thn
+mission_text_id = 34232
+autoplay = true
+relocate_player = Bar, om7_99_base
+
+[Char]
+npc = hatcher
+actor = hatcher
+fidget = scripts\extras\fidget_stand_male_NULL.thn
