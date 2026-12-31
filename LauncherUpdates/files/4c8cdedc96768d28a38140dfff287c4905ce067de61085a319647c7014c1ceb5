@@ -1,0 +1,442 @@
+{
+  "schema": 1,
+  "group": "rm0502",
+  "languages": {
+    "ru": [
+      {
+        "fragment": "rm0502_frag0001",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0001_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0001_l001_vendor_ru",
+        "sha256": "3f0de9010259432fc28af998838506c546a83b37ca4b8553de164bd2adb8ca2c",
+        "duration_seconds": 6.14075,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0004",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0004_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0004_l001_vendor_ru",
+        "sha256": "ac41e9c65606fa04fd45033aec27e317864758bdf00ce8e2cb7a14ef534b9db8",
+        "duration_seconds": 4.523958333333334,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0007",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0007_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0007_l001_vendor_ru",
+        "sha256": "6a8a772735aea30a5ea8d9e7ba3b1ef4c4a29cde3c8d687245dceb8aa0e3fb28",
+        "duration_seconds": 3.2727083333333336,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0009",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0009_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0009_l001_vendor_ru",
+        "sha256": "aa21aa11ccf21d179e49d6d73cd6ac87413c55fd533a394ea55df41281f38d06",
+        "duration_seconds": 4.489791666666667,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0011",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0011_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0011_l001_vendor_ru",
+        "sha256": "787544e00e9068100622556b17911aebb66a63fc0faf642e3b8437d4c0aa04f8",
+        "duration_seconds": 5.05525,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0014",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0014_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0014_l001_vendor_ru",
+        "sha256": "e8d5dcb16b30a562d689a0ec0fb01c3df5da8c952f5e88d81a56d465be684754",
+        "duration_seconds": 3.885,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0016",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0016_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0016_l001_vendor_ru",
+        "sha256": "ddeed90396921a9c8cd89505b46ea280e9454f5bf14933f98de7be463e0e4d27",
+        "duration_seconds": 5.691166666666667,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0017",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0017_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0017_l001_vendor_ru",
+        "sha256": "1893a8b93b2929b4ba117d080f9258e52aee664821e3979904fbdd4ecef44850",
+        "duration_seconds": 4.931666666666667,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0019",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0019_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0019_l001_vendor_ru",
+        "sha256": "493ae3403b6828e8888f6ffdd459cb07e8e33d0d965ce3ac9782ed7bc14f6ac4",
+        "duration_seconds": 4.378333333333333,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0022",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0022_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0022_l001_vendor_ru",
+        "sha256": "2afebf00d5b139ce5d71af4d1de7b23b398b467d27f212977ef14343e8a205b3",
+        "duration_seconds": 5.692458333333334,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0024",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0024_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0024_l001_vendor_ru",
+        "sha256": "39e289b966c4ad0319df7aab0f87720c587fd75285f27fc46018bdfa03e30b24",
+        "duration_seconds": 5.4565,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0026",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0026_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0026_l001_vendor_ru",
+        "sha256": "e31e5796a0cf27897569be23a8d4feca4950956b66a6ab30bd490ce26d1a3225",
+        "duration_seconds": 5.672875,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0029",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0029_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0029_l001_vendor_ru",
+        "sha256": "36ea78c727e17600f87069e44c982cbb25ffbfcb4e6cd9560d79fe5c59d5e50e",
+        "duration_seconds": 3.850416666666667,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0030",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0030_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0030_l001_vendor_ru",
+        "sha256": "868739f0dc835881103017dfa1b1f687c22096f95c2f92895a88bd5d27096e9b",
+        "duration_seconds": 4.846666666666667,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0033",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0033_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0033_l001_vendor_ru",
+        "sha256": "874f6c84bee3e88ba8eae2933b474d116068c4a1f5a9cbfdcd059fec80adbf56",
+        "duration_seconds": 3.76925,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0036",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0036_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0036_l001_vendor_ru",
+        "sha256": "f0c5cdbc95ca55386b29c72e3be3cf8e7fa0cb035e1e9c92f3ef294e0f43da10",
+        "duration_seconds": 4.918583333333333,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0039",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0039_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0039_l001_vendor_ru",
+        "sha256": "dcdde12fca379151e2e28369d46c04b1c13a3cb5ebdadf94a6e04416ad929841",
+        "duration_seconds": 5.0435,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0101",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0101_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0101_l001_vendor_ru",
+        "sha256": "2bf8b8c4107e3ea738c19933acffedef617fcda83209676218e6ba0c6d109c5d",
+        "duration_seconds": 4.713625,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0102",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0102_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0102_l001_vendor_ru",
+        "sha256": "26be46b90061124716ead6f269e4b92309c7bd2c0d70cb0a6808f8d43c95d0bf",
+        "duration_seconds": 2.3025,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0103",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0103_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0103_l001_vendor_ru",
+        "sha256": "0d071a60c6c785a0c59f17f3691b4bd2a1a40f75f353edd024fb49b1efc4bc69",
+        "duration_seconds": 3.9207916666666667,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0104",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0104_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0104_l001_vendor_ru",
+        "sha256": "1f161e32299b868dd5aadf840d2ef33727e2d94db03426e2199b9650b65c352f",
+        "duration_seconds": 3.20975,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0105",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0105_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0105_l001_vendor_ru",
+        "sha256": "877b786004dd4024925d2c7a58fe0fa2a15e7f5b0daaa424b8df342dab7e8823",
+        "duration_seconds": 2.741625,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0106",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0106_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0106_l001_vendor_ru",
+        "sha256": "17056f2358bd8988a0f47ae88631897d7b6996888f1f6a76bcb8540ae090eb2f",
+        "duration_seconds": 2.69025,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0107",
+        "file": "AUDIO/MOD/RPG/rm0502/rm0502_frag0107_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0107_l001_vendor_ru",
+        "sha256": "ef526a14b0c4deaec8f1e5342b2861b544f9aea9548d8a81872c5413c9a13680",
+        "duration_seconds": 2.6725833333333333,
+        "sample_rate": 24000,
+        "channels": 1
+      }
+    ],
+    "en": [
+      {
+        "fragment": "rm0502_frag0001",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0001_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0001_l001_vendor_en",
+        "sha256": "814716d365ba69e97be120df455bcecf25214fe648bd0ca079c82467b5a6c72c",
+        "duration_seconds": 4.35725,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0004",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0004_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0004_l001_vendor_en",
+        "sha256": "015cf814e369eeebecd8144fd45f3e1fdda45e7d5c9a678db6f5e01141470622",
+        "duration_seconds": 4.2861666666666665,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0007",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0007_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0007_l001_vendor_en",
+        "sha256": "bd53860a55072134e3b25bb6af56ecfe81f6ea2b2c85c8080f3da89a78baafd7",
+        "duration_seconds": 3.492,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0009",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0009_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0009_l001_vendor_en",
+        "sha256": "70b29e90567c9078990c985ae07b3430c68261f6ab448619376e4b4daf8d4d0b",
+        "duration_seconds": 4.043166666666667,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0011",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0011_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0011_l001_vendor_en",
+        "sha256": "8279a1fec8b51b39606f65059014f3f90066b9f1cb5a767bfa08b740e4b845f6",
+        "duration_seconds": 4.097625,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0014",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0014_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0014_l001_vendor_en",
+        "sha256": "41ebfe16c0f1900a2042dfe436761f6fef2d4574814bc805710ae679c0a08ec8",
+        "duration_seconds": 2.4194166666666668,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0016",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0016_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0016_l001_vendor_en",
+        "sha256": "197943e6bf32cf60ef59dc5522d140c6d8d9ffc90b68c08a998a0981e05b7d2e",
+        "duration_seconds": 4.206791666666667,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0017",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0017_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0017_l001_vendor_en",
+        "sha256": "f6fa524274d6c76deac6a2b0c85b3624e741e69a4fef2cd27462ed94d6196091",
+        "duration_seconds": 3.7227083333333333,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0019",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0019_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0019_l001_vendor_en",
+        "sha256": "53f75d682bbb4bb3c3e422169c19042916584cd25c4f021f42587af958b6894e",
+        "duration_seconds": 2.82025,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0022",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0022_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0022_l001_vendor_en",
+        "sha256": "9a266b3147aabd4fbf320ef2322b645279a3b0806d60d743ca1913c097a1064e",
+        "duration_seconds": 5.331833333333333,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0024",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0024_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0024_l001_vendor_en",
+        "sha256": "69bc0f6d1eafbf357d3b10bddbb64fa3d218b8bb59c03fa7e8f2029529258d6e",
+        "duration_seconds": 4.614833333333333,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0026",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0026_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0026_l001_vendor_en",
+        "sha256": "237659e69ad514f865e7e94e90573a2a79fd2ac15ea53e371d6eb21298894f35",
+        "duration_seconds": 4.312583333333333,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0029",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0029_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0029_l001_vendor_en",
+        "sha256": "2bc483829eb5e8f7497bd1dc43b866063ac7577442087150406fe1e742544b34",
+        "duration_seconds": 2.695291666666667,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0030",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0030_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0030_l001_vendor_en",
+        "sha256": "3aa29405f80a81951498a39442b2d6a24a0cb2d08192249c8292563c77d678ff",
+        "duration_seconds": 3.1258333333333335,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0033",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0033_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0033_l001_vendor_en",
+        "sha256": "7b88b628f30fc86bbf5a5096dde72856d1e924d08d5555f597554a312e02e8a8",
+        "duration_seconds": 3.426,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0036",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0036_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0036_l001_vendor_en",
+        "sha256": "adfa0b06cdf84d5a30231b54533071175e5be752a17543905b664e06ef08b3eb",
+        "duration_seconds": 4.4210416666666665,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0039",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0039_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0039_l001_vendor_en",
+        "sha256": "3259241ea03b11201303b663a99b461e45556f6442c536a7ebc8e89c9c1b3969",
+        "duration_seconds": 5.215416666666667,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0101",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0101_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0101_l001_vendor_en",
+        "sha256": "0c0c4433e7377a7be65b1050c7f049fd91ef50b7f37469f0b963c06a013f2dfc",
+        "duration_seconds": 3.945666666666667,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0102",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0102_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0102_l001_vendor_en",
+        "sha256": "f9eae8341f875ae7478845b03e963a889ccd62f3beb02190d6722fe9078fe89a",
+        "duration_seconds": 2.92625,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0103",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0103_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0103_l001_vendor_en",
+        "sha256": "8781ad333431bf57b753a0118b5f92dd8b487c98845fef1d258a099818e90cbf",
+        "duration_seconds": 3.368916666666667,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0104",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0104_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0104_l001_vendor_en",
+        "sha256": "e43aafeae57fdcb9c81542293d08fcbab1c83c3b93122c1ff36632985e226926",
+        "duration_seconds": 2.9410833333333333,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0105",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0105_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0105_l001_vendor_en",
+        "sha256": "447339a5e56bc59335a2fe73e339c2a2b6119785fe44389c6428e6c629616b60",
+        "duration_seconds": 2.746375,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0106",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0106_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0106_l001_vendor_en",
+        "sha256": "513d182068a752d8af183814b5899573992765cd4352516453b0ea9dc2f80bd7",
+        "duration_seconds": 2.1361666666666665,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      {
+        "fragment": "rm0502_frag0107",
+        "file": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0107_l001_vendor.wav",
+        "nickname": "DX_rm0502_frag0107_l001_vendor_en",
+        "sha256": "fc3550130366d0f15b26cdf914939405cd7c941df1d04ec09c4a8313d202c2d4",
+        "duration_seconds": 2.182916666666667,
+        "sample_rate": 24000,
+        "channels": 1
+      }
+    ]
+  }
+}

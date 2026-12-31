@@ -1,0 +1,352 @@
+[Dialog]
+nickname = shipyard_rh_stut_03_base_dialog
+shipyard_base = rh_stut_03_base
+session_group = rm0400
+scene_group = rm0400
+start = greeting
+
+[DialogNode]
+nickname = greeting
+text_ru = Улучшу и нынешний корабль, и все следующие той же модели. Что выберешь?
+text_en = The refit covers your current ship and all future ships of the same model. Which one?
+fragment = rm0400_frag0001
+
+[DialogChoice]
+node = greeting
+text_ru = Транспорт I
+text_en = Transport I
+fragment = rm0400_frag0014
+action = select_transport
+upgrade_model = 1
+goto = systems
+
+[DialogChoice]
+node = greeting
+text_ru = Транспорт II
+text_en = Transport II
+fragment = rm0400_frag0015
+action = select_transport
+upgrade_model = 2
+goto = systems
+
+[DialogChoice]
+node = greeting
+text_ru = Локомотив
+text_en = Locomotive
+fragment = rm0400_frag0016
+action = select_transport
+upgrade_model = 3
+goto = train_systems
+
+[DialogChoice]
+node = greeting
+text_ru = Завершить разговор
+text_en = Leave
+fragment = rm0400_frag0023
+goto = farewell
+
+[DialogNode]
+nickname = systems
+text_ru = Броня D{armor}   ·   Турели D{guns}   ·   Доступно до D{limit}
+text_en = Armor D{armor}   ·   Turrets D{guns}   ·   Available up to D{limit}
+fragment = rm0400_frag0002
+
+[DialogChoice]
+node = systems
+text_ru = Усилить броню
+text_en = Reinforce armor
+fragment = rm0400_frag0017
+action = upgrade_armor
+goto = armor
+
+[DialogChoice]
+node = systems
+text_ru = Усилить турели
+text_en = Upgrade turrets
+fragment = rm0400_frag0018
+action = upgrade_turrets
+goto = guns
+
+[DialogChoice]
+node = systems
+text_ru = К выбору корабля
+text_en = Choose another ship
+fragment = rm0400_frag0022
+goto = greeting
+
+[DialogChoice]
+node = systems
+text_ru = Завершить разговор
+text_en = Leave
+fragment = rm0400_frag0023
+goto = farewell
+
+[DialogNode]
+nickname = train_systems
+text_ru = Броня локомотива и вагонов D{armor}   ·   Турели D{guns}   ·   Предел D{limit}
+text_en = Locomotive and car armor D{armor}   ·   Turrets D{guns}   ·   Limit D{limit}
+fragment = rm0400_frag0003
+
+[DialogChoice]
+node = train_systems
+text_ru = Усилить броню
+text_en = Reinforce armor
+fragment = rm0400_frag0017
+action = upgrade_armor
+goto = armor
+
+[DialogChoice]
+node = train_systems
+text_ru = Усилить турели
+text_en = Upgrade turrets
+fragment = rm0400_frag0018
+action = upgrade_turrets
+goto = guns
+
+[DialogChoice]
+node = train_systems
+text_ru = К выбору корабля
+text_en = Choose another ship
+fragment = rm0400_frag0022
+goto = greeting
+
+[DialogChoice]
+node = train_systems
+text_ru = Завершить разговор
+text_en = Leave
+fragment = rm0400_frag0023
+goto = farewell
+
+[DialogNode]
+nickname = armor
+text_ru = Броня D{level}   ·   Предел D{limit}   ·   Следующий уровень за {price} кр.
+text_en = Armor D{level}   ·   Limit D{limit}   ·   Next level for {price} credits
+fragment = rm0400_frag0004
+
+[DialogChoice]
+node = armor
+text_ru = +1 уровень
+text_en = +1 level
+fragment = rm0400_frag0019
+action = quote_one
+goto = confirm_armor
+
+[DialogChoice]
+node = armor
+text_ru = Максимум в пределах бюджета
+text_en = Highest level I can afford
+fragment = rm0400_frag0020
+action = quote_max
+goto = confirm_armor
+
+[DialogChoice]
+node = armor
+text_ru = К выбору корабля
+text_en = Choose another ship
+fragment = rm0400_frag0022
+goto = greeting
+
+[DialogChoice]
+node = armor
+text_ru = Завершить разговор
+text_en = Leave
+fragment = rm0400_frag0023
+goto = farewell
+
+[DialogNode]
+nickname = guns
+text_ru = Турели D{level}   ·   Предел D{limit}   ·   Следующий уровень за {price} кр.
+text_en = Turrets D{level}   ·   Limit D{limit}   ·   Next level for {price} credits
+fragment = rm0400_frag0005
+
+[DialogChoice]
+node = guns
+text_ru = +1 уровень
+text_en = +1 level
+fragment = rm0400_frag0019
+action = quote_one
+goto = confirm_armor
+
+[DialogChoice]
+node = guns
+text_ru = Максимум в пределах бюджета
+text_en = Highest level I can afford
+fragment = rm0400_frag0020
+action = quote_max
+goto = confirm_armor
+
+[DialogChoice]
+node = guns
+text_ru = К выбору корабля
+text_en = Choose another ship
+fragment = rm0400_frag0022
+goto = greeting
+
+[DialogChoice]
+node = guns
+text_ru = Завершить разговор
+text_en = Leave
+fragment = rm0400_frag0023
+goto = farewell
+
+[DialogNode]
+nickname = confirm_armor
+text_ru = Броня D{level} → D{target}   ·   Прочность {whole},{decimal}% от базовой
+text_en = Armor D{level} → D{target}   ·   Hull strength {whole}.{decimal}% of stock
+fragment = rm0400_frag0006
+
+[DialogChoice]
+node = confirm_armor
+text_ru = Заплатить {price} кр.
+text_en = Pay {price} credits
+fragment = rm0400_frag0021
+action = buy_upgrade
+goto = success
+
+[DialogChoice]
+node = confirm_armor
+text_ru = К выбору корабля
+text_en = Choose another ship
+fragment = rm0400_frag0022
+goto = greeting
+
+[DialogChoice]
+node = confirm_armor
+text_ru = Завершить разговор
+text_en = Leave
+fragment = rm0400_frag0023
+goto = farewell
+
+[DialogNode]
+nickname = confirm_guns
+text_ru = Турели D{level} → D{target}   ·   Урон за залп одной турели {damage}
+text_en = Turrets D{level} → D{target}   ·   Damage per turret volley {damage}
+fragment = rm0400_frag0007
+
+[DialogChoice]
+node = confirm_guns
+text_ru = Заплатить {price} кр.
+text_en = Pay {price} credits
+fragment = rm0400_frag0021
+action = buy_upgrade
+goto = success
+
+[DialogChoice]
+node = confirm_guns
+text_ru = К выбору корабля
+text_en = Choose another ship
+fragment = rm0400_frag0022
+goto = greeting
+
+[DialogChoice]
+node = confirm_guns
+text_ru = Завершить разговор
+text_en = Leave
+fragment = rm0400_frag0023
+goto = farewell
+
+[DialogNode]
+nickname = success
+text_ru = Установлен уровень D{target}. Улучшение сохранится при замене корабля.
+text_en = D{target} installed. Your replacement ships will keep the upgrade.
+fragment = rm0400_frag0008
+
+[DialogChoice]
+node = success
+text_ru = К выбору корабля
+text_en = Choose another ship
+fragment = rm0400_frag0022
+goto = greeting
+
+[DialogChoice]
+node = success
+text_ru = Завершить разговор
+text_en = Leave
+fragment = rm0400_frag0023
+goto = farewell
+
+[DialogNode]
+nickname = limit
+text_ru = Достигнут доступный предел D{limit}. Он зависит от уровня пилота и сюжета.
+text_en = Your current limit is D{limit}. It depends on pilot level and story progress.
+fragment = rm0400_frag0009
+
+[DialogChoice]
+node = limit
+text_ru = К выбору корабля
+text_en = Choose another ship
+fragment = rm0400_frag0022
+goto = greeting
+
+[DialogChoice]
+node = limit
+text_ru = Завершить разговор
+text_en = Leave
+fragment = rm0400_frag0023
+goto = farewell
+
+[DialogNode]
+nickname = no_money
+text_ru = Для следующего уровня нужно {price} кр.
+text_en = The next level costs {price} credits.
+fragment = rm0400_frag0010
+
+[DialogChoice]
+node = no_money
+text_ru = К выбору корабля
+text_en = Choose another ship
+fragment = rm0400_frag0022
+goto = greeting
+
+[DialogChoice]
+node = no_money
+text_ru = Завершить разговор
+text_en = Leave
+fragment = rm0400_frag0023
+goto = farewell
+
+[DialogNode]
+nickname = no_parts
+text_ru = Таких комплектов сейчас нет на складе. Загляни позже.
+text_en = We're out of those kits. Try again later.
+fragment = rm0400_frag0011
+
+[DialogChoice]
+node = no_parts
+text_ru = К выбору корабля
+text_en = Choose another ship
+fragment = rm0400_frag0022
+goto = greeting
+
+[DialogChoice]
+node = no_parts
+text_ru = Завершить разговор
+text_en = Leave
+fragment = rm0400_frag0023
+goto = farewell
+
+[DialogNode]
+nickname = changed
+text_ru = Погоди. Мне нужно сверить заказ. Давай начнём сначала.
+text_en = Hold on. I need to check the order. Let's start again.
+fragment = rm0400_frag0012
+
+[DialogChoice]
+node = changed
+text_ru = К выбору корабля
+text_en = Choose another ship
+fragment = rm0400_frag0022
+goto = greeting
+
+[DialogChoice]
+node = changed
+text_ru = Завершить разговор
+text_en = Leave
+fragment = rm0400_frag0023
+goto = farewell
+
+[DialogNode]
+nickname = farewell
+text_ru = Удачного рейса, Трент.
+text_en = Safe travels, Trent.
+fragment = rm0400_frag0013

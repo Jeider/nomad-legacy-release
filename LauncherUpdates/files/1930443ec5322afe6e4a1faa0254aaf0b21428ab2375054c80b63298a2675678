@@ -1,0 +1,860 @@
+{
+  "schema": 1,
+  "group": "rm0501",
+  "language": "ru",
+  "runtime_connected": false,
+  "contract": {
+    "actor_binding": {
+      "vendor": "wingman_male",
+      "player": "Player"
+    },
+    "bind_mode": 2,
+    "require_existing_actors": true,
+    "session_cameras": {
+      "vendor": "RpgCamera_vendor",
+      "player": "RpgCamera_player"
+    },
+    "position_actors_once": true,
+    "skip": "current_fragment_only"
+  },
+  "dialogue": {
+    "schema": 1,
+    "id": "rm0501",
+    "status": "authored",
+    "scenario": "wingman_male",
+    "start": "pilot_02",
+    "binding": {
+      "vendor": "wingman_male",
+      "player": "Player"
+    },
+    "casting": {
+      "vendor": "WingmanMale",
+      "player": "Trent"
+    },
+    "rules": {
+      "reputation": {
+        "enabled": false
+      },
+      "first_greeting": "rm0501_frag0002",
+      "rotation": "shuffle_bag_no_immediate_repeat",
+      "escape_during_speech": "skip_current_fragment"
+    },
+    "fragments": [
+      {
+        "id": "rm0501_frag0002",
+        "role": "vendor",
+        "pool": "pilot_02",
+        "ru": "В доках Бремена я научился грузить хрупкое ещё до того, как научился стрелять.",
+        "en": "I learned to handle fragile freight on the Bremen docks before I learned to shoot."
+      },
+      {
+        "id": "rm0501_frag0003",
+        "role": "vendor",
+        "pool": "pilot_03",
+        "ru": "Когда твой трюм стоит дороже твоей головы, за спину надо смотреть вдвое чаще.",
+        "en": "When your cargo is worth more than your head, watch your back twice as closely."
+      },
+      {
+        "id": "rm0501_frag0005",
+        "role": "vendor",
+        "pool": "pilot_05",
+        "ru": "В обломках часто остаётся кое-что ценное. Кто нашёл, тот и грузит.",
+        "en": "There's good salvage in those wrecks. Whoever finds it loads it."
+      },
+      {
+        "id": "rm0501_frag0006",
+        "role": "vendor",
+        "pool": "pilot_06",
+        "ru": "Прикрываю состав от первого кольца до последнего. Дальше разбирайся с краном сам.",
+        "en": "I'll cover the train from the first ring to the last. You handle the crane."
+      },
+      {
+        "id": "rm0501_frag0008",
+        "role": "vendor",
+        "pool": "pilot_08",
+        "ru": "Пять лет водил конвои. Потеряли один корабль. До сих пор помню фамилии всех, кто там был.",
+        "en": "Five years on escort duty. We lost one ship. I still remember every name."
+      },
+      {
+        "id": "rm0501_frag0010",
+        "role": "vendor",
+        "pool": "pilot_10",
+        "ru": "За засаду доплачиваешь? Тогда можешь выбирать короткий путь.",
+        "en": "Pay extra for ambushes? Then take the shortcut."
+      },
+      {
+        "id": "rm0501_frag0012",
+        "role": "vendor",
+        "pool": "pilot_12",
+        "ru": "Если бросишь меня на другом конце Сириуса, за второй вызов возьму дороже.",
+        "en": "Leave me across Sirius and the next call will cost you more."
+      },
+      {
+        "id": "rm0501_frag0013",
+        "role": "vendor",
+        "pool": "pilot_13",
+        "ru": "На плавильне не жди зелёного света. Сначала свяжись с приёмщиком.",
+        "en": "Don't wait for a green light at the smelter. Call receiving first."
+      },
+      {
+        "id": "rm0501_frag0015",
+        "role": "vendor",
+        "pool": "pilot_15",
+        "ru": "Здесь вчера пропал конвой. Дашь мне правый борт, с этой стороны сюрпризов не будет.",
+        "en": "We lost a convoy here yesterday. Give me starboard and you won't be surprised from that side."
+      },
+      {
+        "id": "rm0501_frag0018",
+        "role": "vendor",
+        "pool": "pilot_18",
+        "ru": "Первая смена у меня вышла вдвое длиннее обещанного. Теперь всё по часам.",
+        "en": "My first shift ran twice as long as promised. Now I watch the clock."
+      },
+      {
+        "id": "rm0501_frag0020",
+        "role": "vendor",
+        "pool": "pilot_20",
+        "ru": "Могу вывести людей из самой плохой заварушки. За это и беру столько.",
+        "en": "I can get people out of a bad fight. That's what you're paying for."
+      },
+      {
+        "id": "rm0501_frag0021",
+        "role": "vendor",
+        "pool": "pilot_21",
+        "ru": "Сначала деньги. И не спрашивай, у кого я работал на той неделе.",
+        "en": "Cash first. And don't ask who hired me last week."
+      },
+      {
+        "id": "rm0501_frag0023",
+        "role": "vendor",
+        "pool": "pilot_23",
+        "ru": "Мне бы до следующего фрипорта. А там посмотрим, понравится ли мне твой маршрут.",
+        "en": "Get me to the next Freeport. Then we'll see how I like your route."
+      },
+      {
+        "id": "rm0501_frag0025",
+        "role": "vendor",
+        "pool": "pilot_25",
+        "ru": "Богатый караван всегда найдёт неприятности. Надеюсь, у тебя именно такой.",
+        "en": "A rich convoy always finds trouble. I hope yours is rich."
+      },
+      {
+        "id": "rm0501_frag0027",
+        "role": "vendor",
+        "pool": "pilot_27",
+        "ru": "В каждой системе свои порядки. Я умею работать по любым.",
+        "en": "Every system has its own rules. I can work with any of them."
+      },
+      {
+        "id": "rm0501_frag0028",
+        "role": "vendor",
+        "pool": "pilot_28",
+        "ru": "Состав длинный? Отлично. Люблю, когда есть чем заняться.",
+        "en": "Long train? Good. I like to keep busy."
+      },
+      {
+        "id": "rm0501_frag0031",
+        "role": "vendor",
+        "pool": "pilot_31",
+        "ru": "Приказ есть приказ. Пока он не касается моих земляков.",
+        "en": "Orders are orders. Unless they involve my own people."
+      },
+      {
+        "id": "rm0501_frag0032",
+        "role": "vendor",
+        "pool": "pilot_32",
+        "ru": "Если начнут стрелять, я сам решу, чью сторону занять.",
+        "en": "When the shooting starts, I'll decide which side I'm on."
+      },
+      {
+        "id": "rm0501_frag0034",
+        "role": "vendor",
+        "pool": "pilot_34",
+        "ru": "На Осаке меня знают все смены. Через пару рейсов будут знать и тебя.",
+        "en": "Every shift on Osaka knows me. Two runs and they'll know you too."
+      },
+      {
+        "id": "rm0501_frag0035",
+        "role": "vendor",
+        "pool": "pilot_35",
+        "ru": "Иду первым. Если впереди пираты, у тебя будет время развернуть состав.",
+        "en": "I go first. If there are pirates ahead you'll have time to turn the train around."
+      },
+      {
+        "id": "rm0501_frag0037",
+        "role": "vendor",
+        "pool": "pilot_37",
+        "ru": "Хочешь вывезти золото с рудника? Тогда ты пришёл по адресу.",
+        "en": "Taking gold out of the mine? You've come to the right pilot."
+      },
+      {
+        "id": "rm0501_frag0038",
+        "role": "vendor",
+        "pool": "pilot_38",
+        "ru": "Дай мне исправный магнит и свободный подход. Остальное сделаю сам.",
+        "en": "Give me a working tractor and a clear approach. I'll do the rest."
+      },
+      {
+        "id": "rm0501_frag0040",
+        "role": "vendor",
+        "pool": "pilot_40",
+        "ru": "В Рейнланд со мной лучше не лететь. Меня там слишком хорошо помнят.",
+        "en": "You'd best avoid Rheinland with me aboard. They know me too well there."
+      },
+      {
+        "id": "rm0501_frag0101",
+        "role": "vendor",
+        "pool": "equipment",
+        "ru": "Мне нужно снаряжение получше. Следующий бой могу не пережить.",
+        "en": "I need better equipment. I might not survive the next fight."
+      },
+      {
+        "id": "rm0501_frag0102",
+        "role": "vendor",
+        "pool": "homesick",
+        "ru": "Дом далеко. Когда мы вернёмся?",
+        "en": "We're far from home. When are we heading back?"
+      },
+      {
+        "id": "rm0501_frag0103",
+        "role": "vendor",
+        "pool": "bonus",
+        "ru": "За такую работу я жду премию. Иначе нам пора расстаться.",
+        "en": "I expect a bonus for this. Otherwise we should part ways."
+      },
+      {
+        "id": "rm0501_frag0104",
+        "role": "vendor",
+        "pool": "leaving",
+        "ru": "На следующей базе я сойду. Решение принято.",
+        "en": "I'm leaving at the next base. My mind's made up."
+      },
+      {
+        "id": "rm0501_frag0105",
+        "role": "vendor",
+        "pool": "loyal",
+        "ru": "С такой командой я хоть на край Сириуса.",
+        "en": "I'd follow this crew to the edge of Sirius."
+      },
+      {
+        "id": "rm0501_frag0106",
+        "role": "vendor",
+        "pool": "ready",
+        "ru": "Всё в порядке. Какой у нас следующий рейс?",
+        "en": "All good. Where are we going next?"
+      },
+      {
+        "id": "rm0501_frag0107",
+        "role": "vendor",
+        "pool": "unpaid",
+        "ru": "Оплата не прошла. Я жду свои деньги.",
+        "en": "Payment failed. You still owe me."
+      }
+    ],
+    "nodes": {
+      "pilot_02": {
+        "pool": "pilot_02",
+        "terminal": true
+      },
+      "pilot_03": {
+        "pool": "pilot_03",
+        "terminal": true
+      },
+      "pilot_05": {
+        "pool": "pilot_05",
+        "terminal": true
+      },
+      "pilot_06": {
+        "pool": "pilot_06",
+        "terminal": true
+      },
+      "pilot_08": {
+        "pool": "pilot_08",
+        "terminal": true
+      },
+      "pilot_10": {
+        "pool": "pilot_10",
+        "terminal": true
+      },
+      "pilot_12": {
+        "pool": "pilot_12",
+        "terminal": true
+      },
+      "pilot_13": {
+        "pool": "pilot_13",
+        "terminal": true
+      },
+      "pilot_15": {
+        "pool": "pilot_15",
+        "terminal": true
+      },
+      "pilot_18": {
+        "pool": "pilot_18",
+        "terminal": true
+      },
+      "pilot_20": {
+        "pool": "pilot_20",
+        "terminal": true
+      },
+      "pilot_21": {
+        "pool": "pilot_21",
+        "terminal": true
+      },
+      "pilot_23": {
+        "pool": "pilot_23",
+        "terminal": true
+      },
+      "pilot_25": {
+        "pool": "pilot_25",
+        "terminal": true
+      },
+      "pilot_27": {
+        "pool": "pilot_27",
+        "terminal": true
+      },
+      "pilot_28": {
+        "pool": "pilot_28",
+        "terminal": true
+      },
+      "pilot_31": {
+        "pool": "pilot_31",
+        "terminal": true
+      },
+      "pilot_32": {
+        "pool": "pilot_32",
+        "terminal": true
+      },
+      "pilot_34": {
+        "pool": "pilot_34",
+        "terminal": true
+      },
+      "pilot_35": {
+        "pool": "pilot_35",
+        "terminal": true
+      },
+      "pilot_37": {
+        "pool": "pilot_37",
+        "terminal": true
+      },
+      "pilot_38": {
+        "pool": "pilot_38",
+        "terminal": true
+      },
+      "pilot_40": {
+        "pool": "pilot_40",
+        "terminal": true
+      },
+      "equipment": {
+        "pool": "equipment",
+        "terminal": true
+      },
+      "homesick": {
+        "pool": "homesick",
+        "terminal": true
+      },
+      "bonus": {
+        "pool": "bonus",
+        "terminal": true
+      },
+      "leaving": {
+        "pool": "leaving",
+        "terminal": true
+      },
+      "loyal": {
+        "pool": "loyal",
+        "terminal": true
+      },
+      "ready": {
+        "pool": "ready",
+        "terminal": true
+      },
+      "unpaid": {
+        "pool": "unpaid",
+        "terminal": true
+      }
+    },
+    "choice_sets": {},
+    "choices": {}
+  },
+  "fragments": [
+    {
+      "id": "rm0501_frag0002",
+      "role": "vendor",
+      "pool": "pilot_02",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0002.thn",
+      "sha256": "7cebeec47f651bf4bed8e787db467e99f1ad37b5107eb7d6ece70d04b131109e",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0002_l001_vendor.wav",
+      "audio_sha256": "84ac74242dc82cf99b6f6bfb3bacf54410aaee0316511c365d9a62d160d15f27",
+      "sound": "DX_rm0501_frag0002_l001_vendor_ru",
+      "speech_seconds": 4.727791666666667,
+      "scene_seconds": 6.177791666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "В доках Бремена я научился грузить хрупкое ещё до того, как научился стрелять."
+    },
+    {
+      "id": "rm0501_frag0003",
+      "role": "vendor",
+      "pool": "pilot_03",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0003.thn",
+      "sha256": "1f070d0b7a23855ec50a0a9b88672b7d1e77d05587bb2384c7c3c5aaec113dfe",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0003_l001_vendor.wav",
+      "audio_sha256": "36f54b5f48ca07c7d7d17b07d28e2da05f67017791bd607dc9278441c8a19dea",
+      "sound": "DX_rm0501_frag0003_l001_vendor_ru",
+      "speech_seconds": 4.643583333333333,
+      "scene_seconds": 6.093583333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Когда твой трюм стоит дороже твоей головы, за спину надо смотреть вдвое чаще."
+    },
+    {
+      "id": "rm0501_frag0005",
+      "role": "vendor",
+      "pool": "pilot_05",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0005.thn",
+      "sha256": "3739ffcbf62e000deba1a5b37323ec3626db898e0a32f342878ac27e1b0f54a6",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0005_l001_vendor.wav",
+      "audio_sha256": "914c15a2d29c8785decad3e83df3ca5f0e7d95b3af0d496add66a11debfe8cfb",
+      "sound": "DX_rm0501_frag0005_l001_vendor_ru",
+      "speech_seconds": 3.9045833333333335,
+      "scene_seconds": 5.354583333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "В обломках часто остаётся кое-что ценное. Кто нашёл, тот и грузит."
+    },
+    {
+      "id": "rm0501_frag0006",
+      "role": "vendor",
+      "pool": "pilot_06",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0006.thn",
+      "sha256": "c7c09dbb0976f47224a441e26fd0436fa6f6f5d47e02cc2d7950fe5a27025385",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0006_l001_vendor.wav",
+      "audio_sha256": "657b55b7ae26ae0ca6200e1ee7f10d9379b5c6ee7c275cb01cfb78be59a79bbc",
+      "sound": "DX_rm0501_frag0006_l001_vendor_ru",
+      "speech_seconds": 4.964875,
+      "scene_seconds": 6.414875,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Прикрываю состав от первого кольца до последнего. Дальше разбирайся с краном сам."
+    },
+    {
+      "id": "rm0501_frag0008",
+      "role": "vendor",
+      "pool": "pilot_08",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0008.thn",
+      "sha256": "dbea2f32f3afb3b5af9399b1205aa5ed4a0cf4500b072abbb6dc9cbd5c570f9e",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0008_l001_vendor.wav",
+      "audio_sha256": "e600cb0f7415784d6856ed06853184b62a4d4b3a7e13d06b77a1c1f3ed6a8f57",
+      "sound": "DX_rm0501_frag0008_l001_vendor_ru",
+      "speech_seconds": 5.244666666666666,
+      "scene_seconds": 6.6946666666666665,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Пять лет водил конвои. Потеряли один корабль. До сих пор помню фамилии всех, кто там был."
+    },
+    {
+      "id": "rm0501_frag0010",
+      "role": "vendor",
+      "pool": "pilot_10",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0010.thn",
+      "sha256": "5097a069b1a5e37d562ce62746808baf6d65535d98be4ef885a53c1e6337a04a",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0010_l001_vendor.wav",
+      "audio_sha256": "2820a9c39be94a79c85bee50e1d430ddbb41d8a22bbe84c4d6d2f796cd368f6d",
+      "sound": "DX_rm0501_frag0010_l001_vendor_ru",
+      "speech_seconds": 3.767125,
+      "scene_seconds": 5.217125,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "За засаду доплачиваешь? Тогда можешь выбирать короткий путь."
+    },
+    {
+      "id": "rm0501_frag0012",
+      "role": "vendor",
+      "pool": "pilot_12",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0012.thn",
+      "sha256": "aca622a0f25283ece67007aab7d1f28e347f758f986fa244e9ec299d25ba07be",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0012_l001_vendor.wav",
+      "audio_sha256": "0a446e6a161e08870af10483c0400ede7b444bcb5e43b403ba678eb27ac9f17a",
+      "sound": "DX_rm0501_frag0012_l001_vendor_ru",
+      "speech_seconds": 4.407166666666667,
+      "scene_seconds": 5.857166666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Если бросишь меня на другом конце Сириуса, за второй вызов возьму дороже."
+    },
+    {
+      "id": "rm0501_frag0013",
+      "role": "vendor",
+      "pool": "pilot_13",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0013.thn",
+      "sha256": "1bd0193faebc4e0bf7b417b4c00530390f0b770fa1cc2b46255a7f39d09fbe63",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0013_l001_vendor.wav",
+      "audio_sha256": "b557f66a9158b9546a0dba407b505a83aea45d3c7f7b4b994dc38aed9b36197b",
+      "sound": "DX_rm0501_frag0013_l001_vendor_ru",
+      "speech_seconds": 3.961291666666667,
+      "scene_seconds": 5.411291666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "На плавильне не жди зелёного света. Сначала свяжись с приёмщиком."
+    },
+    {
+      "id": "rm0501_frag0015",
+      "role": "vendor",
+      "pool": "pilot_15",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0015.thn",
+      "sha256": "14a2b9c7e51a8ae007b25381127ec4f780584469c4bfc2a752e7fb22f5bcdfc4",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0015_l001_vendor.wav",
+      "audio_sha256": "45b88e1faa008b9d7e5c0f793bb24f1268d0f772cd35ebcb6e978bec7190e854",
+      "sound": "DX_rm0501_frag0015_l001_vendor_ru",
+      "speech_seconds": 4.9387083333333335,
+      "scene_seconds": 6.388708333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Здесь вчера пропал конвой. Дашь мне правый борт, с этой стороны сюрпризов не будет."
+    },
+    {
+      "id": "rm0501_frag0018",
+      "role": "vendor",
+      "pool": "pilot_18",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0018.thn",
+      "sha256": "ecab7b8fabc9153ee4ab081a7fd9473755efd8df76c9abeab86dd2aec596b794",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0018_l001_vendor.wav",
+      "audio_sha256": "25cf593994ea7747f15a9c4016cbb000178ce50cf1d757931d57103e4437ea0f",
+      "sound": "DX_rm0501_frag0018_l001_vendor_ru",
+      "speech_seconds": 4.3410416666666665,
+      "scene_seconds": 5.791041666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Первая смена у меня вышла вдвое длиннее обещанного. Теперь всё по часам."
+    },
+    {
+      "id": "rm0501_frag0020",
+      "role": "vendor",
+      "pool": "pilot_20",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0020.thn",
+      "sha256": "1267fc79ee2a2b3089cc07efc37cfbc6d53cc7482151a33fd4a3c23f4b293e59",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0020_l001_vendor.wav",
+      "audio_sha256": "da4a64abd523038da0cf2011ac4e8e43b7a06e63571ea8d40284da779fcc1d98",
+      "sound": "DX_rm0501_frag0020_l001_vendor_ru",
+      "speech_seconds": 4.080666666666667,
+      "scene_seconds": 5.530666666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Могу вывести людей из самой плохой заварушки. За это и беру столько."
+    },
+    {
+      "id": "rm0501_frag0021",
+      "role": "vendor",
+      "pool": "pilot_21",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0021.thn",
+      "sha256": "aa803ab74b3ca6c8886edf88cb9a17f1e3ad97202b058cd1252412720996a2b3",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0021_l001_vendor.wav",
+      "audio_sha256": "786a2f73103080c9029a12b792025a99c40d1aa7373ce04e39273cdd7dd0c364",
+      "sound": "DX_rm0501_frag0021_l001_vendor_ru",
+      "speech_seconds": 3.69025,
+      "scene_seconds": 5.14025,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Сначала деньги. И не спрашивай, у кого я работал на той неделе."
+    },
+    {
+      "id": "rm0501_frag0023",
+      "role": "vendor",
+      "pool": "pilot_23",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0023.thn",
+      "sha256": "84a21cc4f2b5ae076e5285424ac94b41994c77cb6df657d6ee0c0806b477f88e",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0023_l001_vendor.wav",
+      "audio_sha256": "5757146a29deb571c8465507b5901723d45cc5ab8e2cac63f30e80de3bdf8052",
+      "sound": "DX_rm0501_frag0023_l001_vendor_ru",
+      "speech_seconds": 4.705208333333333,
+      "scene_seconds": 6.155208333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Мне бы до следующего фрипорта. А там посмотрим, понравится ли мне твой маршрут."
+    },
+    {
+      "id": "rm0501_frag0025",
+      "role": "vendor",
+      "pool": "pilot_25",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0025.thn",
+      "sha256": "113a4bab8d3549fdb2119584a30ef114bcaf793e3227f18142085d819ce08d4a",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0025_l001_vendor.wav",
+      "audio_sha256": "9cc73c3702ce9f7df9d0b0f8aacc98c1fb8e6ff2947138fe57233d0c3b149f60",
+      "sound": "DX_rm0501_frag0025_l001_vendor_ru",
+      "speech_seconds": 4.4896666666666665,
+      "scene_seconds": 5.939666666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Богатый караван всегда найдёт неприятности. Надеюсь, у тебя именно такой."
+    },
+    {
+      "id": "rm0501_frag0027",
+      "role": "vendor",
+      "pool": "pilot_27",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0027.thn",
+      "sha256": "9ad326641228a8210c34f384dc4bb254764ecfdddef9feab2494338cb70d2a8b",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0027_l001_vendor.wav",
+      "audio_sha256": "1777621af90f49983abb6637efaeb376a8d15d3fe31e60ed26a412e4941a90bc",
+      "sound": "DX_rm0501_frag0027_l001_vendor_ru",
+      "speech_seconds": 3.3507083333333334,
+      "scene_seconds": 4.800708333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "В каждой системе свои порядки. Я умею работать по любым."
+    },
+    {
+      "id": "rm0501_frag0028",
+      "role": "vendor",
+      "pool": "pilot_28",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0028.thn",
+      "sha256": "486023577e2f7813650322f26b844022603329abc49505e5b2ec5f68eb1326b4",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0028_l001_vendor.wav",
+      "audio_sha256": "c5528a4d1d6adc88cfb81d825a8ec903303d0a6ea848a470a7fa93f9ad7b5258",
+      "sound": "DX_rm0501_frag0028_l001_vendor_ru",
+      "speech_seconds": 3.238375,
+      "scene_seconds": 4.688375,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Состав длинный? Отлично. Люблю, когда есть чем заняться."
+    },
+    {
+      "id": "rm0501_frag0031",
+      "role": "vendor",
+      "pool": "pilot_31",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0031.thn",
+      "sha256": "1d14757b8a102136fcff39e011449256e75cf854317a72d8af05e40a39f9f91a",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0031_l001_vendor.wav",
+      "audio_sha256": "6aa6211bb1585ec0fd527c52ca98b9a0f571d61a45513bac07db3c4cd3bf2506",
+      "sound": "DX_rm0501_frag0031_l001_vendor_ru",
+      "speech_seconds": 3.2794583333333334,
+      "scene_seconds": 4.7294583333333335,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Приказ есть приказ. Пока он не касается моих земляков."
+    },
+    {
+      "id": "rm0501_frag0032",
+      "role": "vendor",
+      "pool": "pilot_32",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0032.thn",
+      "sha256": "e2314ebf5a4a3af88305ed08683e33a8d1cb87c3d4a39909bbe6ae282a2fd405",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0032_l001_vendor.wav",
+      "audio_sha256": "435535145813648121476ba53b8a13f2446c301b655774c502f7abfa58f74b99",
+      "sound": "DX_rm0501_frag0032_l001_vendor_ru",
+      "speech_seconds": 3.1708333333333334,
+      "scene_seconds": 4.620833333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Если начнут стрелять, я сам решу, чью сторону занять."
+    },
+    {
+      "id": "rm0501_frag0034",
+      "role": "vendor",
+      "pool": "pilot_34",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0034.thn",
+      "sha256": "9b9e86331fa57f4ca64b198a19bc9bdda56716f00733948b2ef700f5da752729",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0034_l001_vendor.wav",
+      "audio_sha256": "5e43806e79b286607d309a476283db63b74db2ec0c899ed6bc203b1fa64a9418",
+      "sound": "DX_rm0501_frag0034_l001_vendor_ru",
+      "speech_seconds": 4.013791666666667,
+      "scene_seconds": 5.463791666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "На Осаке меня знают все смены. Через пару рейсов будут знать и тебя."
+    },
+    {
+      "id": "rm0501_frag0035",
+      "role": "vendor",
+      "pool": "pilot_35",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0035.thn",
+      "sha256": "2c43efae59b5505ea05091fc879973cdac37b282279039ead39d39251ae95c21",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0035_l001_vendor.wav",
+      "audio_sha256": "efa5da53b97819f6d8fdae01be3166f7dfac0ee3ca9aebdb4f9d9967004187bc",
+      "sound": "DX_rm0501_frag0035_l001_vendor_ru",
+      "speech_seconds": 4.242375,
+      "scene_seconds": 5.692375,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Иду первым. Если впереди пираты, у тебя будет время развернуть состав."
+    },
+    {
+      "id": "rm0501_frag0037",
+      "role": "vendor",
+      "pool": "pilot_37",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0037.thn",
+      "sha256": "149aab4a66d544a5d123185b2ce6bb11c1d27f91f965189f77ac0235c70f4ed3",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0037_l001_vendor.wav",
+      "audio_sha256": "f6b408ec2e603dc5a9959c77938d1e1be1fd6d0872971abf726aa841baa5b11c",
+      "sound": "DX_rm0501_frag0037_l001_vendor_ru",
+      "speech_seconds": 3.5680833333333335,
+      "scene_seconds": 5.018083333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Хочешь вывезти золото с рудника? Тогда ты пришёл по адресу."
+    },
+    {
+      "id": "rm0501_frag0038",
+      "role": "vendor",
+      "pool": "pilot_38",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0038.thn",
+      "sha256": "76d939f0454b3963a10869878064aee2aa998f76f7b8e12127611954ca8c6145",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0038_l001_vendor.wav",
+      "audio_sha256": "ce91341030389d2ff78b6393232f5f8d782d5ed107bb8cd9c4a03595689cc1cd",
+      "sound": "DX_rm0501_frag0038_l001_vendor_ru",
+      "speech_seconds": 4.038458333333334,
+      "scene_seconds": 5.488458333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Дай мне исправный магнит и свободный подход. Остальное сделаю сам."
+    },
+    {
+      "id": "rm0501_frag0040",
+      "role": "vendor",
+      "pool": "pilot_40",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0040.thn",
+      "sha256": "434de499cd745c24b591ba1d19c3502aa7bc5faa0d61f967d445ab69d86314c6",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0040_l001_vendor.wav",
+      "audio_sha256": "63b5a574ea3e2160d140c1e9b4d2d5d2c8a1e997a7e9a73e5fd979b9ac0872f3",
+      "sound": "DX_rm0501_frag0040_l001_vendor_ru",
+      "speech_seconds": 3.9795416666666665,
+      "scene_seconds": 5.429541666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "В Рейнланд со мной лучше не лететь. Меня там слишком хорошо помнят."
+    },
+    {
+      "id": "rm0501_frag0101",
+      "role": "vendor",
+      "pool": "equipment",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0101.thn",
+      "sha256": "61117bc83c48eb4df920827cd6689372030b058e4e86465dc35888e935e17a28",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0101_l001_vendor.wav",
+      "audio_sha256": "ba098731a675dfb196643e6cd174e5df4c252ea82489f11ec54ca4be56c5fa62",
+      "sound": "DX_rm0501_frag0101_l001_vendor_ru",
+      "speech_seconds": 3.774875,
+      "scene_seconds": 5.224875000000001,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Мне нужно снаряжение получше. Следующий бой могу не пережить."
+    },
+    {
+      "id": "rm0501_frag0102",
+      "role": "vendor",
+      "pool": "homesick",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0102.thn",
+      "sha256": "4bffb62215776c68de0b8272ac7ba34f5d039e5b958912d12816bce1a7ed4036",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0102_l001_vendor.wav",
+      "audio_sha256": "fab6be868da9af7572365471cd9af16483458044b09fb61fbd6012204870aa45",
+      "sound": "DX_rm0501_frag0102_l001_vendor_ru",
+      "speech_seconds": 1.9997083333333334,
+      "scene_seconds": 3.449708333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Дом далеко. Когда мы вернёмся?"
+    },
+    {
+      "id": "rm0501_frag0103",
+      "role": "vendor",
+      "pool": "bonus",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0103.thn",
+      "sha256": "0d92d1876b2a19cc3a329ea86300a63dce560055a074bfb873e2947c436e8674",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0103_l001_vendor.wav",
+      "audio_sha256": "c1e007e82cb0e503b26bd44314cff119041c635aea7dc3f52f405ca35b4a98b3",
+      "sound": "DX_rm0501_frag0103_l001_vendor_ru",
+      "speech_seconds": 3.365,
+      "scene_seconds": 4.8149999999999995,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "За такую работу я жду премию. Иначе нам пора расстаться."
+    },
+    {
+      "id": "rm0501_frag0104",
+      "role": "vendor",
+      "pool": "leaving",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0104.thn",
+      "sha256": "d6f92ec6f055ad61e225604ecfba2f29e8e3f230e22a57bf4cf31164df7949df",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0104_l001_vendor.wav",
+      "audio_sha256": "97cd5849c1df735d7ef2528e91c4057d973d36c4a1a3e99866010b78890fd14b",
+      "sound": "DX_rm0501_frag0104_l001_vendor_ru",
+      "speech_seconds": 2.644875,
+      "scene_seconds": 4.094875,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "На следующей базе я сойду. Решение принято."
+    },
+    {
+      "id": "rm0501_frag0105",
+      "role": "vendor",
+      "pool": "loyal",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0105.thn",
+      "sha256": "30ec586c76000db887a455f6075fe85780f7379819f9470e9462cb59d0dc6924",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0105_l001_vendor.wav",
+      "audio_sha256": "39bd6c4cb440101652a939ef5b06a617e1b5a0a43ddb617c3a45d6741a3b5047",
+      "sound": "DX_rm0501_frag0105_l001_vendor_ru",
+      "speech_seconds": 2.3914166666666667,
+      "scene_seconds": 3.8414166666666665,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "С такой командой я хоть на край Сириуса."
+    },
+    {
+      "id": "rm0501_frag0106",
+      "role": "vendor",
+      "pool": "ready",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0106.thn",
+      "sha256": "53017c89105f92eff6f9e32b71d48ca1e7bb708f4f3ec5de5b09985f3456fdd0",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0106_l001_vendor.wav",
+      "audio_sha256": "77bb7214edd57c73a8657f78752670820034ad008635fc19cc7aff7561980fab",
+      "sound": "DX_rm0501_frag0106_l001_vendor_ru",
+      "speech_seconds": 2.458625,
+      "scene_seconds": 3.908625,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Всё в порядке. Какой у нас следующий рейс?"
+    },
+    {
+      "id": "rm0501_frag0107",
+      "role": "vendor",
+      "pool": "unpaid",
+      "path": "SCRIPTS/RPG/rm0501/ru/rm0501_frag0107.thn",
+      "sha256": "75a53f6cfd3c9beff91f465f7b79276717077634cd7b3dbe17ed1aebe4dc7d8f",
+      "audio": "AUDIO/MOD/RPG/rm0501/rm0501_frag0107_l001_vendor.wav",
+      "audio_sha256": "39415e92f0a52e5628af754d4afe2997f6766fa90bcb5d7489ef3bec2152e867",
+      "sound": "DX_rm0501_frag0107_l001_vendor_ru",
+      "speech_seconds": 2.168416666666667,
+      "scene_seconds": 3.6184166666666666,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Оплата не прошла. Я жду свои деньги."
+    }
+  ],
+  "gestures": [
+    {
+      "role": "vendor",
+      "step": 0,
+      "path": "SCRIPTS/RPG/rm0501/gestures/vendor_01.thn",
+      "duration": 14.4,
+      "sha256": "dab55bf0b267e1e44f6fbd2d74c279095e4dc7cc4025663415746f30c55a8811"
+    },
+    {
+      "role": "vendor",
+      "step": 1,
+      "path": "SCRIPTS/RPG/rm0501/gestures/vendor_02.thn",
+      "duration": 10.15,
+      "sha256": "6806b7087492c51925f2342951f42c91f4bc4003e218a93b05766c354d845499"
+    },
+    {
+      "role": "vendor",
+      "step": 2,
+      "path": "SCRIPTS/RPG/rm0501/gestures/vendor_03.thn",
+      "duration": 10.15,
+      "sha256": "982364ee6bf1092e637b10174e9775fd56fec0cdd4b7c19f3ff09f491b8b702a"
+    },
+    {
+      "role": "vendor",
+      "step": 3,
+      "path": "SCRIPTS/RPG/rm0501/gestures/vendor_04.thn",
+      "duration": 14.4,
+      "sha256": "dab55bf0b267e1e44f6fbd2d74c279095e4dc7cc4025663415746f30c55a8811"
+    },
+    {
+      "role": "vendor",
+      "step": 4,
+      "path": "SCRIPTS/RPG/rm0501/gestures/vendor_05.thn",
+      "duration": 10.15,
+      "sha256": "6806b7087492c51925f2342951f42c91f4bc4003e218a93b05766c354d845499"
+    },
+    {
+      "role": "vendor",
+      "step": 5,
+      "path": "SCRIPTS/RPG/rm0501/gestures/vendor_06.thn",
+      "duration": 10.15,
+      "sha256": "982364ee6bf1092e637b10174e9775fd56fec0cdd4b7c19f3ff09f491b8b702a"
+    },
+    {
+      "role": "vendor",
+      "step": 6,
+      "path": "SCRIPTS/RPG/rm0501/gestures/vendor_07.thn",
+      "duration": 10.4,
+      "sha256": "4890dbadd1573dcb595fab3a7005dd6542e6822cb3612aabe58af6c9a9d018c0"
+    },
+    {
+      "role": "vendor",
+      "step": 7,
+      "path": "SCRIPTS/RPG/rm0501/gestures/vendor_08.thn",
+      "duration": 10.4,
+      "sha256": "332e564323082c8012ccdc1b9a577c2fcc209f55305ea3872e31c2d02afbaf16"
+    }
+  ],
+  "gesture_sequence": "SEQUENCE_MALE_STAND_RHAND_ALT2"
+}

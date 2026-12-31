@@ -1,0 +1,1785 @@
+{
+  "schema": 1,
+  "group": "rm0500",
+  "language": "ru",
+  "runtime_connected": false,
+  "contract": {
+    "actor_binding": {
+      "vendor": "generic_barman",
+      "player": "Player"
+    },
+    "bind_mode": 2,
+    "require_existing_actors": true,
+    "session_cameras": {
+      "vendor": "RpgCamera_vendor",
+      "player": "RpgCamera_player"
+    },
+    "position_actors_once": true,
+    "skip": "current_fragment_only"
+  },
+  "dialogue": {
+    "schema": 1,
+    "id": "rm0500",
+    "status": "authored",
+    "scenario": "generic_barman",
+    "start": "home",
+    "binding": {
+      "vendor": "generic_barman",
+      "player": "Player"
+    },
+    "casting": {
+      "vendor": "GenericBarman",
+      "player": "Trent"
+    },
+    "rules": {
+      "reputation": {
+        "enabled": false
+      },
+      "first_greeting": "rm0500_frag0001",
+      "rotation": "shuffle_bag_no_immediate_repeat",
+      "escape_during_speech": "skip_current_fragment"
+    },
+    "fragments": [
+      {
+        "id": "rm0500_frag0001",
+        "role": "vendor",
+        "pool": "home",
+        "ru": "Налить чего-нибудь, Трент? Или опять ищешь кого-то?",
+        "en": "Can I get you a drink, Trent? Or are you looking for someone again?"
+      },
+      {
+        "id": "rm0500_frag0002",
+        "role": "vendor",
+        "pool": "services",
+        "ru": "Смотря что тебе нужно. Оставить корабль, найти груз или подлатать тягач?",
+        "en": "Depends. Do you need to park a ship, pick up a load or get your hauler fixed up?"
+      },
+      {
+        "id": "rm0500_frag0003",
+        "role": "vendor",
+        "pool": "yard_unknown",
+        "ru": "Про такую мастерскую пока ничего не слышал. Спросишь в следующий раз?",
+        "en": "Haven't heard of a shop like that yet. Try me next time you're here."
+      },
+      {
+        "id": "rm0500_frag0004",
+        "role": "vendor",
+        "pool": "yard_away_here",
+        "ru": "Мастер ушёл в док. Загляни позже.",
+        "en": "The foreman's down at the docks. Try again later."
+      },
+      {
+        "id": "rm0500_frag0005",
+        "role": "vendor",
+        "pool": "yard_away_kiel",
+        "ru": "На Киле этим занимаются, только мастер сейчас в доке. Подожди, пока вернётся.",
+        "en": "They do that at Kiel, but the foreman's down at the docks. Give him time to get back."
+      },
+      {
+        "id": "rm0500_frag0006",
+        "role": "vendor",
+        "pool": "yard_here",
+        "ru": "Да у нас здесь такой человек есть. Вон, в баре, мастер по грузовым кораблям. Подойди, скажи, на чём возишь.",
+        "en": "You're in luck. See that fellow over there? He's our freighter specialist. Go tell him what you fly."
+      },
+      {
+        "id": "rm0500_frag0007",
+        "role": "vendor",
+        "pool": "yard_kiel",
+        "ru": "Лети на верфь «Киль», здесь же, в Бисмарке. В баре спроси мастера по грузовым кораблям. Он и броню усилит, и с турелями поможет.",
+        "en": "Head to Kiel Shipyard, here in Bismarck. Ask for the freighter specialist at the bar. He can upgrade your armor and turrets."
+      },
+      {
+        "id": "rm0500_frag0008",
+        "role": "vendor",
+        "pool": "point_here",
+        "ru": "Это он. Скажи, что от меня.",
+        "en": "That's him. Tell him I sent you."
+      },
+      {
+        "id": "rm0500_frag0009",
+        "role": "vendor",
+        "pool": "point_kiel",
+        "ru": "Киль. Открой карту Бисмарка, покажу где.",
+        "en": "Kiel. Bring up your map of Bismarck and I'll show you."
+      },
+      {
+        "id": "rm0500_frag0010",
+        "role": "vendor",
+        "pool": "before_lease",
+        "ru": "Тогда скажи, какую модель собираешься брать. Улучшить её можешь заранее. Когда получишь право на выдачу, всё уже будет стоять.",
+        "en": "Just tell him which model you want to rent. You can order upgrades in advance. They'll be fitted by the time you qualify to fly it."
+      },
+      {
+        "id": "rm0500_frag0011",
+        "role": "vendor",
+        "pool": "leased",
+        "ru": "Оставь его там. Мастер запишет заказ, бригада сама доберётся. В следующий раз тебе уже выдадут машину с доработкой.",
+        "en": "Leave it there. The foreman takes the order and his crew handles the rest. You'll get the upgrades next time you pick it up."
+      },
+      {
+        "id": "rm0500_frag0012",
+        "role": "vendor",
+        "pool": "gear_max",
+        "ru": "На твоей машине уже и броня, и турели по высшему разряду. Спроси про другую модель.",
+        "en": "You've got the best armor and turrets money can buy on that one. Ask about another model."
+      },
+      {
+        "id": "rm0500_frag0013",
+        "role": "vendor",
+        "pool": "gear",
+        "ru": "Броню и турели. С поездом удобно. Берёшь броню для локомотива, она и сцепку прикроет, сколько вагонов ни возьми. А турели ставят на сам тягач.",
+        "en": "Armor and turrets. With a train, the armor upgrade covers every car you hook up. The turrets go on the engine itself."
+      },
+      {
+        "id": "rm0500_frag0014",
+        "role": "vendor",
+        "pool": "pilots",
+        "ru": "Тебе охрану или человека с хорошим магнитом?",
+        "en": "Do you need an escort or someone who's good with a tractor beam?"
+      },
+      {
+        "id": "rm0500_frag0015",
+        "role": "vendor",
+        "pool": "no_pilots",
+        "ru": "Пока никого подходящего. Спросишь о другой работе?",
+        "en": "Nobody for that job right now. Got anything else in mind?"
+      },
+      {
+        "id": "rm0500_frag0016",
+        "role": "vendor",
+        "pool": "trade",
+        "ru": "Начни с торговца. Спроси о лицензии, затем о выдаче транспорта. А уже потом выбирай рейс.",
+        "en": "Talk to the trader. Ask about a license first, then about getting a transport. After that you can pick a route."
+      },
+      {
+        "id": "rm0500_frag0017",
+        "role": "vendor",
+        "pool": "parking",
+        "ru": "Поговори с комендантом насчёт стоянки. Узнай, есть ли свободное место для твоего корабля.",
+        "en": "Talk to the parking officer. See if there's a berth free for your ship."
+      },
+      {
+        "id": "rm0500_frag0018",
+        "role": "vendor",
+        "pool": "jobs",
+        "ru": "Посмотри доску объявлений и поговори с посетителями. За перевозками иди к торговцу.",
+        "en": "Try the job board and talk to the folks in here. For cargo runs, go see the trader."
+      },
+      {
+        "id": "rm0500_frag0019",
+        "role": "vendor",
+        "pool": "changed",
+        "ru": "Теперь можно нанять пилота на несколько часов. А насчёт доработки транспорта спроси меня отдельно.",
+        "en": "You can hire a pilot by the hour now. And if you're interested in freighter upgrades, just ask."
+      },
+      {
+        "id": "rm0500_frag0020",
+        "role": "vendor",
+        "pool": "rumor",
+        "ru": "Тебя интересуют местные слухи?",
+        "en": "Want to hear the local gossip?"
+      },
+      {
+        "id": "rm0500_frag0021",
+        "role": "vendor",
+        "pool": "yard_elsewhere",
+        "ru": "Тебе на верфь. В баре спроси, кто у них занимается грузовыми кораблями.",
+        "en": "Try a shipyard. Ask at the bar who handles freighter refits."
+      },
+      {
+        "id": "rm0500_frag0022",
+        "role": "vendor",
+        "pool": "contact",
+        "ru": "Вы же уже летали вместе. Открой список знакомых пилотов. Отсюда можно договориться о встрече.",
+        "en": "You've flown together before. Check your pilot contacts. You can arrange a meeting from here."
+      },
+      {
+        "id": "rm0500_frag0023",
+        "role": "vendor",
+        "pool": "parking_full",
+        "ru": "Свободных мест у тебя не осталось. Спроси коменданта, где ещё можно поставить корабль.",
+        "en": "You're out of berths. Ask the parking officer where else you can keep a ship."
+      },
+      {
+        "id": "rm0500_frag0024",
+        "role": "vendor",
+        "pool": "jobs_busy",
+        "ru": "У тебя уже есть заказ, Трент. Сначала закончи с ним.",
+        "en": "You've got a job already, Trent. Finish that one first."
+      },
+      {
+        "id": "rm0500_frag0025",
+        "role": "vendor",
+        "pool": "jobs_empty",
+        "ru": "Сегодня на доске пусто. Поспрашивай в баре, вдруг кому нужна помощь.",
+        "en": "The board's empty today. Ask around the bar. Someone might need a hand."
+      },
+      {
+        "id": "rm0500_frag0026",
+        "role": "vendor",
+        "pool": "hire",
+        "ru": "Сразу договорись, на сколько часов летите. И узнай, по ком твой ведомый ни за что не станет стрелять.",
+        "en": "Settle on the hours before you leave. And find out who your wingman won't shoot at."
+      },
+      {
+        "id": "rm0500_frag0027",
+        "role": "vendor",
+        "pool": "referral",
+        "ru": "Есть у меня один контакт. Вот, запиши, где искать.",
+        "en": "I know someone. Here, jot down where to look."
+      },
+      {
+        "id": "rm0500_frag0101",
+        "role": "vendor",
+        "pool": "recommend_01",
+        "ru": "Марта Фосс. Если скажет, что прикроет, так и будет. За границей Рейнланда она только долго не выдержит.",
+        "en": "Marta Voss. If she says she'll cover you, she will. Just don't keep her away from Rheinland too long."
+      },
+      {
+        "id": "rm0500_frag0102",
+        "role": "vendor",
+        "pool": "recommend_02",
+        "ru": "Пауль Дорн. Я ему однажды доверил ящик старого вина. Ни одной разбитой бутылки.",
+        "en": "Paul Dorn. I trusted him with a case of vintage wine once. Not a single broken bottle."
+      },
+      {
+        "id": "rm0500_frag0103",
+        "role": "vendor",
+        "pool": "recommend_03",
+        "ru": "Эрик Шталь стреляет что надо. Сколько стоит твой груз, я бы ему не говорил.",
+        "en": "Erik Stahl's a fine shot. I wouldn't tell him what your cargo's worth."
+      },
+      {
+        "id": "rm0500_frag0104",
+        "role": "vendor",
+        "pool": "recommend_04",
+        "ru": "Клара Кун возьмётся за погрузку. Только сразу скажи, когда возвращаешься.",
+        "en": "Klara Kuhn can load your hold. Just tell her up front when you're coming back."
+      },
+      {
+        "id": "rm0500_frag0105",
+        "role": "vendor",
+        "pool": "recommend_05",
+        "ru": "Отто Хельм. Среди обломков он полный контейнер за версту чует. Сразу договорись, кому находка достанется.",
+        "en": "Otto Helm can spot a full crate in a wreck from a mile away. Agree on who keeps the salvage first."
+      },
+      {
+        "id": "rm0500_frag0106",
+        "role": "vendor",
+        "pool": "recommend_06",
+        "ru": "Йонас Берг. У него даже последний вагон всегда под присмотром.",
+        "en": "Jonas Berg. He keeps an eye on your train right down to the last car."
+      },
+      {
+        "id": "rm0500_frag0107",
+        "role": "vendor",
+        "pool": "recommend_07",
+        "ru": "Ульрика Райн любит горячие рейсы. Только сначала погляди, чей у неё герб на борту.",
+        "en": "Ulrika Rhein likes a little action. Take a good look at the colors she flies first."
+      },
+      {
+        "id": "rm0500_frag0108",
+        "role": "vendor",
+        "pool": "recommend_08",
+        "ru": "Армин Зайдель. Был бы у меня свой караван в Рейнланде, я бы доверил его Армину.",
+        "en": "Armin Seidel. If I had a convoy of my own in Rheinland, I'd put Armin in charge."
+      },
+      {
+        "id": "rm0500_frag0109",
+        "role": "vendor",
+        "pool": "recommend_09",
+        "ru": "Нора Эккерт. В доках у неё всё спорится. Только ей ещё к брату в мастерскую успеть надо.",
+        "en": "Nora Eckert makes short work of loading a ship. She needs time to help her brother at the shop, though."
+      },
+      {
+        "id": "rm0500_frag0110",
+        "role": "vendor",
+        "pool": "recommend_10",
+        "ru": "Знаешь Феликса Гана? Если есть два маршрута, он полетит туда, где пираты.",
+        "en": "Felix Hahn. Give him two routes and he'll pick the one with pirates."
+      },
+      {
+        "id": "rm0500_frag0111",
+        "role": "vendor",
+        "pool": "recommend_11",
+        "ru": "Лотта Керн. Сегодня грузит, завтра прикрывает. И ни разу не спросила, что в ящиках.",
+        "en": "Lotta Kern. She'll load up today and fly escort tomorrow. Never once asked what was in the crates."
+      },
+      {
+        "id": "rm0500_frag0112",
+        "role": "vendor",
+        "pool": "recommend_12",
+        "ru": "Ян Кох. Грузить умеет. Только не вздумай оставить его за тридевять земель.",
+        "en": "Jan Koch knows how to load a ship. Just don't strand him halfway across Sirius."
+      },
+      {
+        "id": "rm0500_frag0113",
+        "role": "vendor",
+        "pool": "recommend_13",
+        "ru": "Макс Вайс. К моменту посадки у него уже и груз собран, и приёмщик ждёт.",
+        "en": "Max Weiss. By the time you land, he's got the cargo ready and the buyer waiting."
+      },
+      {
+        "id": "rm0500_frag0114",
+        "role": "vendor",
+        "pool": "recommend_14",
+        "ru": "Инга Фальк. Ей и охрана по плечу, и погрузка. А вот в долг она не работает.",
+        "en": "Inga Falk. She can fly escort or handle cargo. She won't work on credit, though."
+      },
+      {
+        "id": "rm0500_frag0115",
+        "role": "vendor",
+        "pool": "recommend_15",
+        "ru": "Юлиан Вольф. Поставь его справа и можешь за этот борт не переживать.",
+        "en": "Julian Wolf. Put him on your right wing and that's one side you won't have to worry about."
+      },
+      {
+        "id": "rm0500_frag0116",
+        "role": "vendor",
+        "pool": "recommend_16",
+        "ru": "Лин Райс за любую работу возьмётся. Только при ней о делах потише.",
+        "en": "Lynn Rice will take just about any job. Mind what you say around her."
+      },
+      {
+        "id": "rm0500_frag0117",
+        "role": "vendor",
+        "pool": "recommend_17",
+        "ru": "Джун Прайс. На складе ей скучно, а в охрану я бы её взял.",
+        "en": "June Price gets bored in a warehouse. I'd hire her to fly escort any day."
+      },
+      {
+        "id": "rm0500_frag0118",
+        "role": "vendor",
+        "pool": "recommend_18",
+        "ru": "Том Блейк. Для погрузки на коротком рейсе в самый раз. Часы у него точнее моих.",
+        "en": "Tom Blake. Good man to load up for a short run. His watch keeps better time than mine."
+      },
+      {
+        "id": "rm0500_frag0119",
+        "role": "vendor",
+        "pool": "recommend_19",
+        "ru": "Майя Коул. С пиратами управится. А вот сторговаться с ней даже мне не удалось.",
+        "en": "Maya Cole can handle pirates. Even I couldn't talk her down on the price."
+      },
+      {
+        "id": "rm0500_frag0120",
+        "role": "vendor",
+        "pool": "recommend_20",
+        "ru": "Оуэн Марш берёт дорого. Зато из засады вытащит и тебя, и твой караван.",
+        "en": "Owen Marsh charges a fortune. He can get you and your convoy out of an ambush alive."
+      },
+      {
+        "id": "rm0500_frag0121",
+        "role": "vendor",
+        "pool": "recommend_21",
+        "ru": "Рой Бёрк. Спроси, на кого он вчера работал. Если ответит, потом и мне расскажешь.",
+        "en": "Roy Burke. Ask him who he worked for yesterday. If he tells you, let me know."
+      },
+      {
+        "id": "rm0500_frag0122",
+        "role": "vendor",
+        "pool": "recommend_22",
+        "ru": "Лиза Грант. Если везёшь что-нибудь хрупкое, спроси Лизу. Она с грузом аккуратна.",
+        "en": "Lisa Grant. If you're hauling anything fragile, ask for Lisa. She's got a gentle touch."
+      },
+      {
+        "id": "rm0500_frag0123",
+        "role": "vendor",
+        "pool": "recommend_23",
+        "ru": "Нил Парк. До ближайшего фрипорта и с грузом поможет, и прикроет. Дальше уж как поладите.",
+        "en": "Neil Park can load up and cover you as far as the next freeport. After that it depends how you get along."
+      },
+      {
+        "id": "rm0500_frag0124",
+        "role": "vendor",
+        "pool": "recommend_24",
+        "ru": "Рут Уэст из портовых. Видел бы ты, как быстро она загружает состав.",
+        "en": "Ruth West grew up on the docks. You should see how fast she can load a train."
+      },
+      {
+        "id": "rm0500_frag0125",
+        "role": "vendor",
+        "pool": "recommend_25",
+        "ru": "Джек Хейл любит охранять богатые караваны. Я бы на твоём месте следил за ним в оба.",
+        "en": "Jack Hale loves guarding rich convoys. I'd keep a close eye on him if I were you."
+      },
+      {
+        "id": "rm0500_frag0126",
+        "role": "vendor",
+        "pool": "recommend_26",
+        "ru": "Ада Шоу. В бою не подведёт. А за погрузкой сразу иди к кому-нибудь другому.",
+        "en": "Ada Shaw won't let you down in a fight. Find somebody else to do the loading."
+      },
+      {
+        "id": "rm0500_frag0127",
+        "role": "vendor",
+        "pool": "recommend_27",
+        "ru": "Бен Уорд. В какой порт ни прилетишь, он уже знает местные порядки.",
+        "en": "Ben Ward. No matter where you dock, he already knows the local customs."
+      },
+      {
+        "id": "rm0500_frag0128",
+        "role": "vendor",
+        "pool": "recommend_28",
+        "ru": "Дэвид Рид. Чем больше у тебя пустых вагонов, тем шире у него улыбка.",
+        "en": "David Reed. The more empty cars you bring him, the bigger his smile."
+      },
+      {
+        "id": "rm0500_frag0129",
+        "role": "vendor",
+        "pool": "recommend_29",
+        "ru": "Элис Дрейк. Пилот опытный. Сначала она захочет взглянуть, на чём ты сам летаешь.",
+        "en": "Alice Drake. Plenty of experience. She'll want a look at what you're flying first."
+      },
+      {
+        "id": "rm0500_frag0130",
+        "role": "vendor",
+        "pool": "recommend_30",
+        "ru": "Джейн Миллс поможет с грузом. В дальний рейс с ней лучше взять охрану.",
+        "en": "Jane Mills will handle the cargo. On a long haul, take an escort along."
+      },
+      {
+        "id": "rm0500_frag0131",
+        "role": "vendor",
+        "pool": "recommend_31",
+        "ru": "Тебе нужен Хью Белл. Слово держит. Только в земляков он стрелять не станет.",
+        "en": "Hugh Bell's a man of his word. Just don't ask him to fire on his own people."
+      },
+      {
+        "id": "rm0500_frag0132",
+        "role": "vendor",
+        "pool": "recommend_32",
+        "ru": "Ральф Вейн. Ас из асов. Меня бы больше волновало, на чьей он стороне.",
+        "en": "Ralph Vane. An ace among aces. What I'd worry about is whose side he's on."
+      },
+      {
+        "id": "rm0500_frag0133",
+        "role": "vendor",
+        "pool": "recommend_33",
+        "ru": "Эми Сато. Прикроет хоть до края Сириуса, если на обратном пути завернёшь домой к ней.",
+        "en": "Emi Sato will cover you to the edge of Sirius if you swing by her home on the way back."
+      },
+      {
+        "id": "rm0500_frag0134",
+        "role": "vendor",
+        "pool": "recommend_34",
+        "ru": "Рэн Аоки. В доках Осаки его даже ночная смена по голосу узнаёт.",
+        "en": "Ren Aoki. Even the night shift on the Osaka docks knows his voice."
+      },
+      {
+        "id": "rm0500_frag0135",
+        "role": "vendor",
+        "pool": "recommend_35",
+        "ru": "Я бы взял Кэя Мори. Любит идти впереди каравана. Первым увидит засаду.",
+        "en": "Kei Mori likes to fly ahead of the convoy. He'll be the first to spot an ambush."
+      },
+      {
+        "id": "rm0500_frag0136",
+        "role": "vendor",
+        "pool": "recommend_36",
+        "ru": "Ая Оно. Если везёшь воду на рудник, она и на обратный путь груз найдёт.",
+        "en": "Aya Ono. Take water to a mine and she'll find you a load for the trip back."
+      },
+      {
+        "id": "rm0500_frag0137",
+        "role": "vendor",
+        "pool": "recommend_37",
+        "ru": "Хару Нода. Золото с рудника под его охраной вывозят. Многое говорит о пилоте, правда?",
+        "en": "Haru Noda guards gold shipments from the mines. That tells you something about a pilot, doesn't it?"
+      },
+      {
+        "id": "rm0500_frag0138",
+        "role": "vendor",
+        "pool": "recommend_38",
+        "ru": "Син Ито. Только дай ему подойти к грузу, а там уж можешь выключать свой магнит.",
+        "en": "Shin Ito. Give him a clear run at the cargo and you can switch off your own tractor beam."
+      },
+      {
+        "id": "rm0500_frag0139",
+        "role": "vendor",
+        "pool": "recommend_39",
+        "ru": "Рика Като. Сотню караванов провела, а я от неё ни одной байки про подвиги не слышал.",
+        "en": "Rika Kato. She's escorted a hundred convoys and I've never heard her brag about a single one."
+      },
+      {
+        "id": "rm0500_frag0140",
+        "role": "vendor",
+        "pool": "recommend_40",
+        "ru": "Леон Брандт. За любую работу берётся, пока не заговоришь о Рейнланде.",
+        "en": "Leon Brandt will take just about any job until you mention Rheinland."
+      }
+    ],
+    "nodes": {
+      "home": {
+        "pool": "home",
+        "terminal": true
+      },
+      "services": {
+        "pool": "services",
+        "terminal": true
+      },
+      "yard_unknown": {
+        "pool": "yard_unknown",
+        "terminal": true
+      },
+      "yard_away_here": {
+        "pool": "yard_away_here",
+        "terminal": true
+      },
+      "yard_away_kiel": {
+        "pool": "yard_away_kiel",
+        "terminal": true
+      },
+      "yard_here": {
+        "pool": "yard_here",
+        "terminal": true
+      },
+      "yard_kiel": {
+        "pool": "yard_kiel",
+        "terminal": true
+      },
+      "point_here": {
+        "pool": "point_here",
+        "terminal": true
+      },
+      "point_kiel": {
+        "pool": "point_kiel",
+        "terminal": true
+      },
+      "before_lease": {
+        "pool": "before_lease",
+        "terminal": true
+      },
+      "leased": {
+        "pool": "leased",
+        "terminal": true
+      },
+      "gear_max": {
+        "pool": "gear_max",
+        "terminal": true
+      },
+      "gear": {
+        "pool": "gear",
+        "terminal": true
+      },
+      "pilots": {
+        "pool": "pilots",
+        "terminal": true
+      },
+      "no_pilots": {
+        "pool": "no_pilots",
+        "terminal": true
+      },
+      "trade": {
+        "pool": "trade",
+        "terminal": true
+      },
+      "parking": {
+        "pool": "parking",
+        "terminal": true
+      },
+      "jobs": {
+        "pool": "jobs",
+        "terminal": true
+      },
+      "changed": {
+        "pool": "changed",
+        "terminal": true
+      },
+      "rumor": {
+        "pool": "rumor",
+        "terminal": true
+      },
+      "yard_elsewhere": {
+        "pool": "yard_elsewhere",
+        "terminal": true
+      },
+      "contact": {
+        "pool": "contact",
+        "terminal": true
+      },
+      "parking_full": {
+        "pool": "parking_full",
+        "terminal": true
+      },
+      "jobs_busy": {
+        "pool": "jobs_busy",
+        "terminal": true
+      },
+      "jobs_empty": {
+        "pool": "jobs_empty",
+        "terminal": true
+      },
+      "hire": {
+        "pool": "hire",
+        "terminal": true
+      },
+      "referral": {
+        "pool": "referral",
+        "terminal": true
+      },
+      "recommend_01": {
+        "pool": "recommend_01",
+        "terminal": true
+      },
+      "recommend_02": {
+        "pool": "recommend_02",
+        "terminal": true
+      },
+      "recommend_03": {
+        "pool": "recommend_03",
+        "terminal": true
+      },
+      "recommend_04": {
+        "pool": "recommend_04",
+        "terminal": true
+      },
+      "recommend_05": {
+        "pool": "recommend_05",
+        "terminal": true
+      },
+      "recommend_06": {
+        "pool": "recommend_06",
+        "terminal": true
+      },
+      "recommend_07": {
+        "pool": "recommend_07",
+        "terminal": true
+      },
+      "recommend_08": {
+        "pool": "recommend_08",
+        "terminal": true
+      },
+      "recommend_09": {
+        "pool": "recommend_09",
+        "terminal": true
+      },
+      "recommend_10": {
+        "pool": "recommend_10",
+        "terminal": true
+      },
+      "recommend_11": {
+        "pool": "recommend_11",
+        "terminal": true
+      },
+      "recommend_12": {
+        "pool": "recommend_12",
+        "terminal": true
+      },
+      "recommend_13": {
+        "pool": "recommend_13",
+        "terminal": true
+      },
+      "recommend_14": {
+        "pool": "recommend_14",
+        "terminal": true
+      },
+      "recommend_15": {
+        "pool": "recommend_15",
+        "terminal": true
+      },
+      "recommend_16": {
+        "pool": "recommend_16",
+        "terminal": true
+      },
+      "recommend_17": {
+        "pool": "recommend_17",
+        "terminal": true
+      },
+      "recommend_18": {
+        "pool": "recommend_18",
+        "terminal": true
+      },
+      "recommend_19": {
+        "pool": "recommend_19",
+        "terminal": true
+      },
+      "recommend_20": {
+        "pool": "recommend_20",
+        "terminal": true
+      },
+      "recommend_21": {
+        "pool": "recommend_21",
+        "terminal": true
+      },
+      "recommend_22": {
+        "pool": "recommend_22",
+        "terminal": true
+      },
+      "recommend_23": {
+        "pool": "recommend_23",
+        "terminal": true
+      },
+      "recommend_24": {
+        "pool": "recommend_24",
+        "terminal": true
+      },
+      "recommend_25": {
+        "pool": "recommend_25",
+        "terminal": true
+      },
+      "recommend_26": {
+        "pool": "recommend_26",
+        "terminal": true
+      },
+      "recommend_27": {
+        "pool": "recommend_27",
+        "terminal": true
+      },
+      "recommend_28": {
+        "pool": "recommend_28",
+        "terminal": true
+      },
+      "recommend_29": {
+        "pool": "recommend_29",
+        "terminal": true
+      },
+      "recommend_30": {
+        "pool": "recommend_30",
+        "terminal": true
+      },
+      "recommend_31": {
+        "pool": "recommend_31",
+        "terminal": true
+      },
+      "recommend_32": {
+        "pool": "recommend_32",
+        "terminal": true
+      },
+      "recommend_33": {
+        "pool": "recommend_33",
+        "terminal": true
+      },
+      "recommend_34": {
+        "pool": "recommend_34",
+        "terminal": true
+      },
+      "recommend_35": {
+        "pool": "recommend_35",
+        "terminal": true
+      },
+      "recommend_36": {
+        "pool": "recommend_36",
+        "terminal": true
+      },
+      "recommend_37": {
+        "pool": "recommend_37",
+        "terminal": true
+      },
+      "recommend_38": {
+        "pool": "recommend_38",
+        "terminal": true
+      },
+      "recommend_39": {
+        "pool": "recommend_39",
+        "terminal": true
+      },
+      "recommend_40": {
+        "pool": "recommend_40",
+        "terminal": true
+      }
+    },
+    "choice_sets": {},
+    "choices": {}
+  },
+  "fragments": [
+    {
+      "id": "rm0500_frag0001",
+      "role": "vendor",
+      "pool": "home",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0001.thn",
+      "sha256": "4256ab9bda73c80de8c3f821467ae719a45014053e022976c1118d0550d0910c",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0001_l001_vendor.wav",
+      "audio_sha256": "ea670f45f3b0404a51a4eca93183b810570a48a1d3d75b94aa76fb7e3c16cf5c",
+      "sound": "DX_rm0500_frag0001_l001_vendor_ru",
+      "speech_seconds": 3.0085416666666664,
+      "scene_seconds": 4.458541666666666,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Налить чего-нибудь, Трент? Или опять ищешь кого-то?"
+    },
+    {
+      "id": "rm0500_frag0002",
+      "role": "vendor",
+      "pool": "services",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0002.thn",
+      "sha256": "ef75fe612203ab9b9ff0cab59af3abb824c2fddb2e387797ad11de2ef8fd100a",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0002_l001_vendor.wav",
+      "audio_sha256": "0693aeb801f82c83802a97bad28f2f56aa341455d0d8fe0441686200d5b41da3",
+      "sound": "DX_rm0500_frag0002_l001_vendor_ru",
+      "speech_seconds": 4.267833333333333,
+      "scene_seconds": 5.717833333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Смотря что тебе нужно. Оставить корабль, найти груз или подлатать тягач?"
+    },
+    {
+      "id": "rm0500_frag0003",
+      "role": "vendor",
+      "pool": "yard_unknown",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0003.thn",
+      "sha256": "a8a9c881acd7ddf4e90fb438088da6d0486723103b0421ebee1b0d88c6d7d900",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0003_l001_vendor.wav",
+      "audio_sha256": "ab394f0bdda94ba2668d568c17655be12bc76e5d3f1e92afdcd0a4d1ebac627b",
+      "sound": "DX_rm0500_frag0003_l001_vendor_ru",
+      "speech_seconds": 4.112375,
+      "scene_seconds": 5.562375,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Про такую мастерскую пока ничего не слышал. Спросишь в следующий раз?"
+    },
+    {
+      "id": "rm0500_frag0004",
+      "role": "vendor",
+      "pool": "yard_away_here",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0004.thn",
+      "sha256": "94073c8ef9a50a7f624e5ba2bf401bbe6abca10233a09b0d7973ac6111398fbb",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0004_l001_vendor.wav",
+      "audio_sha256": "949b10b0ce5f8ab72f5a1a74097c94024dd53ee4ee36adde9e2130264d580b7f",
+      "sound": "DX_rm0500_frag0004_l001_vendor_ru",
+      "speech_seconds": 1.963375,
+      "scene_seconds": 3.413375,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Мастер ушёл в док. Загляни позже."
+    },
+    {
+      "id": "rm0500_frag0005",
+      "role": "vendor",
+      "pool": "yard_away_kiel",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0005.thn",
+      "sha256": "28f370d41bf0022dccef7875eadfa0a4b4cb3fa95622383d3744ca47ed716820",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0005_l001_vendor.wav",
+      "audio_sha256": "af52596c7ec0f80fddf33e6b8a59820cb7eeccd382a9bffdcc0f1185d08268ed",
+      "sound": "DX_rm0500_frag0005_l001_vendor_ru",
+      "speech_seconds": 4.522958333333333,
+      "scene_seconds": 5.972958333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "На Киле этим занимаются, только мастер сейчас в доке. Подожди, пока вернётся."
+    },
+    {
+      "id": "rm0500_frag0006",
+      "role": "vendor",
+      "pool": "yard_here",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0006.thn",
+      "sha256": "9c02b72291ab7a3067ab49f8af63170d45775cb3eeaf51064f0f2244a408a3c3",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0006_l001_vendor.wav",
+      "audio_sha256": "1d065f7c6f5e304b7a255ef30558a16c7952ec5a783b19206f21e9c7a34601f0",
+      "sound": "DX_rm0500_frag0006_l001_vendor_ru",
+      "speech_seconds": 6.0805,
+      "scene_seconds": 7.5305,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Да у нас здесь такой человек есть. Вон, в баре, мастер по грузовым кораблям. Подойди, скажи, на чём возишь."
+    },
+    {
+      "id": "rm0500_frag0007",
+      "role": "vendor",
+      "pool": "yard_kiel",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0007.thn",
+      "sha256": "0a9e4ccdbca00f1bd4c3c9058eb42a46acf858b0b9447df2dc0afe26926ca0f4",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0007_l001_vendor.wav",
+      "audio_sha256": "49c7b54ba11808a4703f94b477c2e9b1b174e9eb2ef434e9a26436cc20c69c05",
+      "sound": "DX_rm0500_frag0007_l001_vendor_ru",
+      "speech_seconds": 7.341958333333333,
+      "scene_seconds": 8.791958333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Лети на верфь «Киль», здесь же, в Бисмарке. В баре спроси мастера по грузовым кораблям. Он и броню усилит, и с турелями поможет."
+    },
+    {
+      "id": "rm0500_frag0008",
+      "role": "vendor",
+      "pool": "point_here",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0008.thn",
+      "sha256": "bdc264dcf9f89c163763da6ef76e94647789aa3cd398823fc619a55b8429fb39",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0008_l001_vendor.wav",
+      "audio_sha256": "cd9472332fbd0be0767702f24109b4de96721299682c8dee19d88f85f7a36b72",
+      "sound": "DX_rm0500_frag0008_l001_vendor_ru",
+      "speech_seconds": 1.8365,
+      "scene_seconds": 3.2864999999999998,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Это он. Скажи, что от меня."
+    },
+    {
+      "id": "rm0500_frag0009",
+      "role": "vendor",
+      "pool": "point_kiel",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0009.thn",
+      "sha256": "e127e67591ab9274d6ff0768824f2cb010c038e762e67cebacc26be3f1b08950",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0009_l001_vendor.wav",
+      "audio_sha256": "e8616db6922a317baae0816c5864ad68833c88426402ab5c87f5aa68151150a7",
+      "sound": "DX_rm0500_frag0009_l001_vendor_ru",
+      "speech_seconds": 2.4138333333333333,
+      "scene_seconds": 3.863833333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Киль. Открой карту Бисмарка, покажу где."
+    },
+    {
+      "id": "rm0500_frag0010",
+      "role": "vendor",
+      "pool": "before_lease",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0010.thn",
+      "sha256": "767f5640408e728cf75109eb84d2f57ab521f291a67ee0f68528f5ad7ee8c75d",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0010_l001_vendor.wav",
+      "audio_sha256": "ed30cc8ff21ec2edab1abd4d56c42c5d36d5388fa979476c275672809b752148",
+      "sound": "DX_rm0500_frag0010_l001_vendor_ru",
+      "speech_seconds": 7.440958333333334,
+      "scene_seconds": 8.890958333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Тогда скажи, какую модель собираешься брать. Улучшить её можешь заранее. Когда получишь право на выдачу, всё уже будет стоять."
+    },
+    {
+      "id": "rm0500_frag0011",
+      "role": "vendor",
+      "pool": "leased",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0011.thn",
+      "sha256": "e1180057a84bf2a60511dba7e3c8a27df34858127c683520565c7476bc8e0275",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0011_l001_vendor.wav",
+      "audio_sha256": "871ef547350ccdb5aad166e4e2c7ccdd79eef7ed1575e5c799d12dc9c12e9851",
+      "sound": "DX_rm0500_frag0011_l001_vendor_ru",
+      "speech_seconds": 6.713416666666666,
+      "scene_seconds": 8.163416666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Оставь его там. Мастер запишет заказ, бригада сама доберётся. В следующий раз тебе уже выдадут машину с доработкой."
+    },
+    {
+      "id": "rm0500_frag0012",
+      "role": "vendor",
+      "pool": "gear_max",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0012.thn",
+      "sha256": "005d480a2c3d5db762503729a0e8350df164c1c47b4321f5cfbf844aac223b2c",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0012_l001_vendor.wav",
+      "audio_sha256": "f6865a0961fcf372048d8c4c837cb7027907a538f044b8752419bbe625b71e2b",
+      "sound": "DX_rm0500_frag0012_l001_vendor_ru",
+      "speech_seconds": 4.798041666666666,
+      "scene_seconds": 6.2480416666666665,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "На твоей машине уже и броня, и турели по высшему разряду. Спроси про другую модель."
+    },
+    {
+      "id": "rm0500_frag0013",
+      "role": "vendor",
+      "pool": "gear",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0013.thn",
+      "sha256": "d41f23988ebf3a96da6de21f38818a975668fd156b532eed7fa77fc35e5c668c",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0013_l001_vendor.wav",
+      "audio_sha256": "2011767b4e776bcdb87b41bd1a43ef4ca5667120183ebc0bb0d2ad85b1e727cf",
+      "sound": "DX_rm0500_frag0013_l001_vendor_ru",
+      "speech_seconds": 8.173375,
+      "scene_seconds": 9.623375000000001,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Броню и турели. С поездом удобно. Берёшь броню для локомотива, она и сцепку прикроет, сколько вагонов ни возьми. А турели ставят на сам тягач."
+    },
+    {
+      "id": "rm0500_frag0014",
+      "role": "vendor",
+      "pool": "pilots",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0014.thn",
+      "sha256": "e3b73bb33ad1bf2b0d32f7dd5a4a9f7b24b6bb71e361a59655e945dbede36058",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0014_l001_vendor.wav",
+      "audio_sha256": "608322723550cd6e79d22e10c509921b2cc0f8593feaf2a9c1c00ef3a4c3ce54",
+      "sound": "DX_rm0500_frag0014_l001_vendor_ru",
+      "speech_seconds": 2.6677916666666666,
+      "scene_seconds": 4.117791666666666,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Тебе охрану или человека с хорошим магнитом?"
+    },
+    {
+      "id": "rm0500_frag0015",
+      "role": "vendor",
+      "pool": "no_pilots",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0015.thn",
+      "sha256": "60b51505d4c12b2266ff8cdb43038e5a450de844ec353652027a43108b0d9ebe",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0015_l001_vendor.wav",
+      "audio_sha256": "106847901059682f7b8a86754ed33d825a5f46af0027e87a8be4bb919811c816",
+      "sound": "DX_rm0500_frag0015_l001_vendor_ru",
+      "speech_seconds": 3.0345,
+      "scene_seconds": 4.4845,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Пока никого подходящего. Спросишь о другой работе?"
+    },
+    {
+      "id": "rm0500_frag0016",
+      "role": "vendor",
+      "pool": "trade",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0016.thn",
+      "sha256": "261069bbc015f22249693416568fecadc5a50c3709fe43bc9f738bc496935cc8",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0016_l001_vendor.wav",
+      "audio_sha256": "47c2937bd48a44c6cb8f82e1a5be305d767751a468d1973a80727d4f3bf968ab",
+      "sound": "DX_rm0500_frag0016_l001_vendor_ru",
+      "speech_seconds": 5.196291666666666,
+      "scene_seconds": 6.6462916666666665,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Начни с торговца. Спроси о лицензии, затем о выдаче транспорта. А уже потом выбирай рейс."
+    },
+    {
+      "id": "rm0500_frag0017",
+      "role": "vendor",
+      "pool": "parking",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0017.thn",
+      "sha256": "af92ed0ca76268f63a7400ded5d838c32649494b7ca66f0222145e1b07cddafb",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0017_l001_vendor.wav",
+      "audio_sha256": "3999d80e4b34a0aae44072b8750466b8db625723353bca98e3b2332cd29d10d1",
+      "sound": "DX_rm0500_frag0017_l001_vendor_ru",
+      "speech_seconds": 5.288166666666666,
+      "scene_seconds": 6.738166666666666,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Поговори с комендантом насчёт стоянки. Узнай, есть ли свободное место для твоего корабля."
+    },
+    {
+      "id": "rm0500_frag0018",
+      "role": "vendor",
+      "pool": "jobs",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0018.thn",
+      "sha256": "9a06729e4313b09f918ca129ddb14daaf9af0e419cf29dcea6ade3082d74b47d",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0018_l001_vendor.wav",
+      "audio_sha256": "58da800f50eee2bd8754ecdd7bd9b718418b96c73d539dc8e8e35cfe963125dc",
+      "sound": "DX_rm0500_frag0018_l001_vendor_ru",
+      "speech_seconds": 4.998125,
+      "scene_seconds": 6.448125,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Посмотри доску объявлений и поговори с посетителями. За перевозками иди к торговцу."
+    },
+    {
+      "id": "rm0500_frag0019",
+      "role": "vendor",
+      "pool": "changed",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0019.thn",
+      "sha256": "7ec8773ad7a2981612815b09725ca56a16ceb7fcd8c372729c4a77cd0af262d6",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0019_l001_vendor.wav",
+      "audio_sha256": "17006fa1ba636a25e20a9afd9d475e03679743352821d80e640470e09c3b6288",
+      "sound": "DX_rm0500_frag0019_l001_vendor_ru",
+      "speech_seconds": 5.903125,
+      "scene_seconds": 7.353125,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Теперь можно нанять пилота на несколько часов. А насчёт доработки транспорта спроси меня отдельно."
+    },
+    {
+      "id": "rm0500_frag0020",
+      "role": "vendor",
+      "pool": "rumor",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0020.thn",
+      "sha256": "38e6664f7282995eea1b97dbd131e06da19b348424859cebcd7ef561c6adcf34",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0020_l001_vendor.wav",
+      "audio_sha256": "26716b95d2459c8d88ec5537f5fcf36862dd3e4d8ea9f4373c2a400cb6e0abed",
+      "sound": "DX_rm0500_frag0020_l001_vendor_ru",
+      "speech_seconds": 1.9854583333333333,
+      "scene_seconds": 3.435458333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Тебя интересуют местные слухи?"
+    },
+    {
+      "id": "rm0500_frag0021",
+      "role": "vendor",
+      "pool": "yard_elsewhere",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0021.thn",
+      "sha256": "28860179b1fa8e1a0d40e3931f10b067edc5aad642902393f2a35aa1c81aced7",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0021_l001_vendor.wav",
+      "audio_sha256": "2e36cc03b09d8b8471075f524c59b13bb79148cedb40746ff00d0973e907a448",
+      "sound": "DX_rm0500_frag0021_l001_vendor_ru",
+      "speech_seconds": 4.138416666666667,
+      "scene_seconds": 5.588416666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Тебе на верфь. В баре спроси, кто у них занимается грузовыми кораблями."
+    },
+    {
+      "id": "rm0500_frag0022",
+      "role": "vendor",
+      "pool": "contact",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0022.thn",
+      "sha256": "c517d0c0973be6685077e681334871a8b2390c1ecc49eceef92df536ee6f2711",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0022_l001_vendor.wav",
+      "audio_sha256": "5ac88e2e5c701042b55b4552159e50cf86f1a5d72c052e669a3dbd983249bc4a",
+      "sound": "DX_rm0500_frag0022_l001_vendor_ru",
+      "speech_seconds": 5.497125,
+      "scene_seconds": 6.947125,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Вы же уже летали вместе. Открой список знакомых пилотов. Отсюда можно договориться о встрече."
+    },
+    {
+      "id": "rm0500_frag0023",
+      "role": "vendor",
+      "pool": "parking_full",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0023.thn",
+      "sha256": "3f023c9a859969ce7fdfdbaf6c6fcc57a249bda3c2bc6e6e5a8c10f3b4518d8f",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0023_l001_vendor.wav",
+      "audio_sha256": "0cd7d1a99484a98eb499832c2f5ae7a70d60debf3a8e9d6f0062daa046e423d6",
+      "sound": "DX_rm0500_frag0023_l001_vendor_ru",
+      "speech_seconds": 5.105333333333333,
+      "scene_seconds": 6.5553333333333335,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Свободных мест у тебя не осталось. Спроси коменданта, где ещё можно поставить корабль."
+    },
+    {
+      "id": "rm0500_frag0024",
+      "role": "vendor",
+      "pool": "jobs_busy",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0024.thn",
+      "sha256": "2271db8f3a6c9f130294c8479f1f91c16620a4ddba0e1c9a549f4852ef379798",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0024_l001_vendor.wav",
+      "audio_sha256": "4066e6350dac111c8c2ad62ec775b9895d78bd2bdf4dde860d15d105a02a93fc",
+      "sound": "DX_rm0500_frag0024_l001_vendor_ru",
+      "speech_seconds": 2.9903333333333335,
+      "scene_seconds": 4.440333333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "У тебя уже есть заказ, Трент. Сначала закончи с ним."
+    },
+    {
+      "id": "rm0500_frag0025",
+      "role": "vendor",
+      "pool": "jobs_empty",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0025.thn",
+      "sha256": "0bdb4362c10579c1b4c9e9f94f7da483f0150ace85917064a70d6e6ae53c3d96",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0025_l001_vendor.wav",
+      "audio_sha256": "36c0e27e80b9d743234ec278ed09b33d3bce760540ff1a0153be89586c331fe6",
+      "sound": "DX_rm0500_frag0025_l001_vendor_ru",
+      "speech_seconds": 3.95925,
+      "scene_seconds": 5.40925,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Сегодня на доске пусто. Поспрашивай в баре, вдруг кому нужна помощь."
+    },
+    {
+      "id": "rm0500_frag0026",
+      "role": "vendor",
+      "pool": "hire",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0026.thn",
+      "sha256": "b30e97d1a496a6ef37bc9f9e3a50ee3843e83165eced4a7b9c35b0404494678f",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0026_l001_vendor.wav",
+      "audio_sha256": "8ed02c2acaf0f1486beec2a19959074156f1abc3cd60d64182e279194878399a",
+      "sound": "DX_rm0500_frag0026_l001_vendor_ru",
+      "speech_seconds": 5.828541666666666,
+      "scene_seconds": 7.2785416666666665,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Сразу договорись, на сколько часов летите. И узнай, по ком твой ведомый ни за что не станет стрелять."
+    },
+    {
+      "id": "rm0500_frag0027",
+      "role": "vendor",
+      "pool": "referral",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0027.thn",
+      "sha256": "2057b57d7e86d27b704927005d619548826340c595766e3a235cb42804954d70",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0027_l001_vendor.wav",
+      "audio_sha256": "79595f9e944b453de8ebeab59202b25419162bf00389a7ba9b0c3527f53a86b8",
+      "sound": "DX_rm0500_frag0027_l001_vendor_ru",
+      "speech_seconds": 2.878625,
+      "scene_seconds": 4.328625,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Есть у меня один контакт. Вот, запиши, где искать."
+    },
+    {
+      "id": "rm0500_frag0101",
+      "role": "vendor",
+      "pool": "recommend_01",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0101.thn",
+      "sha256": "05aae2304b1e09daccfa9908d6e020f344935207a7b73611bacb916ada260ca3",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0101_l001_vendor.wav",
+      "audio_sha256": "5096aa5563a388af311d4cd28d64ce9e12f225df7c3834b81422ffa76e907e43",
+      "sound": "DX_rm0500_frag0101_l001_vendor_ru",
+      "speech_seconds": 5.586041666666667,
+      "scene_seconds": 7.036041666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Марта Фосс. Если скажет, что прикроет, так и будет. За границей Рейнланда она только долго не выдержит."
+    },
+    {
+      "id": "rm0500_frag0102",
+      "role": "vendor",
+      "pool": "recommend_02",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0102.thn",
+      "sha256": "183143a02e853d06f0c101705891f1457c6531bfc2a65fc7bcdecb9a6721fe7e",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0102_l001_vendor.wav",
+      "audio_sha256": "66d3dc96f2671a0bb096cf3203b9a65c6b9cc0f77f545c400900d6a33015695c",
+      "sound": "DX_rm0500_frag0102_l001_vendor_ru",
+      "speech_seconds": 4.643958333333333,
+      "scene_seconds": 6.093958333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Пауль Дорн. Я ему однажды доверил ящик старого вина. Ни одной разбитой бутылки."
+    },
+    {
+      "id": "rm0500_frag0103",
+      "role": "vendor",
+      "pool": "recommend_03",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0103.thn",
+      "sha256": "a9f044275adc228b81ecd9c01f516629abe9a30fcf2a2d484b15caf058a03e9b",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0103_l001_vendor.wav",
+      "audio_sha256": "473fd76939f5642d9204a191d419c6c3698b9ee4ffd3d3984794f8d511c503d7",
+      "sound": "DX_rm0500_frag0103_l001_vendor_ru",
+      "speech_seconds": 4.309833333333334,
+      "scene_seconds": 5.759833333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Эрик Шталь стреляет что надо. Сколько стоит твой груз, я бы ему не говорил."
+    },
+    {
+      "id": "rm0500_frag0104",
+      "role": "vendor",
+      "pool": "recommend_04",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0104.thn",
+      "sha256": "a0feecc86a2ad97c8ec00b519c27e9cb98ee3324904d6d249de552a3eadc103c",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0104_l001_vendor.wav",
+      "audio_sha256": "feda5d8545d119010f580f5711bb13e8a9652bc1fddf7f4ffc23e1e556d4a847",
+      "sound": "DX_rm0500_frag0104_l001_vendor_ru",
+      "speech_seconds": 4.3805,
+      "scene_seconds": 5.8305,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Клара Кун возьмётся за погрузку. Только сразу скажи, когда возвращаешься."
+    },
+    {
+      "id": "rm0500_frag0105",
+      "role": "vendor",
+      "pool": "recommend_05",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0105.thn",
+      "sha256": "250f3e05eedd2f6930c5f1a511600c130d739203a056103334b61062d776d367",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0105_l001_vendor.wav",
+      "audio_sha256": "3a87c8820fdd29718cbaf1eaa609be8b91a147b97c807ef21a357d847405d625",
+      "sound": "DX_rm0500_frag0105_l001_vendor_ru",
+      "speech_seconds": 6.27325,
+      "scene_seconds": 7.72325,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Отто Хельм. Среди обломков он полный контейнер за версту чует. Сразу договорись, кому находка достанется."
+    },
+    {
+      "id": "rm0500_frag0106",
+      "role": "vendor",
+      "pool": "recommend_06",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0106.thn",
+      "sha256": "d614b1a59c37293b115a6877d8ecba9f7248de2a639ec3f99157369af5dee014",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0106_l001_vendor.wav",
+      "audio_sha256": "569baab3da00a71aa73e9ef4fdc8f3804861fbb6bf69fb5977675477428f6a8f",
+      "sound": "DX_rm0500_frag0106_l001_vendor_ru",
+      "speech_seconds": 3.6779166666666665,
+      "scene_seconds": 5.127916666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Йонас Берг. У него даже последний вагон всегда под присмотром."
+    },
+    {
+      "id": "rm0500_frag0107",
+      "role": "vendor",
+      "pool": "recommend_07",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0107.thn",
+      "sha256": "aeff376d381014ed4e07a99a29a711d7c55a5b014ddbd9f65f9bc8f995839112",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0107_l001_vendor.wav",
+      "audio_sha256": "3ef6b3a38cf97c850eb987b1d2dfd5c96920d520128b8d229a09865cebb310d9",
+      "sound": "DX_rm0500_frag0107_l001_vendor_ru",
+      "speech_seconds": 4.785791666666666,
+      "scene_seconds": 6.235791666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Ульрика Райн любит горячие рейсы. Только сначала погляди, чей у неё герб на борту."
+    },
+    {
+      "id": "rm0500_frag0108",
+      "role": "vendor",
+      "pool": "recommend_08",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0108.thn",
+      "sha256": "f7bccb02994bed364f44795ed6f0f9e9117b8f763e7a48b44081e97761658615",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0108_l001_vendor.wav",
+      "audio_sha256": "4b3ea28b896f45e7dc8004263674d4d3710929ffd72108fbe0bd7f5ca7146a88",
+      "sound": "DX_rm0500_frag0108_l001_vendor_ru",
+      "speech_seconds": 4.511208333333333,
+      "scene_seconds": 5.961208333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Армин Зайдель. Был бы у меня свой караван в Рейнланде, я бы доверил его Армину."
+    },
+    {
+      "id": "rm0500_frag0109",
+      "role": "vendor",
+      "pool": "recommend_09",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0109.thn",
+      "sha256": "8f6dd809fc1be67548c913cebdbb9060a9bb52736bea88c7b49d3ee04ac74d84",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0109_l001_vendor.wav",
+      "audio_sha256": "87172db0d9b4d162973e36e6553f59d5963fbad0b43277257547ae194db31069",
+      "sound": "DX_rm0500_frag0109_l001_vendor_ru",
+      "speech_seconds": 5.0355,
+      "scene_seconds": 6.4855,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Нора Эккерт. В доках у неё всё спорится. Только ей ещё к брату в мастерскую успеть надо."
+    },
+    {
+      "id": "rm0500_frag0110",
+      "role": "vendor",
+      "pool": "recommend_10",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0110.thn",
+      "sha256": "f7b7138a911b62cc8e4821487b9c03239ccb97d81037e43e89ca93cc834620d2",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0110_l001_vendor.wav",
+      "audio_sha256": "d55fd71f51c3bebf53eb2073d038ed320871581e0af299a986836c245273436e",
+      "sound": "DX_rm0500_frag0110_l001_vendor_ru",
+      "speech_seconds": 4.282666666666667,
+      "scene_seconds": 5.732666666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Знаешь Феликса Гана? Если есть два маршрута, он полетит туда, где пираты."
+    },
+    {
+      "id": "rm0500_frag0111",
+      "role": "vendor",
+      "pool": "recommend_11",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0111.thn",
+      "sha256": "0eff28db93ff7ff6ee2e626175f833ec145057a409262e818474a5b8fb10fcf6",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0111_l001_vendor.wav",
+      "audio_sha256": "4948472eb147ca9d96191925bd3bd2de98a4571cd3b5d0955f8cc56c35d95743",
+      "sound": "DX_rm0500_frag0111_l001_vendor_ru",
+      "speech_seconds": 4.776166666666667,
+      "scene_seconds": 6.226166666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Лотта Керн. Сегодня грузит, завтра прикрывает. И ни разу не спросила, что в ящиках."
+    },
+    {
+      "id": "rm0500_frag0112",
+      "role": "vendor",
+      "pool": "recommend_12",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0112.thn",
+      "sha256": "d547eedc7557b0a96c0509cadb8f27cac495eeec1177424f2cc3a558de9e6670",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0112_l001_vendor.wav",
+      "audio_sha256": "62b7cb4a452f31a8c4fc3ccc60f78dbbdb7abe5eca0b7422ea7edb0d3249cbd7",
+      "sound": "DX_rm0500_frag0112_l001_vendor_ru",
+      "speech_seconds": 4.34775,
+      "scene_seconds": 5.79775,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Ян Кох. Грузить умеет. Только не вздумай оставить его за тридевять земель."
+    },
+    {
+      "id": "rm0500_frag0113",
+      "role": "vendor",
+      "pool": "recommend_13",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0113.thn",
+      "sha256": "8281c918250186338054f5ce844cac37478782ae6937a4c59ce8b16ff2386c78",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0113_l001_vendor.wav",
+      "audio_sha256": "1cb6ff1bba88294069f6fa3cca3bf47c89883021536468c39fe0cc817d21ef69",
+      "sound": "DX_rm0500_frag0113_l001_vendor_ru",
+      "speech_seconds": 4.042416666666667,
+      "scene_seconds": 5.492416666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Макс Вайс. К моменту посадки у него уже и груз собран, и приёмщик ждёт."
+    },
+    {
+      "id": "rm0500_frag0114",
+      "role": "vendor",
+      "pool": "recommend_14",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0114.thn",
+      "sha256": "5382a21b3800b899f7eed90284f3baf7c8cee559048ef5819396bd537f27c9fe",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0114_l001_vendor.wav",
+      "audio_sha256": "893aaf46f6b3eda895e48e5eb16b994531336988ba7765fc16e1646fb06c9dcc",
+      "sound": "DX_rm0500_frag0114_l001_vendor_ru",
+      "speech_seconds": 4.193458333333333,
+      "scene_seconds": 5.643458333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Инга Фальк. Ей и охрана по плечу, и погрузка. А вот в долг она не работает."
+    },
+    {
+      "id": "rm0500_frag0115",
+      "role": "vendor",
+      "pool": "recommend_15",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0115.thn",
+      "sha256": "a701f8ca4f1cafff8186037389fb7907ac77b7b92f53f70fb347aeb977a49264",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0115_l001_vendor.wav",
+      "audio_sha256": "24f0e4b57ccf0a5483bf8d3505990442b44f040130864f2398671caa752fbcbf",
+      "sound": "DX_rm0500_frag0115_l001_vendor_ru",
+      "speech_seconds": 3.960916666666667,
+      "scene_seconds": 5.410916666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Юлиан Вольф. Поставь его справа и можешь за этот борт не переживать."
+    },
+    {
+      "id": "rm0500_frag0116",
+      "role": "vendor",
+      "pool": "recommend_16",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0116.thn",
+      "sha256": "42146982a3cbe021d1b5841df7878205f5b1b98cbbc293d36cdf490fa9fb46a4",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0116_l001_vendor.wav",
+      "audio_sha256": "48a49550a7d6206956b029ac26f96ae919574a07def337513697e2f03c7765ca",
+      "sound": "DX_rm0500_frag0116_l001_vendor_ru",
+      "speech_seconds": 3.8180833333333335,
+      "scene_seconds": 5.268083333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Лин Райс за любую работу возьмётся. Только при ней о делах потише."
+    },
+    {
+      "id": "rm0500_frag0117",
+      "role": "vendor",
+      "pool": "recommend_17",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0117.thn",
+      "sha256": "26436d1cdef19f2f8dd1548b403ca5fcb73a8a338dca2adcb91e90632d554af0",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0117_l001_vendor.wav",
+      "audio_sha256": "7729703ca43f73811e148598d9c4078c2264bbe07c7adfe0aa9d2c56325c970c",
+      "sound": "DX_rm0500_frag0117_l001_vendor_ru",
+      "speech_seconds": 3.150625,
+      "scene_seconds": 4.600624999999999,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Джун Прайс. На складе ей скучно, а в охрану я бы её взял."
+    },
+    {
+      "id": "rm0500_frag0118",
+      "role": "vendor",
+      "pool": "recommend_18",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0118.thn",
+      "sha256": "38798a88ffb217036a06476509cd3d3808804d068900b4a674520959b5275428",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0118_l001_vendor.wav",
+      "audio_sha256": "3f695de3bb76f98c6983bf5d8a6f778a0625809cb0f82201075e9e7cbce9ca56",
+      "sound": "DX_rm0500_frag0118_l001_vendor_ru",
+      "speech_seconds": 4.5259583333333335,
+      "scene_seconds": 5.975958333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Том Блейк. Для погрузки на коротком рейсе в самый раз. Часы у него точнее моих."
+    },
+    {
+      "id": "rm0500_frag0119",
+      "role": "vendor",
+      "pool": "recommend_19",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0119.thn",
+      "sha256": "1b2e1cd342c5cec5fdc7759392b6fd89ed09bc95dc7e2eeed777edcca41e2a21",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0119_l001_vendor.wav",
+      "audio_sha256": "2caf6abddb7f6408744640c11d1341d17018aa95049eccdae59def2fec5514aa",
+      "sound": "DX_rm0500_frag0119_l001_vendor_ru",
+      "speech_seconds": 4.4825,
+      "scene_seconds": 5.9325,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Майя Коул. С пиратами управится. А вот сторговаться с ней даже мне не удалось."
+    },
+    {
+      "id": "rm0500_frag0120",
+      "role": "vendor",
+      "pool": "recommend_20",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0120.thn",
+      "sha256": "8c96a01cd64ce8a2358a49e9ab1d45139190b848d979d39b2d4aa1762ddd4d05",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0120_l001_vendor.wav",
+      "audio_sha256": "0497d05ad86d89f4caa1d70f083f3b88fb65b5405dd7e4653ad680ff22670f79",
+      "sound": "DX_rm0500_frag0120_l001_vendor_ru",
+      "speech_seconds": 4.017458333333333,
+      "scene_seconds": 5.467458333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Оуэн Марш берёт дорого. Зато из засады вытащит и тебя, и твой караван."
+    },
+    {
+      "id": "rm0500_frag0121",
+      "role": "vendor",
+      "pool": "recommend_21",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0121.thn",
+      "sha256": "a18202d4ffc6537db95f41ab63347f100ffcff80b0f5497a8a484f43668e295b",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0121_l001_vendor.wav",
+      "audio_sha256": "964ddae3691175c481403a3fcfba0f9a5b568658b82e3acc09acbc7b91e1dc4f",
+      "sound": "DX_rm0500_frag0121_l001_vendor_ru",
+      "speech_seconds": 4.69125,
+      "scene_seconds": 6.14125,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Рой Бёрк. Спроси, на кого он вчера работал. Если ответит, потом и мне расскажешь."
+    },
+    {
+      "id": "rm0500_frag0122",
+      "role": "vendor",
+      "pool": "recommend_22",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0122.thn",
+      "sha256": "721fc85fae4a7b8136a5041c6681e6ac3efc7cd4153414de8c78dc4505b13ce6",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0122_l001_vendor.wav",
+      "audio_sha256": "8494aa8d72398f78ba0b6e30fc2814be7239c4b715da2846931eec03921cc59f",
+      "sound": "DX_rm0500_frag0122_l001_vendor_ru",
+      "speech_seconds": 4.677958333333334,
+      "scene_seconds": 6.127958333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Лиза Грант. Если везёшь что-нибудь хрупкое, спроси Лизу. Она с грузом аккуратна."
+    },
+    {
+      "id": "rm0500_frag0123",
+      "role": "vendor",
+      "pool": "recommend_23",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0123.thn",
+      "sha256": "a57b68864b817746275968092d209560431fec99d7dcf8fd990bca92429fb6ff",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0123_l001_vendor.wav",
+      "audio_sha256": "13bff9fd13cbc007250cc238b246155798f87f46d6251fb7576a028ba38f0b30",
+      "sound": "DX_rm0500_frag0123_l001_vendor_ru",
+      "speech_seconds": 5.0985,
+      "scene_seconds": 6.5485,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Нил Парк. До ближайшего фрипорта и с грузом поможет, и прикроет. Дальше уж как поладите."
+    },
+    {
+      "id": "rm0500_frag0124",
+      "role": "vendor",
+      "pool": "recommend_24",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0124.thn",
+      "sha256": "edf4d0f1d245af8030e16fbf26d33f736acae899421ee10df05ee31ccd61edbf",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0124_l001_vendor.wav",
+      "audio_sha256": "af4e4c33e44d63568bc84caa1d925f9104458d5d2fb08c42df12ea22de92b3b4",
+      "sound": "DX_rm0500_frag0124_l001_vendor_ru",
+      "speech_seconds": 3.890458333333333,
+      "scene_seconds": 5.340458333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Рут Уэст из портовых. Видел бы ты, как быстро она загружает состав."
+    },
+    {
+      "id": "rm0500_frag0125",
+      "role": "vendor",
+      "pool": "recommend_25",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0125.thn",
+      "sha256": "b5ed54eb9fd46fc8c9d419c94aa86caf01ed2febd21c52328383c906d1baa60f",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0125_l001_vendor.wav",
+      "audio_sha256": "bd79d020ba312990330b29ced056ff9fcac14413309f79df8c6c5f1279644b6c",
+      "sound": "DX_rm0500_frag0125_l001_vendor_ru",
+      "speech_seconds": 4.797166666666667,
+      "scene_seconds": 6.247166666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Джек Хейл любит охранять богатые караваны. Я бы на твоём месте следил за ним в оба."
+    },
+    {
+      "id": "rm0500_frag0126",
+      "role": "vendor",
+      "pool": "recommend_26",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0126.thn",
+      "sha256": "1eb1020d24d6dc75229bc9035570f1570349ec88ce4c61a2fe6845175387d2c9",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0126_l001_vendor.wav",
+      "audio_sha256": "eaec19dd6f5076edc94e8f0ad31fd6ede5158ff01255dedb9b717173ca7ba67c",
+      "sound": "DX_rm0500_frag0126_l001_vendor_ru",
+      "speech_seconds": 4.260666666666666,
+      "scene_seconds": 5.710666666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Ада Шоу. В бою не подведёт. А за погрузкой сразу иди к кому-нибудь другому."
+    },
+    {
+      "id": "rm0500_frag0127",
+      "role": "vendor",
+      "pool": "recommend_27",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0127.thn",
+      "sha256": "c493b593d66a1ddd8b93753135ae7580b2347908610250bdc6bcffbd031e4c10",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0127_l001_vendor.wav",
+      "audio_sha256": "2ab168b281e7bff0bb48614ac7f3691e081a40a93383dfc26d8974466a3a39fa",
+      "sound": "DX_rm0500_frag0127_l001_vendor_ru",
+      "speech_seconds": 3.811958333333333,
+      "scene_seconds": 5.261958333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Бен Уорд. В какой порт ни прилетишь, он уже знает местные порядки."
+    },
+    {
+      "id": "rm0500_frag0128",
+      "role": "vendor",
+      "pool": "recommend_28",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0128.thn",
+      "sha256": "a3469b854e172b0ec3036dea6f81db9957dbbffbbccc60bb007e48cc35d56f8d",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0128_l001_vendor.wav",
+      "audio_sha256": "a6e1563fca1528cdaf168218952d0c9a261e86a058682afe1b614faaf950cb5a",
+      "sound": "DX_rm0500_frag0128_l001_vendor_ru",
+      "speech_seconds": 3.9125833333333335,
+      "scene_seconds": 5.362583333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Дэвид Рид. Чем больше у тебя пустых вагонов, тем шире у него улыбка."
+    },
+    {
+      "id": "rm0500_frag0129",
+      "role": "vendor",
+      "pool": "recommend_29",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0129.thn",
+      "sha256": "58333f31829734bc5395942530b54d1c6a5e5edc020edb863f054d93442e9f0a",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0129_l001_vendor.wav",
+      "audio_sha256": "e97d1bacbcb5d27790c5f1b32165d7b3c207c11674f10ff529a95f950795bf2c",
+      "sound": "DX_rm0500_frag0129_l001_vendor_ru",
+      "speech_seconds": 4.660458333333334,
+      "scene_seconds": 6.110458333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Элис Дрейк. Пилот опытный. Сначала она захочет взглянуть, на чём ты сам летаешь."
+    },
+    {
+      "id": "rm0500_frag0130",
+      "role": "vendor",
+      "pool": "recommend_30",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0130.thn",
+      "sha256": "e52c159852e47b63146f25c5ccbd7a19f45c23299cc6d2957dbdf57c8e1e249c",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0130_l001_vendor.wav",
+      "audio_sha256": "5daa1712d011b73ebd9892a61550e7976b2a9bc1c9fe26b63169fc2f61d8979d",
+      "sound": "DX_rm0500_frag0130_l001_vendor_ru",
+      "speech_seconds": 4.047791666666667,
+      "scene_seconds": 5.497791666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Джейн Миллс поможет с грузом. В дальний рейс с ней лучше взять охрану."
+    },
+    {
+      "id": "rm0500_frag0131",
+      "role": "vendor",
+      "pool": "recommend_31",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0131.thn",
+      "sha256": "cbe440993215ce40aa9495d015b8302d015fbb46fa0bc5f9fbf71a4c2f87d2e9",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0131_l001_vendor.wav",
+      "audio_sha256": "fdf0b9ad97fe4829d76289df677debc17d30a67a20bbca898e3f8350b158984a",
+      "sound": "DX_rm0500_frag0131_l001_vendor_ru",
+      "speech_seconds": 4.338333333333333,
+      "scene_seconds": 5.788333333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Тебе нужен Хью Белл. Слово держит. Только в земляков он стрелять не станет."
+    },
+    {
+      "id": "rm0500_frag0132",
+      "role": "vendor",
+      "pool": "recommend_32",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0132.thn",
+      "sha256": "7da799e0aa55e238cf3e251ea8d7c0df2cf56d1c80b34d6afe6b1be5c7479e4b",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0132_l001_vendor.wav",
+      "audio_sha256": "bae852794d1b061e7a638d200d9407d4daec1e964066c55b92a206ec09cee847",
+      "sound": "DX_rm0500_frag0132_l001_vendor_ru",
+      "speech_seconds": 3.88325,
+      "scene_seconds": 5.3332500000000005,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Ральф Вейн. Ас из асов. Меня бы больше волновало, на чьей он стороне."
+    },
+    {
+      "id": "rm0500_frag0133",
+      "role": "vendor",
+      "pool": "recommend_33",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0133.thn",
+      "sha256": "8c915a6a66b1071773b8d06ff16efab89918deeaf870fa2902c6575c54dcfcee",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0133_l001_vendor.wav",
+      "audio_sha256": "b1536ba0666d72906042b260c6ddb913b569a523d123701c18b1c456dba20162",
+      "sound": "DX_rm0500_frag0133_l001_vendor_ru",
+      "speech_seconds": 4.947666666666667,
+      "scene_seconds": 6.397666666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Эми Сато. Прикроет хоть до края Сириуса, если на обратном пути завернёшь домой к ней."
+    },
+    {
+      "id": "rm0500_frag0134",
+      "role": "vendor",
+      "pool": "recommend_34",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0134.thn",
+      "sha256": "7c718a605f4e974b4805edbdb819b144a7f82e55d3e559615a9bd2d17455fced",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0134_l001_vendor.wav",
+      "audio_sha256": "743f9ce8c073f4421dd4cd5b863fd9eab92c0d29b829103ba6e5b70cd6ee1502",
+      "sound": "DX_rm0500_frag0134_l001_vendor_ru",
+      "speech_seconds": 3.641958333333333,
+      "scene_seconds": 5.091958333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Рэн Аоки. В доках Осаки его даже ночная смена по голосу узнаёт."
+    },
+    {
+      "id": "rm0500_frag0135",
+      "role": "vendor",
+      "pool": "recommend_35",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0135.thn",
+      "sha256": "0f551bc19293f5859919e6d0bdf1feeb1eb8ca229a8f557e6d9a04622760ae5e",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0135_l001_vendor.wav",
+      "audio_sha256": "7f7b58c4582bf3272216597d2998724d41e881e3433dc806cf0c6dbda8605ac6",
+      "sound": "DX_rm0500_frag0135_l001_vendor_ru",
+      "speech_seconds": 4.074291666666666,
+      "scene_seconds": 5.524291666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Я бы взял Кэя Мори. Любит идти впереди каравана. Первым увидит засаду."
+    },
+    {
+      "id": "rm0500_frag0136",
+      "role": "vendor",
+      "pool": "recommend_36",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0136.thn",
+      "sha256": "79130b645841606173126699a9cf984d5b533184c8e69de7164f368df9793dbd",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0136_l001_vendor.wav",
+      "audio_sha256": "51d5d3a18139237ed3277252811c960c623c0e4613be72015b604025ab4d7455",
+      "sound": "DX_rm0500_frag0136_l001_vendor_ru",
+      "speech_seconds": 4.035916666666667,
+      "scene_seconds": 5.485916666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Ая Оно. Если везёшь воду на рудник, она и на обратный путь груз найдёт."
+    },
+    {
+      "id": "rm0500_frag0137",
+      "role": "vendor",
+      "pool": "recommend_37",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0137.thn",
+      "sha256": "44db059f243bca8de4bf5a43149e2e3d805e62e2e401d491073729a09063f89f",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0137_l001_vendor.wav",
+      "audio_sha256": "d0408d7a9413343811bb6207dcab58a5ba8cfc697faec309dfa9fbe7b742de6c",
+      "sound": "DX_rm0500_frag0137_l001_vendor_ru",
+      "speech_seconds": 4.96475,
+      "scene_seconds": 6.414750000000001,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Хару Нода. Золото с рудника под его охраной вывозят. Многое говорит о пилоте, правда?"
+    },
+    {
+      "id": "rm0500_frag0138",
+      "role": "vendor",
+      "pool": "recommend_38",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0138.thn",
+      "sha256": "6d8258fa0798f2f3c19039249a26818b9a9865ffc7b415b089030da92dc26492",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0138_l001_vendor.wav",
+      "audio_sha256": "ad4d4830f5bc3671b618f2465634810fd77d155a00aedbf3b793531f751b44c4",
+      "sound": "DX_rm0500_frag0138_l001_vendor_ru",
+      "speech_seconds": 4.481708333333334,
+      "scene_seconds": 5.931708333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Син Ито. Только дай ему подойти к грузу, а там уж можешь выключать свой магнит."
+    },
+    {
+      "id": "rm0500_frag0139",
+      "role": "vendor",
+      "pool": "recommend_39",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0139.thn",
+      "sha256": "1d1d4d0f88cf6679a5bc177a51d8ba277812e633ffeab2b8227f457ca64300c4",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0139_l001_vendor.wav",
+      "audio_sha256": "87a5a4050e628c0d9cc950e452bed6fdb1f80f20f9d49db9caaf2636e5868f7d",
+      "sound": "DX_rm0500_frag0139_l001_vendor_ru",
+      "speech_seconds": 4.828791666666667,
+      "scene_seconds": 6.278791666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Рика Като. Сотню караванов провела, а я от неё ни одной байки про подвиги не слышал."
+    },
+    {
+      "id": "rm0500_frag0140",
+      "role": "vendor",
+      "pool": "recommend_40",
+      "path": "SCRIPTS/RPG/rm0500/ru/rm0500_frag0140.thn",
+      "sha256": "63cc1e77529a1784da35c6f1ea1a76811b3a20aa47a5a89b1703e78b5c59b7fd",
+      "audio": "AUDIO/MOD/RPG/rm0500/rm0500_frag0140_l001_vendor.wav",
+      "audio_sha256": "294fe20829e6b065c9ad86fa1ead2b349f1076c6684b9176c9c772cb20cc026e",
+      "sound": "DX_rm0500_frag0140_l001_vendor_ru",
+      "speech_seconds": 4.066041666666667,
+      "scene_seconds": 5.516041666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Леон Брандт. За любую работу берётся, пока не заговоришь о Рейнланде."
+    }
+  ],
+  "gestures": [
+    {
+      "role": "vendor",
+      "step": 0,
+      "path": "SCRIPTS/RPG/rm0500/gestures/vendor_01.thn",
+      "duration": 14.4,
+      "sha256": "8d2d3804c51e7b487307962abff7fa97b24cf5c4daf72704c866c4f353e03b5e"
+    },
+    {
+      "role": "vendor",
+      "step": 1,
+      "path": "SCRIPTS/RPG/rm0500/gestures/vendor_02.thn",
+      "duration": 10.15,
+      "sha256": "1ff581d93a0452b46e0dfce9d8cde1852494c68e15989a5e1dcbc88738a97eb4"
+    },
+    {
+      "role": "vendor",
+      "step": 2,
+      "path": "SCRIPTS/RPG/rm0500/gestures/vendor_03.thn",
+      "duration": 10.15,
+      "sha256": "5e99963535af8c8e7cc6e82849548131d4ce5d7eb33a644d59757943106ee227"
+    },
+    {
+      "role": "vendor",
+      "step": 3,
+      "path": "SCRIPTS/RPG/rm0500/gestures/vendor_04.thn",
+      "duration": 14.4,
+      "sha256": "8d2d3804c51e7b487307962abff7fa97b24cf5c4daf72704c866c4f353e03b5e"
+    },
+    {
+      "role": "vendor",
+      "step": 4,
+      "path": "SCRIPTS/RPG/rm0500/gestures/vendor_05.thn",
+      "duration": 10.15,
+      "sha256": "1ff581d93a0452b46e0dfce9d8cde1852494c68e15989a5e1dcbc88738a97eb4"
+    },
+    {
+      "role": "vendor",
+      "step": 5,
+      "path": "SCRIPTS/RPG/rm0500/gestures/vendor_06.thn",
+      "duration": 10.15,
+      "sha256": "5e99963535af8c8e7cc6e82849548131d4ce5d7eb33a644d59757943106ee227"
+    },
+    {
+      "role": "vendor",
+      "step": 6,
+      "path": "SCRIPTS/RPG/rm0500/gestures/vendor_07.thn",
+      "duration": 10.4,
+      "sha256": "14ba40f75180cd47a95498ed7f2b078c203419812db2e700f7446296a01b8c53"
+    },
+    {
+      "role": "vendor",
+      "step": 7,
+      "path": "SCRIPTS/RPG/rm0500/gestures/vendor_08.thn",
+      "duration": 10.4,
+      "sha256": "819abfc78437e15e64fa466004af583d860f853b3b0ffc379fa9dd61da01785f"
+    }
+  ],
+  "gesture_sequence": "SEQUENCE_MALE_STAND_RHAND_ALT2"
+}

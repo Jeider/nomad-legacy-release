@@ -1,0 +1,335 @@
+[Sound]
+nickname = DX_rm0502_frag0001_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0001_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0004_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0004_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0007_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0007_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0009_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0009_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0011_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0011_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0014_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0014_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0016_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0016_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0017_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0017_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0019_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0019_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0022_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0022_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0024_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0024_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0026_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0026_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0029_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0029_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0030_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0030_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0033_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0033_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0036_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0036_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0039_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0039_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0101_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0101_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0102_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0102_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0103_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0103_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0104_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0104_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0105_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0105_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0106_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0106_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0107_l001_vendor_en
+type = voice
+attenuation = 0
+file = AUDIO\MOD_ENG\RPG\rm0502\rm0502_frag0107_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0001_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0001_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0004_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0004_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0007_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0007_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0009_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0009_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0011_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0011_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0014_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0014_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0016_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0016_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0017_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0017_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0019_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0019_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0022_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0022_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0024_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0024_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0026_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0026_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0029_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0029_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0030_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0030_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0033_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0033_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0036_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0036_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0039_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0039_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0101_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0101_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0102_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0102_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0103_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0103_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0104_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0104_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0105_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0105_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0106_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0106_l001_vendor.wav
+is_2d = true
+
+[Sound]
+nickname = DX_rm0502_frag0107_l001_vendor_ru
+type = voice
+attenuation = 0
+file = AUDIO\MOD\RPG\rm0502\rm0502_frag0107_l001_vendor.wav
+is_2d = true

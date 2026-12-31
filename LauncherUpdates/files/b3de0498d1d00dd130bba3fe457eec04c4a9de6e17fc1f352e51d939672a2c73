@@ -1,0 +1,89 @@
+[TexturePanels]
+file = solar\nebula\crow_shapes.ini
+
+[Volumetric]
+style = tau4
+cloud_colour_a = 33.15, 30.6, 61.2
+cloud_colour_b = 102, 91.8, 140.25
+brightness = 1.0
+contrast = 1.0
+saturation = 1.0
+density_scale = 1.0
+cloud_scale = 1.0
+detail_scale = 1.0
+vein_intensity = 1.0
+exclusion_density = 0.25
+object_fog_scale = 1.45
+
+[Fog]
+fog_enabled = 1
+near = 150
+distance = 5000
+color = 20, 30, 60
+
+
+
+[properties]
+flag = nebula
+
+
+[Exclusion Zones]
+exclusion = Zone_m8_tau44_LAIR_nebula_exclusion
+fog_far = 15000.000000
+zone_shell = solar\nebula_mod\exclusion_lines_new.3db
+shell_shader = native
+shell_scalar = 1
+max_alpha = 0.5
+exclusion_tint = 100, 120, 150
+
+exclusion = Zone_m8_tau44_LAIR_OUT_excl_01
+exclusion = Zone_m8_tau44_LAIR_OUT_excl_02
+exclusion = Zone_m8_tau44_LAIR_OUT_excl_03
+exclusion = Zone_m8_tau44_LAIR_OUT_excl_04
+
+
+
+[Exterior]
+shape = crow_exterior1
+shape = crow_exterior2
+shape = crow_exterior3
+shape = crow_exterior4
+shape_weights = 1, 1, 1, 1
+fill_shape = crow_circle
+plane_slices = 3
+bit_radius = 25000
+bit_radius_random_variation = 0.200000
+min_bits = 5
+max_bits = 8
+move_bit_percent = 0.750000
+equator_bias = 0.500000
+color = 170, 150, 170
+
+[NebulaLight]
+; ambient = 5, 15, 35
+ambient = 30, 30, 50
+
+
+[Clouds]
+max_distance = 1500
+puff_count = 200
+puff_radius = 100
+puff_colora = 170, 150, 170
+puff_colorb = 200, 170, 200
+puff_max_alpha = 0.5
+puff_shape = crow_cloud1
+puff_shape = crow_cloud2
+puff_shape = crow_cloud3
+puff_shape = crow_cloud4
+puff_weights = 1, 1, 1, 1
+zwrite_clouds = 1000
+puff_drift = 3.000000
+puff_cloud_size = 1
+near_fade_distance = 200, 300
+
+
+[BackgroundLightning]
+duration = 0.750000
+gap = 3.000000
+color = 50, 50, 50
+

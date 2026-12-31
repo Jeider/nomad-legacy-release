@@ -1,0 +1,2543 @@
+[Armor]
+nickname = npc_armor_light_fighter_1_scale_1
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_1_scale_2
+hit_pts_scale = 1.6500000000000001
+
+
+[Armor]
+nickname = npc_armor_light_fighter_1_scale_3
+hit_pts_scale = 1.7999999999999998
+
+
+[Armor]
+nickname = npc_armor_light_fighter_1_scale_4
+hit_pts_scale = 2.7
+
+
+[Armor]
+nickname = npc_armor_light_fighter_1_scale_5
+hit_pts_scale = 3.3000000000000003
+
+
+[Armor]
+nickname = npc_armor_light_fighter_1_scale_6
+hit_pts_scale = 4.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_1_scale_7
+hit_pts_scale = 6.75
+
+
+[Armor]
+nickname = npc_armor_light_fighter_1_scale_8
+hit_pts_scale = 9.0
+
+
+[Armor]
+nickname = npc_armor_light_fighter_1_scale_9
+hit_pts_scale = 12.0
+
+
+[Armor]
+nickname = npc_armor_light_fighter_1_scale_10
+hit_pts_scale = 15.0
+
+
+[Armor]
+nickname = npc_armor_light_fighter_2_scale_1
+hit_pts_scale = 1.3636363636363635
+
+
+[Armor]
+nickname = npc_armor_light_fighter_2_scale_2
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_2_scale_3
+hit_pts_scale = 1.6363636363636362
+
+
+[Armor]
+nickname = npc_armor_light_fighter_2_scale_4
+hit_pts_scale = 2.454545454545454
+
+
+[Armor]
+nickname = npc_armor_light_fighter_2_scale_5
+hit_pts_scale = 3.0
+
+
+[Armor]
+nickname = npc_armor_light_fighter_2_scale_6
+hit_pts_scale = 4.090909090909092
+
+
+[Armor]
+nickname = npc_armor_light_fighter_2_scale_7
+hit_pts_scale = 6.136363636363637
+
+
+[Armor]
+nickname = npc_armor_light_fighter_2_scale_8
+hit_pts_scale = 8.181818181818183
+
+
+[Armor]
+nickname = npc_armor_light_fighter_2_scale_9
+hit_pts_scale = 10.909090909090908
+
+
+[Armor]
+nickname = npc_armor_light_fighter_2_scale_10
+hit_pts_scale = 13.636363636363637
+
+
+[Armor]
+nickname = npc_armor_light_fighter_3_scale_1
+hit_pts_scale = 1.25
+
+
+[Armor]
+nickname = npc_armor_light_fighter_3_scale_2
+hit_pts_scale = 1.375
+
+
+[Armor]
+nickname = npc_armor_light_fighter_3_scale_3
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_3_scale_4
+hit_pts_scale = 2.25
+
+
+[Armor]
+nickname = npc_armor_light_fighter_3_scale_5
+hit_pts_scale = 2.75
+
+
+[Armor]
+nickname = npc_armor_light_fighter_3_scale_6
+hit_pts_scale = 3.75
+
+
+[Armor]
+nickname = npc_armor_light_fighter_3_scale_7
+hit_pts_scale = 5.625
+
+
+[Armor]
+nickname = npc_armor_light_fighter_3_scale_8
+hit_pts_scale = 7.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_3_scale_9
+hit_pts_scale = 10.0
+
+
+[Armor]
+nickname = npc_armor_light_fighter_3_scale_10
+hit_pts_scale = 12.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_4_scale_1
+hit_pts_scale = 0.8333333333333334
+
+
+[Armor]
+nickname = npc_armor_light_fighter_4_scale_2
+hit_pts_scale = 0.9166666666666667
+
+
+[Armor]
+nickname = npc_armor_light_fighter_4_scale_3
+hit_pts_scale = 1.0
+
+
+[Armor]
+nickname = npc_armor_light_fighter_4_scale_4
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_4_scale_5
+hit_pts_scale = 1.8333333333333335
+
+
+[Armor]
+nickname = npc_armor_light_fighter_4_scale_6
+hit_pts_scale = 2.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_4_scale_7
+hit_pts_scale = 3.75
+
+
+[Armor]
+nickname = npc_armor_light_fighter_4_scale_8
+hit_pts_scale = 5.0
+
+
+[Armor]
+nickname = npc_armor_light_fighter_4_scale_9
+hit_pts_scale = 6.666666666666667
+
+
+[Armor]
+nickname = npc_armor_light_fighter_4_scale_10
+hit_pts_scale = 8.333333333333332
+
+
+[Armor]
+nickname = npc_armor_light_fighter_5_scale_1
+hit_pts_scale = 0.6818181818181818
+
+
+[Armor]
+nickname = npc_armor_light_fighter_5_scale_2
+hit_pts_scale = 0.75
+
+
+[Armor]
+nickname = npc_armor_light_fighter_5_scale_3
+hit_pts_scale = 0.8181818181818181
+
+
+[Armor]
+nickname = npc_armor_light_fighter_5_scale_4
+hit_pts_scale = 1.227272727272727
+
+
+[Armor]
+nickname = npc_armor_light_fighter_5_scale_5
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_5_scale_6
+hit_pts_scale = 2.045454545454546
+
+
+[Armor]
+nickname = npc_armor_light_fighter_5_scale_7
+hit_pts_scale = 3.0681818181818183
+
+
+[Armor]
+nickname = npc_armor_light_fighter_5_scale_8
+hit_pts_scale = 4.090909090909092
+
+
+[Armor]
+nickname = npc_armor_light_fighter_5_scale_9
+hit_pts_scale = 5.454545454545454
+
+
+[Armor]
+nickname = npc_armor_light_fighter_5_scale_10
+hit_pts_scale = 6.818181818181818
+
+
+[Armor]
+nickname = npc_armor_light_fighter_6_scale_1
+hit_pts_scale = 0.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_6_scale_2
+hit_pts_scale = 0.5499999999999999
+
+
+[Armor]
+nickname = npc_armor_light_fighter_6_scale_3
+hit_pts_scale = 0.6000000000000001
+
+
+[Armor]
+nickname = npc_armor_light_fighter_6_scale_4
+hit_pts_scale = 0.8999999999999999
+
+
+[Armor]
+nickname = npc_armor_light_fighter_6_scale_5
+hit_pts_scale = 1.0999999999999999
+
+
+[Armor]
+nickname = npc_armor_light_fighter_6_scale_6
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_6_scale_7
+hit_pts_scale = 2.25
+
+
+[Armor]
+nickname = npc_armor_light_fighter_6_scale_8
+hit_pts_scale = 3.0
+
+
+[Armor]
+nickname = npc_armor_light_fighter_6_scale_9
+hit_pts_scale = 4.0
+
+
+[Armor]
+nickname = npc_armor_light_fighter_6_scale_10
+hit_pts_scale = 5.0
+
+
+[Armor]
+nickname = npc_armor_light_fighter_7_scale_1
+hit_pts_scale = 0.3333333333333333
+
+
+[Armor]
+nickname = npc_armor_light_fighter_7_scale_2
+hit_pts_scale = 0.36666666666666664
+
+
+[Armor]
+nickname = npc_armor_light_fighter_7_scale_3
+hit_pts_scale = 0.4
+
+
+[Armor]
+nickname = npc_armor_light_fighter_7_scale_4
+hit_pts_scale = 0.6000000000000001
+
+
+[Armor]
+nickname = npc_armor_light_fighter_7_scale_5
+hit_pts_scale = 0.7333333333333333
+
+
+[Armor]
+nickname = npc_armor_light_fighter_7_scale_6
+hit_pts_scale = 1.0
+
+
+[Armor]
+nickname = npc_armor_light_fighter_7_scale_7
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_7_scale_8
+hit_pts_scale = 2.0
+
+
+[Armor]
+nickname = npc_armor_light_fighter_7_scale_9
+hit_pts_scale = 2.6666666666666665
+
+
+[Armor]
+nickname = npc_armor_light_fighter_7_scale_10
+hit_pts_scale = 3.3333333333333335
+
+
+[Armor]
+nickname = npc_armor_light_fighter_8_scale_1
+hit_pts_scale = 0.25
+
+
+[Armor]
+nickname = npc_armor_light_fighter_8_scale_2
+hit_pts_scale = 0.27499999999999997
+
+
+[Armor]
+nickname = npc_armor_light_fighter_8_scale_3
+hit_pts_scale = 0.30000000000000004
+
+
+[Armor]
+nickname = npc_armor_light_fighter_8_scale_4
+hit_pts_scale = 0.44999999999999996
+
+
+[Armor]
+nickname = npc_armor_light_fighter_8_scale_5
+hit_pts_scale = 0.5499999999999999
+
+
+[Armor]
+nickname = npc_armor_light_fighter_8_scale_6
+hit_pts_scale = 0.75
+
+
+[Armor]
+nickname = npc_armor_light_fighter_8_scale_7
+hit_pts_scale = 1.125
+
+
+[Armor]
+nickname = npc_armor_light_fighter_8_scale_8
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_8_scale_9
+hit_pts_scale = 2.0
+
+
+[Armor]
+nickname = npc_armor_light_fighter_8_scale_10
+hit_pts_scale = 2.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_9_scale_1
+hit_pts_scale = 0.1875
+
+
+[Armor]
+nickname = npc_armor_light_fighter_9_scale_2
+hit_pts_scale = 0.20625000000000002
+
+
+[Armor]
+nickname = npc_armor_light_fighter_9_scale_3
+hit_pts_scale = 0.22499999999999998
+
+
+[Armor]
+nickname = npc_armor_light_fighter_9_scale_4
+hit_pts_scale = 0.3375
+
+
+[Armor]
+nickname = npc_armor_light_fighter_9_scale_5
+hit_pts_scale = 0.41250000000000003
+
+
+[Armor]
+nickname = npc_armor_light_fighter_9_scale_6
+hit_pts_scale = 0.5625
+
+
+[Armor]
+nickname = npc_armor_light_fighter_9_scale_7
+hit_pts_scale = 0.84375
+
+
+[Armor]
+nickname = npc_armor_light_fighter_9_scale_8
+hit_pts_scale = 1.125
+
+
+[Armor]
+nickname = npc_armor_light_fighter_9_scale_9
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_light_fighter_9_scale_10
+hit_pts_scale = 1.875
+
+
+[Armor]
+nickname = npc_armor_light_fighter_10_scale_1
+hit_pts_scale = 0.15000000000000002
+
+
+[Armor]
+nickname = npc_armor_light_fighter_10_scale_2
+hit_pts_scale = 0.165
+
+
+[Armor]
+nickname = npc_armor_light_fighter_10_scale_3
+hit_pts_scale = 0.18
+
+
+[Armor]
+nickname = npc_armor_light_fighter_10_scale_4
+hit_pts_scale = 0.27
+
+
+[Armor]
+nickname = npc_armor_light_fighter_10_scale_5
+hit_pts_scale = 0.33
+
+
+[Armor]
+nickname = npc_armor_light_fighter_10_scale_6
+hit_pts_scale = 0.44999999999999996
+
+
+[Armor]
+nickname = npc_armor_light_fighter_10_scale_7
+hit_pts_scale = 0.675
+
+
+[Armor]
+nickname = npc_armor_light_fighter_10_scale_8
+hit_pts_scale = 0.8999999999999999
+
+
+[Armor]
+nickname = npc_armor_light_fighter_10_scale_9
+hit_pts_scale = 1.2000000000000002
+
+
+[Armor]
+nickname = npc_armor_light_fighter_10_scale_10
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_1_scale_1
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_1_scale_2
+hit_pts_scale = 1.875
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_1_scale_3
+hit_pts_scale = 2.25
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_1_scale_4
+hit_pts_scale = 2.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_1_scale_5
+hit_pts_scale = 3.75
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_1_scale_6
+hit_pts_scale = 5.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_1_scale_7
+hit_pts_scale = 6.25
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_1_scale_8
+hit_pts_scale = 10.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_1_scale_9
+hit_pts_scale = 12.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_1_scale_10
+hit_pts_scale = 15.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_2_scale_1
+hit_pts_scale = 1.2000000000000002
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_2_scale_2
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_2_scale_3
+hit_pts_scale = 1.7999999999999998
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_2_scale_4
+hit_pts_scale = 2.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_2_scale_5
+hit_pts_scale = 3.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_2_scale_6
+hit_pts_scale = 4.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_2_scale_7
+hit_pts_scale = 5.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_2_scale_8
+hit_pts_scale = 8.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_2_scale_9
+hit_pts_scale = 10.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_2_scale_10
+hit_pts_scale = 12.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_3_scale_1
+hit_pts_scale = 1.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_3_scale_2
+hit_pts_scale = 1.25
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_3_scale_3
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_3_scale_4
+hit_pts_scale = 1.6666666666666667
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_3_scale_5
+hit_pts_scale = 2.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_3_scale_6
+hit_pts_scale = 3.3333333333333335
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_3_scale_7
+hit_pts_scale = 4.166666666666666
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_3_scale_8
+hit_pts_scale = 6.666666666666667
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_3_scale_9
+hit_pts_scale = 8.333333333333332
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_3_scale_10
+hit_pts_scale = 10.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_4_scale_1
+hit_pts_scale = 0.8999999999999999
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_4_scale_2
+hit_pts_scale = 1.125
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_4_scale_3
+hit_pts_scale = 1.35
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_4_scale_4
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_4_scale_5
+hit_pts_scale = 2.25
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_4_scale_6
+hit_pts_scale = 3.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_4_scale_7
+hit_pts_scale = 3.75
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_4_scale_8
+hit_pts_scale = 6.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_4_scale_9
+hit_pts_scale = 7.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_4_scale_10
+hit_pts_scale = 9.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_5_scale_1
+hit_pts_scale = 0.6000000000000001
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_5_scale_2
+hit_pts_scale = 0.75
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_5_scale_3
+hit_pts_scale = 0.8999999999999999
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_5_scale_4
+hit_pts_scale = 1.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_5_scale_5
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_5_scale_6
+hit_pts_scale = 2.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_5_scale_7
+hit_pts_scale = 2.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_5_scale_8
+hit_pts_scale = 4.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_5_scale_9
+hit_pts_scale = 5.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_5_scale_10
+hit_pts_scale = 6.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_6_scale_1
+hit_pts_scale = 0.44999999999999996
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_6_scale_2
+hit_pts_scale = 0.5625
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_6_scale_3
+hit_pts_scale = 0.675
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_6_scale_4
+hit_pts_scale = 0.75
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_6_scale_5
+hit_pts_scale = 1.125
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_6_scale_6
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_6_scale_7
+hit_pts_scale = 1.875
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_6_scale_8
+hit_pts_scale = 3.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_6_scale_9
+hit_pts_scale = 3.75
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_6_scale_10
+hit_pts_scale = 4.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_7_scale_1
+hit_pts_scale = 0.36
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_7_scale_2
+hit_pts_scale = 0.44999999999999996
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_7_scale_3
+hit_pts_scale = 0.54
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_7_scale_4
+hit_pts_scale = 0.6000000000000001
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_7_scale_5
+hit_pts_scale = 0.8999999999999999
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_7_scale_6
+hit_pts_scale = 1.2000000000000002
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_7_scale_7
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_7_scale_8
+hit_pts_scale = 2.4000000000000004
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_7_scale_9
+hit_pts_scale = 3.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_7_scale_10
+hit_pts_scale = 3.5999999999999996
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_8_scale_1
+hit_pts_scale = 0.22499999999999998
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_8_scale_2
+hit_pts_scale = 0.28125
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_8_scale_3
+hit_pts_scale = 0.3375
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_8_scale_4
+hit_pts_scale = 0.375
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_8_scale_5
+hit_pts_scale = 0.5625
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_8_scale_6
+hit_pts_scale = 0.75
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_8_scale_7
+hit_pts_scale = 0.9375
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_8_scale_8
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_8_scale_9
+hit_pts_scale = 1.875
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_8_scale_10
+hit_pts_scale = 2.25
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_9_scale_1
+hit_pts_scale = 0.18
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_9_scale_2
+hit_pts_scale = 0.22499999999999998
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_9_scale_3
+hit_pts_scale = 0.27
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_9_scale_4
+hit_pts_scale = 0.30000000000000004
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_9_scale_5
+hit_pts_scale = 0.44999999999999996
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_9_scale_6
+hit_pts_scale = 0.6000000000000001
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_9_scale_7
+hit_pts_scale = 0.75
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_9_scale_8
+hit_pts_scale = 1.2000000000000002
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_9_scale_9
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_9_scale_10
+hit_pts_scale = 1.7999999999999998
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_10_scale_1
+hit_pts_scale = 0.15000000000000002
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_10_scale_2
+hit_pts_scale = 0.1875
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_10_scale_3
+hit_pts_scale = 0.22499999999999998
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_10_scale_4
+hit_pts_scale = 0.25
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_10_scale_5
+hit_pts_scale = 0.375
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_10_scale_6
+hit_pts_scale = 0.5
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_10_scale_7
+hit_pts_scale = 0.625
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_10_scale_8
+hit_pts_scale = 1.0
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_10_scale_9
+hit_pts_scale = 1.25
+
+
+[Armor]
+nickname = npc_armor_heavy_fighter_10_scale_10
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_freighter_1_scale_1
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_freighter_1_scale_2
+hit_pts_scale = 1.7999999999999998
+
+
+[Armor]
+nickname = npc_armor_freighter_1_scale_3
+hit_pts_scale = 2.0
+
+
+[Armor]
+nickname = npc_armor_freighter_1_scale_4
+hit_pts_scale = 2.5
+
+
+[Armor]
+nickname = npc_armor_freighter_1_scale_5
+hit_pts_scale = 3.25
+
+
+[Armor]
+nickname = npc_armor_freighter_1_scale_6
+hit_pts_scale = 4.5
+
+
+[Armor]
+nickname = npc_armor_freighter_1_scale_7
+hit_pts_scale = 7.5
+
+
+[Armor]
+nickname = npc_armor_freighter_1_scale_8
+hit_pts_scale = 9.5
+
+
+[Armor]
+nickname = npc_armor_freighter_1_scale_9
+hit_pts_scale = 12.0
+
+
+[Armor]
+nickname = npc_armor_freighter_1_scale_10
+hit_pts_scale = 15.0
+
+
+[Armor]
+nickname = npc_armor_freighter_2_scale_1
+hit_pts_scale = 1.25
+
+
+[Armor]
+nickname = npc_armor_freighter_2_scale_2
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_freighter_2_scale_3
+hit_pts_scale = 1.6666666666666667
+
+
+[Armor]
+nickname = npc_armor_freighter_2_scale_4
+hit_pts_scale = 2.083333333333333
+
+
+[Armor]
+nickname = npc_armor_freighter_2_scale_5
+hit_pts_scale = 2.708333333333333
+
+
+[Armor]
+nickname = npc_armor_freighter_2_scale_6
+hit_pts_scale = 3.75
+
+
+[Armor]
+nickname = npc_armor_freighter_2_scale_7
+hit_pts_scale = 6.25
+
+
+[Armor]
+nickname = npc_armor_freighter_2_scale_8
+hit_pts_scale = 7.916666666666668
+
+
+[Armor]
+nickname = npc_armor_freighter_2_scale_9
+hit_pts_scale = 10.0
+
+
+[Armor]
+nickname = npc_armor_freighter_2_scale_10
+hit_pts_scale = 12.5
+
+
+[Armor]
+nickname = npc_armor_freighter_3_scale_1
+hit_pts_scale = 1.125
+
+
+[Armor]
+nickname = npc_armor_freighter_3_scale_2
+hit_pts_scale = 1.35
+
+
+[Armor]
+nickname = npc_armor_freighter_3_scale_3
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_freighter_3_scale_4
+hit_pts_scale = 1.875
+
+
+[Armor]
+nickname = npc_armor_freighter_3_scale_5
+hit_pts_scale = 2.4375
+
+
+[Armor]
+nickname = npc_armor_freighter_3_scale_6
+hit_pts_scale = 3.375
+
+
+[Armor]
+nickname = npc_armor_freighter_3_scale_7
+hit_pts_scale = 5.625
+
+
+[Armor]
+nickname = npc_armor_freighter_3_scale_8
+hit_pts_scale = 7.125
+
+
+[Armor]
+nickname = npc_armor_freighter_3_scale_9
+hit_pts_scale = 9.0
+
+
+[Armor]
+nickname = npc_armor_freighter_3_scale_10
+hit_pts_scale = 11.25
+
+
+[Armor]
+nickname = npc_armor_freighter_4_scale_1
+hit_pts_scale = 0.8999999999999999
+
+
+[Armor]
+nickname = npc_armor_freighter_4_scale_2
+hit_pts_scale = 1.08
+
+
+[Armor]
+nickname = npc_armor_freighter_4_scale_3
+hit_pts_scale = 1.2000000000000002
+
+
+[Armor]
+nickname = npc_armor_freighter_4_scale_4
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_freighter_4_scale_5
+hit_pts_scale = 1.9500000000000002
+
+
+[Armor]
+nickname = npc_armor_freighter_4_scale_6
+hit_pts_scale = 2.7
+
+
+[Armor]
+nickname = npc_armor_freighter_4_scale_7
+hit_pts_scale = 4.5
+
+
+[Armor]
+nickname = npc_armor_freighter_4_scale_8
+hit_pts_scale = 5.699999999999999
+
+
+[Armor]
+nickname = npc_armor_freighter_4_scale_9
+hit_pts_scale = 7.199999999999999
+
+
+[Armor]
+nickname = npc_armor_freighter_4_scale_10
+hit_pts_scale = 9.0
+
+
+[Armor]
+nickname = npc_armor_freighter_5_scale_1
+hit_pts_scale = 0.6923076923076923
+
+
+[Armor]
+nickname = npc_armor_freighter_5_scale_2
+hit_pts_scale = 0.8307692307692308
+
+
+[Armor]
+nickname = npc_armor_freighter_5_scale_3
+hit_pts_scale = 0.9230769230769231
+
+
+[Armor]
+nickname = npc_armor_freighter_5_scale_4
+hit_pts_scale = 1.1538461538461537
+
+
+[Armor]
+nickname = npc_armor_freighter_5_scale_5
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_freighter_5_scale_6
+hit_pts_scale = 2.0769230769230766
+
+
+[Armor]
+nickname = npc_armor_freighter_5_scale_7
+hit_pts_scale = 3.4615384615384617
+
+
+[Armor]
+nickname = npc_armor_freighter_5_scale_8
+hit_pts_scale = 4.384615384615385
+
+
+[Armor]
+nickname = npc_armor_freighter_5_scale_9
+hit_pts_scale = 5.538461538461538
+
+
+[Armor]
+nickname = npc_armor_freighter_5_scale_10
+hit_pts_scale = 6.923076923076923
+
+
+[Armor]
+nickname = npc_armor_freighter_6_scale_1
+hit_pts_scale = 0.5
+
+
+[Armor]
+nickname = npc_armor_freighter_6_scale_2
+hit_pts_scale = 0.6000000000000001
+
+
+[Armor]
+nickname = npc_armor_freighter_6_scale_3
+hit_pts_scale = 0.6666666666666666
+
+
+[Armor]
+nickname = npc_armor_freighter_6_scale_4
+hit_pts_scale = 0.8333333333333334
+
+
+[Armor]
+nickname = npc_armor_freighter_6_scale_5
+hit_pts_scale = 1.0833333333333335
+
+
+[Armor]
+nickname = npc_armor_freighter_6_scale_6
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_freighter_6_scale_7
+hit_pts_scale = 2.5
+
+
+[Armor]
+nickname = npc_armor_freighter_6_scale_8
+hit_pts_scale = 3.166666666666667
+
+
+[Armor]
+nickname = npc_armor_freighter_6_scale_9
+hit_pts_scale = 4.0
+
+
+[Armor]
+nickname = npc_armor_freighter_6_scale_10
+hit_pts_scale = 5.0
+
+
+[Armor]
+nickname = npc_armor_freighter_7_scale_1
+hit_pts_scale = 0.30000000000000004
+
+
+[Armor]
+nickname = npc_armor_freighter_7_scale_2
+hit_pts_scale = 0.36
+
+
+[Armor]
+nickname = npc_armor_freighter_7_scale_3
+hit_pts_scale = 0.4
+
+
+[Armor]
+nickname = npc_armor_freighter_7_scale_4
+hit_pts_scale = 0.5
+
+
+[Armor]
+nickname = npc_armor_freighter_7_scale_5
+hit_pts_scale = 0.65
+
+
+[Armor]
+nickname = npc_armor_freighter_7_scale_6
+hit_pts_scale = 0.8999999999999999
+
+
+[Armor]
+nickname = npc_armor_freighter_7_scale_7
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_freighter_7_scale_8
+hit_pts_scale = 1.9
+
+
+[Armor]
+nickname = npc_armor_freighter_7_scale_9
+hit_pts_scale = 2.4000000000000004
+
+
+[Armor]
+nickname = npc_armor_freighter_7_scale_10
+hit_pts_scale = 3.0
+
+
+[Armor]
+nickname = npc_armor_freighter_8_scale_1
+hit_pts_scale = 0.23684210526315788
+
+
+[Armor]
+nickname = npc_armor_freighter_8_scale_2
+hit_pts_scale = 0.28421052631578947
+
+
+[Armor]
+nickname = npc_armor_freighter_8_scale_3
+hit_pts_scale = 0.31578947368421056
+
+
+[Armor]
+nickname = npc_armor_freighter_8_scale_4
+hit_pts_scale = 0.39473684210526316
+
+
+[Armor]
+nickname = npc_armor_freighter_8_scale_5
+hit_pts_scale = 0.5131578947368421
+
+
+[Armor]
+nickname = npc_armor_freighter_8_scale_6
+hit_pts_scale = 0.7105263157894737
+
+
+[Armor]
+nickname = npc_armor_freighter_8_scale_7
+hit_pts_scale = 1.1842105263157894
+
+
+[Armor]
+nickname = npc_armor_freighter_8_scale_8
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_freighter_8_scale_9
+hit_pts_scale = 1.894736842105263
+
+
+[Armor]
+nickname = npc_armor_freighter_8_scale_10
+hit_pts_scale = 2.3684210526315788
+
+
+[Armor]
+nickname = npc_armor_freighter_9_scale_1
+hit_pts_scale = 0.1875
+
+
+[Armor]
+nickname = npc_armor_freighter_9_scale_2
+hit_pts_scale = 0.22499999999999998
+
+
+[Armor]
+nickname = npc_armor_freighter_9_scale_3
+hit_pts_scale = 0.25
+
+
+[Armor]
+nickname = npc_armor_freighter_9_scale_4
+hit_pts_scale = 0.3125
+
+
+[Armor]
+nickname = npc_armor_freighter_9_scale_5
+hit_pts_scale = 0.40625
+
+
+[Armor]
+nickname = npc_armor_freighter_9_scale_6
+hit_pts_scale = 0.5625
+
+
+[Armor]
+nickname = npc_armor_freighter_9_scale_7
+hit_pts_scale = 0.9375
+
+
+[Armor]
+nickname = npc_armor_freighter_9_scale_8
+hit_pts_scale = 1.1875
+
+
+[Armor]
+nickname = npc_armor_freighter_9_scale_9
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = npc_armor_freighter_9_scale_10
+hit_pts_scale = 1.875
+
+
+[Armor]
+nickname = npc_armor_freighter_10_scale_1
+hit_pts_scale = 0.15000000000000002
+
+
+[Armor]
+nickname = npc_armor_freighter_10_scale_2
+hit_pts_scale = 0.18
+
+
+[Armor]
+nickname = npc_armor_freighter_10_scale_3
+hit_pts_scale = 0.2
+
+
+[Armor]
+nickname = npc_armor_freighter_10_scale_4
+hit_pts_scale = 0.25
+
+
+[Armor]
+nickname = npc_armor_freighter_10_scale_5
+hit_pts_scale = 0.325
+
+
+[Armor]
+nickname = npc_armor_freighter_10_scale_6
+hit_pts_scale = 0.44999999999999996
+
+
+[Armor]
+nickname = npc_armor_freighter_10_scale_7
+hit_pts_scale = 0.75
+
+
+[Armor]
+nickname = npc_armor_freighter_10_scale_8
+hit_pts_scale = 0.95
+
+
+[Armor]
+nickname = npc_armor_freighter_10_scale_9
+hit_pts_scale = 1.2000000000000002
+
+
+[Armor]
+nickname = npc_armor_freighter_10_scale_10
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = tc_transport_armor_01
+hit_pts_scale = 1.0
+
+
+[Armor]
+nickname = tc_freight_armor_02
+hit_pts_scale = 2.0
+
+
+[Armor]
+nickname = tc_freight_armor_04
+hit_pts_scale = 2.5
+
+
+[Armor]
+nickname = tc_freight_armor_06
+hit_pts_scale = 3.0
+
+
+[Armor]
+nickname = tc_freight_armor_08
+hit_pts_scale = 3.5
+
+
+[Armor]
+nickname = tc_freight_armor_10
+hit_pts_scale = 4.0
+
+
+[Armor]
+nickname = tc_freight_armor_12
+hit_pts_scale = 4.5
+
+
+[Armor]
+nickname = tc_freight_armor_14
+hit_pts_scale = 5.0
+
+
+[Armor]
+nickname = tc_freight_armor_16
+hit_pts_scale = 5.5
+
+
+[Armor]
+nickname = tc_freight_armor_18
+hit_pts_scale = 6.0
+
+
+[Armor]
+nickname = tc_freight_armor_20
+hit_pts_scale = 6.5
+
+
+[Armor]
+nickname = tc_transport_armor_02
+hit_pts_scale = 1.125
+
+
+[Armor]
+nickname = tc_freight_armor_02_02
+hit_pts_scale = 2.25
+
+
+[Armor]
+nickname = tc_freight_armor_04_02
+hit_pts_scale = 2.8125
+
+
+[Armor]
+nickname = tc_freight_armor_06_02
+hit_pts_scale = 3.375
+
+
+[Armor]
+nickname = tc_freight_armor_08_02
+hit_pts_scale = 3.9375
+
+
+[Armor]
+nickname = tc_freight_armor_10_02
+hit_pts_scale = 4.5
+
+
+[Armor]
+nickname = tc_freight_armor_12_02
+hit_pts_scale = 5.0625
+
+
+[Armor]
+nickname = tc_freight_armor_14_02
+hit_pts_scale = 5.625
+
+
+[Armor]
+nickname = tc_freight_armor_16_02
+hit_pts_scale = 6.1875
+
+
+[Armor]
+nickname = tc_freight_armor_18_02
+hit_pts_scale = 6.75
+
+
+[Armor]
+nickname = tc_freight_armor_20_02
+hit_pts_scale = 7.3125
+
+
+[Armor]
+nickname = tc_transport_armor_03
+hit_pts_scale = 1.25
+
+
+[Armor]
+nickname = tc_freight_armor_02_03
+hit_pts_scale = 2.5
+
+
+[Armor]
+nickname = tc_freight_armor_04_03
+hit_pts_scale = 3.125
+
+
+[Armor]
+nickname = tc_freight_armor_06_03
+hit_pts_scale = 3.75
+
+
+[Armor]
+nickname = tc_freight_armor_08_03
+hit_pts_scale = 4.375
+
+
+[Armor]
+nickname = tc_freight_armor_10_03
+hit_pts_scale = 5.0
+
+
+[Armor]
+nickname = tc_freight_armor_12_03
+hit_pts_scale = 5.625
+
+
+[Armor]
+nickname = tc_freight_armor_14_03
+hit_pts_scale = 6.25
+
+
+[Armor]
+nickname = tc_freight_armor_16_03
+hit_pts_scale = 6.875
+
+
+[Armor]
+nickname = tc_freight_armor_18_03
+hit_pts_scale = 7.5
+
+
+[Armor]
+nickname = tc_freight_armor_20_03
+hit_pts_scale = 8.125
+
+
+[Armor]
+nickname = tc_transport_armor_04
+hit_pts_scale = 1.375
+
+
+[Armor]
+nickname = tc_freight_armor_02_04
+hit_pts_scale = 2.75
+
+
+[Armor]
+nickname = tc_freight_armor_04_04
+hit_pts_scale = 3.4375
+
+
+[Armor]
+nickname = tc_freight_armor_06_04
+hit_pts_scale = 4.125
+
+
+[Armor]
+nickname = tc_freight_armor_08_04
+hit_pts_scale = 4.8125
+
+
+[Armor]
+nickname = tc_freight_armor_10_04
+hit_pts_scale = 5.5
+
+
+[Armor]
+nickname = tc_freight_armor_12_04
+hit_pts_scale = 6.1875
+
+
+[Armor]
+nickname = tc_freight_armor_14_04
+hit_pts_scale = 6.875
+
+
+[Armor]
+nickname = tc_freight_armor_16_04
+hit_pts_scale = 7.5625
+
+
+[Armor]
+nickname = tc_freight_armor_18_04
+hit_pts_scale = 8.25
+
+
+[Armor]
+nickname = tc_freight_armor_20_04
+hit_pts_scale = 8.9375
+
+
+[Armor]
+nickname = tc_transport_armor_05
+hit_pts_scale = 1.5
+
+
+[Armor]
+nickname = tc_freight_armor_02_05
+hit_pts_scale = 3.0
+
+
+[Armor]
+nickname = tc_freight_armor_04_05
+hit_pts_scale = 3.75
+
+
+[Armor]
+nickname = tc_freight_armor_06_05
+hit_pts_scale = 4.5
+
+
+[Armor]
+nickname = tc_freight_armor_08_05
+hit_pts_scale = 5.25
+
+
+[Armor]
+nickname = tc_freight_armor_10_05
+hit_pts_scale = 6.0
+
+
+[Armor]
+nickname = tc_freight_armor_12_05
+hit_pts_scale = 6.75
+
+
+[Armor]
+nickname = tc_freight_armor_14_05
+hit_pts_scale = 7.5
+
+
+[Armor]
+nickname = tc_freight_armor_16_05
+hit_pts_scale = 8.25
+
+
+[Armor]
+nickname = tc_freight_armor_18_05
+hit_pts_scale = 9.0
+
+
+[Armor]
+nickname = tc_freight_armor_20_05
+hit_pts_scale = 9.75
+
+
+[Armor]
+nickname = tc_transport_armor_06
+hit_pts_scale = 1.625
+
+
+[Armor]
+nickname = tc_freight_armor_02_06
+hit_pts_scale = 3.25
+
+
+[Armor]
+nickname = tc_freight_armor_04_06
+hit_pts_scale = 4.0625
+
+
+[Armor]
+nickname = tc_freight_armor_06_06
+hit_pts_scale = 4.875
+
+
+[Armor]
+nickname = tc_freight_armor_08_06
+hit_pts_scale = 5.6875
+
+
+[Armor]
+nickname = tc_freight_armor_10_06
+hit_pts_scale = 6.5
+
+
+[Armor]
+nickname = tc_freight_armor_12_06
+hit_pts_scale = 7.3125
+
+
+[Armor]
+nickname = tc_freight_armor_14_06
+hit_pts_scale = 8.125
+
+
+[Armor]
+nickname = tc_freight_armor_16_06
+hit_pts_scale = 8.9375
+
+
+[Armor]
+nickname = tc_freight_armor_18_06
+hit_pts_scale = 9.75
+
+
+[Armor]
+nickname = tc_freight_armor_20_06
+hit_pts_scale = 10.5625
+
+
+[Armor]
+nickname = tc_transport_armor_07
+hit_pts_scale = 1.75
+
+
+[Armor]
+nickname = tc_freight_armor_02_07
+hit_pts_scale = 3.5
+
+
+[Armor]
+nickname = tc_freight_armor_04_07
+hit_pts_scale = 4.375
+
+
+[Armor]
+nickname = tc_freight_armor_06_07
+hit_pts_scale = 5.25
+
+
+[Armor]
+nickname = tc_freight_armor_08_07
+hit_pts_scale = 6.125
+
+
+[Armor]
+nickname = tc_freight_armor_10_07
+hit_pts_scale = 7.0
+
+
+[Armor]
+nickname = tc_freight_armor_12_07
+hit_pts_scale = 7.875
+
+
+[Armor]
+nickname = tc_freight_armor_14_07
+hit_pts_scale = 8.75
+
+
+[Armor]
+nickname = tc_freight_armor_16_07
+hit_pts_scale = 9.625
+
+
+[Armor]
+nickname = tc_freight_armor_18_07
+hit_pts_scale = 10.5
+
+
+[Armor]
+nickname = tc_freight_armor_20_07
+hit_pts_scale = 11.375
+
+
+[Armor]
+nickname = tc_transport_armor_08
+hit_pts_scale = 1.875
+
+
+[Armor]
+nickname = tc_freight_armor_02_08
+hit_pts_scale = 3.75
+
+
+[Armor]
+nickname = tc_freight_armor_04_08
+hit_pts_scale = 4.6875
+
+
+[Armor]
+nickname = tc_freight_armor_06_08
+hit_pts_scale = 5.625
+
+
+[Armor]
+nickname = tc_freight_armor_08_08
+hit_pts_scale = 6.5625
+
+
+[Armor]
+nickname = tc_freight_armor_10_08
+hit_pts_scale = 7.5
+
+
+[Armor]
+nickname = tc_freight_armor_12_08
+hit_pts_scale = 8.4375
+
+
+[Armor]
+nickname = tc_freight_armor_14_08
+hit_pts_scale = 9.375
+
+
+[Armor]
+nickname = tc_freight_armor_16_08
+hit_pts_scale = 10.3125
+
+
+[Armor]
+nickname = tc_freight_armor_18_08
+hit_pts_scale = 11.25
+
+
+[Armor]
+nickname = tc_freight_armor_20_08
+hit_pts_scale = 12.1875
+
+
+[Armor]
+nickname = tc_transport_armor_09
+hit_pts_scale = 2.0
+
+
+[Armor]
+nickname = tc_freight_armor_02_09
+hit_pts_scale = 4.0
+
+
+[Armor]
+nickname = tc_freight_armor_04_09
+hit_pts_scale = 5.0
+
+
+[Armor]
+nickname = tc_freight_armor_06_09
+hit_pts_scale = 6.0
+
+
+[Armor]
+nickname = tc_freight_armor_08_09
+hit_pts_scale = 7.0
+
+
+[Armor]
+nickname = tc_freight_armor_10_09
+hit_pts_scale = 8.0
+
+
+[Armor]
+nickname = tc_freight_armor_12_09
+hit_pts_scale = 9.0
+
+
+[Armor]
+nickname = tc_freight_armor_14_09
+hit_pts_scale = 10.0
+
+
+[Armor]
+nickname = tc_freight_armor_16_09
+hit_pts_scale = 11.0
+
+
+[Armor]
+nickname = tc_freight_armor_18_09
+hit_pts_scale = 12.0
+
+
+[Armor]
+nickname = tc_freight_armor_20_09
+hit_pts_scale = 13.0
+
+
+[Armor]
+nickname = tc_transport_armor_10
+hit_pts_scale = 2.125
+
+
+[Armor]
+nickname = tc_freight_armor_02_10
+hit_pts_scale = 4.25
+
+
+[Armor]
+nickname = tc_freight_armor_04_10
+hit_pts_scale = 5.3125
+
+
+[Armor]
+nickname = tc_freight_armor_06_10
+hit_pts_scale = 6.375
+
+
+[Armor]
+nickname = tc_freight_armor_08_10
+hit_pts_scale = 7.4375
+
+
+[Armor]
+nickname = tc_freight_armor_10_10
+hit_pts_scale = 8.5
+
+
+[Armor]
+nickname = tc_freight_armor_12_10
+hit_pts_scale = 9.5625
+
+
+[Armor]
+nickname = tc_freight_armor_14_10
+hit_pts_scale = 10.625
+
+
+[Armor]
+nickname = tc_freight_armor_16_10
+hit_pts_scale = 11.6875
+
+
+[Armor]
+nickname = tc_freight_armor_18_10
+hit_pts_scale = 12.75
+
+
+[Armor]
+nickname = tc_freight_armor_20_10
+hit_pts_scale = 13.8125
+
+
+[Armor]
+nickname = tc_transport_armor_11
+hit_pts_scale = 2.25
+
+
+[Armor]
+nickname = tc_freight_armor_02_11
+hit_pts_scale = 4.5
+
+
+[Armor]
+nickname = tc_freight_armor_04_11
+hit_pts_scale = 5.625
+
+
+[Armor]
+nickname = tc_freight_armor_06_11
+hit_pts_scale = 6.75
+
+
+[Armor]
+nickname = tc_freight_armor_08_11
+hit_pts_scale = 7.875
+
+
+[Armor]
+nickname = tc_freight_armor_10_11
+hit_pts_scale = 9.0
+
+
+[Armor]
+nickname = tc_freight_armor_12_11
+hit_pts_scale = 10.125
+
+
+[Armor]
+nickname = tc_freight_armor_14_11
+hit_pts_scale = 11.25
+
+
+[Armor]
+nickname = tc_freight_armor_16_11
+hit_pts_scale = 12.375
+
+
+[Armor]
+nickname = tc_freight_armor_18_11
+hit_pts_scale = 13.5
+
+
+[Armor]
+nickname = tc_freight_armor_20_11
+hit_pts_scale = 14.625
+
+
+[Armor]
+nickname = tc_transport_armor_12
+hit_pts_scale = 2.375
+
+
+[Armor]
+nickname = tc_freight_armor_02_12
+hit_pts_scale = 4.75
+
+
+[Armor]
+nickname = tc_freight_armor_04_12
+hit_pts_scale = 5.9375
+
+
+[Armor]
+nickname = tc_freight_armor_06_12
+hit_pts_scale = 7.125
+
+
+[Armor]
+nickname = tc_freight_armor_08_12
+hit_pts_scale = 8.3125
+
+
+[Armor]
+nickname = tc_freight_armor_10_12
+hit_pts_scale = 9.5
+
+
+[Armor]
+nickname = tc_freight_armor_12_12
+hit_pts_scale = 10.6875
+
+
+[Armor]
+nickname = tc_freight_armor_14_12
+hit_pts_scale = 11.875
+
+
+[Armor]
+nickname = tc_freight_armor_16_12
+hit_pts_scale = 13.0625
+
+
+[Armor]
+nickname = tc_freight_armor_18_12
+hit_pts_scale = 14.25
+
+
+[Armor]
+nickname = tc_freight_armor_20_12
+hit_pts_scale = 15.4375
+
+
+[Armor]
+nickname = tc_transport_armor_13
+hit_pts_scale = 2.5
+
+
+[Armor]
+nickname = tc_freight_armor_02_13
+hit_pts_scale = 5.0
+
+
+[Armor]
+nickname = tc_freight_armor_04_13
+hit_pts_scale = 6.25
+
+
+[Armor]
+nickname = tc_freight_armor_06_13
+hit_pts_scale = 7.5
+
+
+[Armor]
+nickname = tc_freight_armor_08_13
+hit_pts_scale = 8.75
+
+
+[Armor]
+nickname = tc_freight_armor_10_13
+hit_pts_scale = 10.0
+
+
+[Armor]
+nickname = tc_freight_armor_12_13
+hit_pts_scale = 11.25
+
+
+[Armor]
+nickname = tc_freight_armor_14_13
+hit_pts_scale = 12.5
+
+
+[Armor]
+nickname = tc_freight_armor_16_13
+hit_pts_scale = 13.75
+
+
+[Armor]
+nickname = tc_freight_armor_18_13
+hit_pts_scale = 15.0
+
+
+[Armor]
+nickname = tc_freight_armor_20_13
+hit_pts_scale = 16.25
+
+
+[Armor]
+nickname = tc_transport_armor_14
+hit_pts_scale = 2.625
+
+
+[Armor]
+nickname = tc_freight_armor_02_14
+hit_pts_scale = 5.25
+
+
+[Armor]
+nickname = tc_freight_armor_04_14
+hit_pts_scale = 6.5625
+
+
+[Armor]
+nickname = tc_freight_armor_06_14
+hit_pts_scale = 7.875
+
+
+[Armor]
+nickname = tc_freight_armor_08_14
+hit_pts_scale = 9.1875
+
+
+[Armor]
+nickname = tc_freight_armor_10_14
+hit_pts_scale = 10.5
+
+
+[Armor]
+nickname = tc_freight_armor_12_14
+hit_pts_scale = 11.8125
+
+
+[Armor]
+nickname = tc_freight_armor_14_14
+hit_pts_scale = 13.125
+
+
+[Armor]
+nickname = tc_freight_armor_16_14
+hit_pts_scale = 14.4375
+
+
+[Armor]
+nickname = tc_freight_armor_18_14
+hit_pts_scale = 15.75
+
+
+[Armor]
+nickname = tc_freight_armor_20_14
+hit_pts_scale = 17.0625
+
+
+[Armor]
+nickname = tc_transport_armor_15
+hit_pts_scale = 2.75
+
+
+[Armor]
+nickname = tc_freight_armor_02_15
+hit_pts_scale = 5.5
+
+
+[Armor]
+nickname = tc_freight_armor_04_15
+hit_pts_scale = 6.875
+
+
+[Armor]
+nickname = tc_freight_armor_06_15
+hit_pts_scale = 8.25
+
+
+[Armor]
+nickname = tc_freight_armor_08_15
+hit_pts_scale = 9.625
+
+
+[Armor]
+nickname = tc_freight_armor_10_15
+hit_pts_scale = 11.0
+
+
+[Armor]
+nickname = tc_freight_armor_12_15
+hit_pts_scale = 12.375
+
+
+[Armor]
+nickname = tc_freight_armor_14_15
+hit_pts_scale = 13.75
+
+
+[Armor]
+nickname = tc_freight_armor_16_15
+hit_pts_scale = 15.125
+
+
+[Armor]
+nickname = tc_freight_armor_18_15
+hit_pts_scale = 16.5
+
+
+[Armor]
+nickname = tc_freight_armor_20_15
+hit_pts_scale = 17.875
+
+
+[Armor]
+nickname = tc_transport_armor_16
+hit_pts_scale = 2.875
+
+
+[Armor]
+nickname = tc_freight_armor_02_16
+hit_pts_scale = 5.75
+
+
+[Armor]
+nickname = tc_freight_armor_04_16
+hit_pts_scale = 7.1875
+
+
+[Armor]
+nickname = tc_freight_armor_06_16
+hit_pts_scale = 8.625
+
+
+[Armor]
+nickname = tc_freight_armor_08_16
+hit_pts_scale = 10.0625
+
+
+[Armor]
+nickname = tc_freight_armor_10_16
+hit_pts_scale = 11.5
+
+
+[Armor]
+nickname = tc_freight_armor_12_16
+hit_pts_scale = 12.9375
+
+
+[Armor]
+nickname = tc_freight_armor_14_16
+hit_pts_scale = 14.375
+
+
+[Armor]
+nickname = tc_freight_armor_16_16
+hit_pts_scale = 15.8125
+
+
+[Armor]
+nickname = tc_freight_armor_18_16
+hit_pts_scale = 17.25
+
+
+[Armor]
+nickname = tc_freight_armor_20_16
+hit_pts_scale = 18.6875
+
+
+[Armor]
+nickname = tc_transport_armor_17
+hit_pts_scale = 3.0
+
+
+[Armor]
+nickname = tc_freight_armor_02_17
+hit_pts_scale = 6.0
+
+
+[Armor]
+nickname = tc_freight_armor_04_17
+hit_pts_scale = 7.5
+
+
+[Armor]
+nickname = tc_freight_armor_06_17
+hit_pts_scale = 9.0
+
+
+[Armor]
+nickname = tc_freight_armor_08_17
+hit_pts_scale = 10.5
+
+
+[Armor]
+nickname = tc_freight_armor_10_17
+hit_pts_scale = 12.0
+
+
+[Armor]
+nickname = tc_freight_armor_12_17
+hit_pts_scale = 13.5
+
+
+[Armor]
+nickname = tc_freight_armor_14_17
+hit_pts_scale = 15.0
+
+
+[Armor]
+nickname = tc_freight_armor_16_17
+hit_pts_scale = 16.5
+
+
+[Armor]
+nickname = tc_freight_armor_18_17
+hit_pts_scale = 18.0
+
+
+[Armor]
+nickname = tc_freight_armor_20_17
+hit_pts_scale = 19.5
+
+
+[Armor]
+nickname = tc_transport_armor_18
+hit_pts_scale = 3.125
+
+
+[Armor]
+nickname = tc_freight_armor_02_18
+hit_pts_scale = 6.25
+
+
+[Armor]
+nickname = tc_freight_armor_04_18
+hit_pts_scale = 7.8125
+
+
+[Armor]
+nickname = tc_freight_armor_06_18
+hit_pts_scale = 9.375
+
+
+[Armor]
+nickname = tc_freight_armor_08_18
+hit_pts_scale = 10.9375
+
+
+[Armor]
+nickname = tc_freight_armor_10_18
+hit_pts_scale = 12.5
+
+
+[Armor]
+nickname = tc_freight_armor_12_18
+hit_pts_scale = 14.0625
+
+
+[Armor]
+nickname = tc_freight_armor_14_18
+hit_pts_scale = 15.625
+
+
+[Armor]
+nickname = tc_freight_armor_16_18
+hit_pts_scale = 17.1875
+
+
+[Armor]
+nickname = tc_freight_armor_18_18
+hit_pts_scale = 18.75
+
+
+[Armor]
+nickname = tc_freight_armor_20_18
+hit_pts_scale = 20.3125
+
+
+[Armor]
+nickname = tc_transport_armor_19
+hit_pts_scale = 3.25
+
+
+[Armor]
+nickname = tc_freight_armor_02_19
+hit_pts_scale = 6.5
+
+
+[Armor]
+nickname = tc_freight_armor_04_19
+hit_pts_scale = 8.125
+
+
+[Armor]
+nickname = tc_freight_armor_06_19
+hit_pts_scale = 9.75
+
+
+[Armor]
+nickname = tc_freight_armor_08_19
+hit_pts_scale = 11.375
+
+
+[Armor]
+nickname = tc_freight_armor_10_19
+hit_pts_scale = 13.0
+
+
+[Armor]
+nickname = tc_freight_armor_12_19
+hit_pts_scale = 14.625
+
+
+[Armor]
+nickname = tc_freight_armor_14_19
+hit_pts_scale = 16.25
+
+
+[Armor]
+nickname = tc_freight_armor_16_19
+hit_pts_scale = 17.875
+
+
+[Armor]
+nickname = tc_freight_armor_18_19
+hit_pts_scale = 19.5
+
+
+[Armor]
+nickname = tc_freight_armor_20_19
+hit_pts_scale = 21.125

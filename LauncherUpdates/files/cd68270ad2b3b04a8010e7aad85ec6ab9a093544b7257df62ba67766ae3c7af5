@@ -1,0 +1,90 @@
+// M13. Both sets of red inserts surround the same local origin at Y = 82 m.
+// The front crosses all three tiers of the tower and fans out to both ends
+// of the shorter pod. Only the painted veins follow the individual UV islands.
+row_major float4x4 WorldView : register(c0);
+row_major float4x4 Projection : register(c4);
+row_major float4x4 NormalView : register(c8);
+
+struct Vertex { float3 p:POSITION; float3 n:NORMAL; float2 uv:TEXCOORD0; };
+struct Pixel {
+    float4 p:POSITION;
+    float3 view:TEXCOORD0;
+    float3 local:TEXCOORD1;
+    float3 normal:TEXCOORD2;
+    float2 uv:TEXCOORD3;
+};
+
+Pixel VSMain(Vertex i)
+{
+    Pixel o;
+    float4 p=mul(float4(i.p,1),WorldView);
+    o.p=mul(p,Projection);
+    o.view=p.xyz;
+    o.normal=mul(float4(i.n,0),NormalView).xyz;
+    o.local=i.p-float3(0,82,0);
+    o.uv=i.uv;
+    return o;
+}
+
+sampler2D Tissue : register(s0);
+sampler2D Emission : register(s1);
+float4 Effect : register(c0); // 12 second world cycle, glow strength, unused, opacity
+float4 FogColour : register(c1);
+float4 Fog : register(c2);
+float4 Options : register(c3);
+static const float tau=6.2831853;
+
+float4 PSMain(Pixel i):COLOR0
+{
+    float3 skin=tex2D(Tissue,i.uv).rgb;
+    float3 light=tex2D(Emission,i.uv).rgb;
+    float vein=smoothstep(.22,.58,light.r+.22*skin.r);
+    float facing=saturate(abs(dot(normalize(i.normal),normalize(i.view))));
+    float3 p=i.local;
+    float time=tau*Effect.x;
+    float radius=length(p*float3(.67,1,.67));
+    float footprint=max(length(ddx(p)),length(ddy(p)));
+    float detail=1-smoothstep(1.0,5.5,footprint);
+
+    // Slow torsion below the stationary skin. All frequencies complete an
+    // integral number of turns so pausing and wrapping the clock are seamless.
+    float2 turn=float2(cos(time),sin(time));
+    float2 plane=float2(dot(p.xz,turn),dot(p.xz,float2(-turn.y,turn.x)));
+    float2 bend=sin(.044*plane+.055*p.y+float2(-2,3)*time);
+    float2 field=sin(.086*plane.yx+float2(.094,-.071)*p.y+2.1*bend+float2(3,-2)*time);
+    float current=field.x+.60*field.y+.38*bend.x;
+    float pulse=radius*(tau/43)-5*time+.55*current;
+    float wave=.5+.5*cos(pulse);
+    float front=wave*wave*wave;
+    float afterglow=.5+.5*cos(pulse+1.23);
+
+    // The thin hot centre of a filament dissolves into its wider penumbra
+    // as it approaches one pixel. Avoid narrow moving stripes at a distance.
+    float strand=current+.31*sin(.14*p.y+.055*plane.x-4*time);
+    float halo=exp2(-3.4*abs(strand));
+    float thread=exp2(-45*strand*strand)*detail;
+    // A second current runs under the first. Their intersections flare as
+    // the front arrives, while the rock stays completely outside this pass.
+    float branch=field.y-.62*field.x+.38*bend.y+.37*sin(pulse);
+    float arc=exp2(-30*branch*branch)*detail;
+    float flow=lerp(.27,halo+.35*thread+.31*arc,detail);
+    float charge=.12+.21*vein+.67*front;
+    float heat=charge*(.48+flow)+.14*afterglow*vein;
+    float strength=.62+.54*Effect.y;
+    float3 colour=light*(.56+.21*facing)+skin*.12;
+    colour+=float3(.76,.032,.061)*heat*strength;
+    float hot=(.26*thread+.12*arc+.32*arc*thread)*(.23+.77*front);
+    hot+=.17*front*front*(.25+.75*vein);
+    colour+=float3(.48,.73,.68)*hot*strength;
+    colour+=float3(.14,.015,.033)*pow(1-facing,3)*(.32+.68*wave);
+    // Soft shoulder leaves the texture readable even where currents meet.
+    float peak=max(colour.r-.75,0);
+    colour.r=min(.75,colour.r)+peak/(1+4*peak);
+
+    float distance=Options.x>0.5 ? length(i.view) : abs(i.view.z);
+    float visibility=1;
+    if(Fog.w>2.5) visibility=saturate((Fog.y-distance)/max(Fog.y-Fog.x,.001));
+    else if(Fog.w>1.5) visibility=exp(-pow(distance*Fog.z,2));
+    else if(Fog.w>.5) visibility=exp(-distance*Fog.z);
+    return float4(lerp(FogColour.rgb,colour,visibility),Effect.w);
+}

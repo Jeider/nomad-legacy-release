@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Subtitles>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0001_l001_vendor.wav" TextArea="Cinematic">Я здесь за грузовой флот отвечаю. Какой корабль будем дорабатывать?</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0002_l001_vendor.wav" TextArea="Cinematic">Могу усилить обшивку или поставить турели помощнее. С чего начнём?</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0003_l001_vendor.wav" TextArea="Cinematic">У локомотива могу усилить и броню вагонов. А вот пушки ставлю только на сам локомотив.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0004_l001_vendor.wav" TextArea="Cinematic">Поставим броню потолще. На сколько рассчитываешь?</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0005_l001_vendor.wav" TextArea="Cinematic">С такими турелями пираты дважды подумают. Насколько усиливаем?</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0006_l001_vendor.wav" TextArea="Cinematic">Вот смета на броню. Приступаем?</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0007_l001_vendor.wav" TextArea="Cinematic">Вот во что обойдётся весь комплект турелей. Ставим?</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0008_l001_vendor.wav" TextArea="Cinematic">Готово. Что-нибудь ещё?</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0009_l001_vendor.wav" TextArea="Cinematic">Пока это лучшее, что я могу тебе предложить.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0010_l001_vendor.wav" TextArea="Cinematic">На такую работу денег не хватит. Зайди после следующего рейса.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0011_l001_vendor.wav" TextArea="Cinematic">Таких комплектов сейчас нет на складе. Загляни позже.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0012_l001_vendor.wav" TextArea="Cinematic">Погоди. Мне нужно сверить заказ. Давай начнём сначала.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0013_l001_vendor.wav" TextArea="Cinematic">Удачного рейса, Трент.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0014_l001_player.wav" TextArea="Cinematic">Начнём с первого транспорта.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0015_l001_player.wav" TextArea="Cinematic">Хочу улучшить второй транспорт.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0016_l001_player.wav" TextArea="Cinematic">Займёмся локомотивом.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0017_l001_player.wav" TextArea="Cinematic">Усилим броню.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0018_l001_player.wav" TextArea="Cinematic">Мне нужны турели помощнее.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0019_l001_player.wav" TextArea="Cinematic">Пока на один уровень.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0020_l001_player.wav" TextArea="Cinematic">Посчитай, на что хватит моих денег.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0021_l001_player.wav" TextArea="Cinematic">По рукам. Приступай.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0022_l001_player.wav" TextArea="Cinematic">Давай ещё раз посмотрим на корабли.</Static>
+<Static AudioFile="MOD\RPG\rm0400\rm0400_frag0023_l001_player.wav" TextArea="Cinematic">Спасибо. До встречи.</Static>
+</Subtitles>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Subtitles>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0001_l001_vendor.wav" TextArea="Cinematic">I handle freighter refits here. Which ship do you have in mind?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0002_l001_vendor.wav" TextArea="Cinematic">I can reinforce the hull or fit heavier turrets. Where do we start?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0003_l001_vendor.wav" TextArea="Cinematic">An armor refit covers the cars too. The guns go on the locomotive alone.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0004_l001_vendor.wav" TextArea="Cinematic">Let's give that hull some extra plating. How far do you want to go?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0005_l001_vendor.wav" TextArea="Cinematic">These turrets will give pirates second thoughts. How much firepower do you want?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0006_l001_vendor.wav" TextArea="Cinematic">Here's the estimate for the armor. Shall I get started?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0007_l001_vendor.wav" TextArea="Cinematic">Here's the price for a full set of turrets. Shall I fit them?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0008_l001_vendor.wav" TextArea="Cinematic">All done. Anything else?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0009_l001_vendor.wav" TextArea="Cinematic">That's the best I can offer you for now.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0010_l001_vendor.wav" TextArea="Cinematic">You're a little short. Come see me after your next run.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0011_l001_vendor.wav" TextArea="Cinematic">We're out of those kits. Try again later.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0012_l001_vendor.wav" TextArea="Cinematic">Hold on. I need to check the order. Let's start again.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0013_l001_vendor.wav" TextArea="Cinematic">Safe travels, Trent.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0014_l001_player.wav" TextArea="Cinematic">Let's start with the first transport.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0015_l001_player.wav" TextArea="Cinematic">I'd like to upgrade the second transport.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0016_l001_player.wav" TextArea="Cinematic">Let's work on the locomotive.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0017_l001_player.wav" TextArea="Cinematic">Let's reinforce the armor.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0018_l001_player.wav" TextArea="Cinematic">I need more firepower.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0019_l001_player.wav" TextArea="Cinematic">Just one level for now.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0020_l001_player.wav" TextArea="Cinematic">Show me the best I can afford.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0021_l001_player.wav" TextArea="Cinematic">Deal. Go ahead.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0022_l001_player.wav" TextArea="Cinematic">Let's look at the ships again.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0400\rm0400_frag0023_l001_player.wav" TextArea="Cinematic">Thanks. See you around.</Static>
+</Subtitles>

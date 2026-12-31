@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Subtitles>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0001_l001_vendor.wav" TextArea="Cinematic">Налить чего-нибудь, Трент? Или опять ищешь кого-то?</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0002_l001_vendor.wav" TextArea="Cinematic">Смотря что тебе нужно. Оставить корабль, найти груз или подлатать тягач?</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0003_l001_vendor.wav" TextArea="Cinematic">Про такую мастерскую пока ничего не слышал. Спросишь в следующий раз?</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0004_l001_vendor.wav" TextArea="Cinematic">Мастер ушёл в док. Загляни позже.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0005_l001_vendor.wav" TextArea="Cinematic">На Киле этим занимаются, только мастер сейчас в доке. Подожди, пока вернётся.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0006_l001_vendor.wav" TextArea="Cinematic">Да у нас здесь такой человек есть. Вон, в баре, мастер по грузовым кораблям. Подойди, скажи, на чём возишь.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0007_l001_vendor.wav" TextArea="Cinematic">Лети на верфь «Киль», здесь же, в Бисмарке. В баре спроси мастера по грузовым кораблям. Он и броню усилит, и с турелями поможет.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0008_l001_vendor.wav" TextArea="Cinematic">Это он. Скажи, что от меня.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0009_l001_vendor.wav" TextArea="Cinematic">Киль. Открой карту Бисмарка, покажу где.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0010_l001_vendor.wav" TextArea="Cinematic">Тогда скажи, какую модель собираешься брать. Улучшить её можешь заранее. Когда получишь право на выдачу, всё уже будет стоять.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0011_l001_vendor.wav" TextArea="Cinematic">Оставь его там. Мастер запишет заказ, бригада сама доберётся. В следующий раз тебе уже выдадут машину с доработкой.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0012_l001_vendor.wav" TextArea="Cinematic">На твоей машине уже и броня, и турели по высшему разряду. Спроси про другую модель.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0013_l001_vendor.wav" TextArea="Cinematic">Броню и турели. С поездом удобно. Берёшь броню для локомотива, она и сцепку прикроет, сколько вагонов ни возьми. А турели ставят на сам тягач.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0014_l001_vendor.wav" TextArea="Cinematic">Тебе охрану или человека с хорошим магнитом?</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0015_l001_vendor.wav" TextArea="Cinematic">Пока никого подходящего. Спросишь о другой работе?</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0016_l001_vendor.wav" TextArea="Cinematic">Начни с торговца. Спроси о лицензии, затем о выдаче транспорта. А уже потом выбирай рейс.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0017_l001_vendor.wav" TextArea="Cinematic">Поговори с комендантом насчёт стоянки. Узнай, есть ли свободное место для твоего корабля.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0018_l001_vendor.wav" TextArea="Cinematic">Посмотри доску объявлений и поговори с посетителями. За перевозками иди к торговцу.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0019_l001_vendor.wav" TextArea="Cinematic">Теперь можно нанять пилота на несколько часов. А насчёт доработки транспорта спроси меня отдельно.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0020_l001_vendor.wav" TextArea="Cinematic">Тебя интересуют местные слухи?</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0021_l001_vendor.wav" TextArea="Cinematic">Тебе на верфь. В баре спроси, кто у них занимается грузовыми кораблями.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0022_l001_vendor.wav" TextArea="Cinematic">Вы же уже летали вместе. Открой список знакомых пилотов. Отсюда можно договориться о встрече.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0023_l001_vendor.wav" TextArea="Cinematic">Свободных мест у тебя не осталось. Спроси коменданта, где ещё можно поставить корабль.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0024_l001_vendor.wav" TextArea="Cinematic">У тебя уже есть заказ, Трент. Сначала закончи с ним.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0025_l001_vendor.wav" TextArea="Cinematic">Сегодня на доске пусто. Поспрашивай в баре, вдруг кому нужна помощь.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0026_l001_vendor.wav" TextArea="Cinematic">Сразу договорись, на сколько часов летите. И узнай, по ком твой ведомый ни за что не станет стрелять.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0027_l001_vendor.wav" TextArea="Cinematic">Есть у меня один контакт. Вот, запиши, где искать.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0101_l001_vendor.wav" TextArea="Cinematic">Марта Фосс. Если скажет, что прикроет, так и будет. За границей Рейнланда она только долго не выдержит.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0102_l001_vendor.wav" TextArea="Cinematic">Пауль Дорн. Я ему однажды доверил ящик старого вина. Ни одной разбитой бутылки.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0103_l001_vendor.wav" TextArea="Cinematic">Эрик Шталь стреляет что надо. Сколько стоит твой груз, я бы ему не говорил.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0104_l001_vendor.wav" TextArea="Cinematic">Клара Кун возьмётся за погрузку. Только сразу скажи, когда возвращаешься.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0105_l001_vendor.wav" TextArea="Cinematic">Отто Хельм. Среди обломков он полный контейнер за версту чует. Сразу договорись, кому находка достанется.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0106_l001_vendor.wav" TextArea="Cinematic">Йонас Берг. У него даже последний вагон всегда под присмотром.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0107_l001_vendor.wav" TextArea="Cinematic">Ульрика Райн любит горячие рейсы. Только сначала погляди, чей у неё герб на борту.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0108_l001_vendor.wav" TextArea="Cinematic">Армин Зайдель. Был бы у меня свой караван в Рейнланде, я бы доверил его Армину.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0109_l001_vendor.wav" TextArea="Cinematic">Нора Эккерт. В доках у неё всё спорится. Только ей ещё к брату в мастерскую успеть надо.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0110_l001_vendor.wav" TextArea="Cinematic">Знаешь Феликса Гана? Если есть два маршрута, он полетит туда, где пираты.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0111_l001_vendor.wav" TextArea="Cinematic">Лотта Керн. Сегодня грузит, завтра прикрывает. И ни разу не спросила, что в ящиках.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0112_l001_vendor.wav" TextArea="Cinematic">Ян Кох. Грузить умеет. Только не вздумай оставить его за тридевять земель.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0113_l001_vendor.wav" TextArea="Cinematic">Макс Вайс. К моменту посадки у него уже и груз собран, и приёмщик ждёт.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0114_l001_vendor.wav" TextArea="Cinematic">Инга Фальк. Ей и охрана по плечу, и погрузка. А вот в долг она не работает.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0115_l001_vendor.wav" TextArea="Cinematic">Юлиан Вольф. Поставь его справа и можешь за этот борт не переживать.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0116_l001_vendor.wav" TextArea="Cinematic">Лин Райс за любую работу возьмётся. Только при ней о делах потише.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0117_l001_vendor.wav" TextArea="Cinematic">Джун Прайс. На складе ей скучно, а в охрану я бы её взял.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0118_l001_vendor.wav" TextArea="Cinematic">Том Блейк. Для погрузки на коротком рейсе в самый раз. Часы у него точнее моих.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0119_l001_vendor.wav" TextArea="Cinematic">Майя Коул. С пиратами управится. А вот сторговаться с ней даже мне не удалось.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0120_l001_vendor.wav" TextArea="Cinematic">Оуэн Марш берёт дорого. Зато из засады вытащит и тебя, и твой караван.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0121_l001_vendor.wav" TextArea="Cinematic">Рой Бёрк. Спроси, на кого он вчера работал. Если ответит, потом и мне расскажешь.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0122_l001_vendor.wav" TextArea="Cinematic">Лиза Грант. Если везёшь что-нибудь хрупкое, спроси Лизу. Она с грузом аккуратна.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0123_l001_vendor.wav" TextArea="Cinematic">Нил Парк. До ближайшего фрипорта и с грузом поможет, и прикроет. Дальше уж как поладите.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0124_l001_vendor.wav" TextArea="Cinematic">Рут Уэст из портовых. Видел бы ты, как быстро она загружает состав.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0125_l001_vendor.wav" TextArea="Cinematic">Джек Хейл любит охранять богатые караваны. Я бы на твоём месте следил за ним в оба.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0126_l001_vendor.wav" TextArea="Cinematic">Ада Шоу. В бою не подведёт. А за погрузкой сразу иди к кому-нибудь другому.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0127_l001_vendor.wav" TextArea="Cinematic">Бен Уорд. В какой порт ни прилетишь, он уже знает местные порядки.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0128_l001_vendor.wav" TextArea="Cinematic">Дэвид Рид. Чем больше у тебя пустых вагонов, тем шире у него улыбка.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0129_l001_vendor.wav" TextArea="Cinematic">Элис Дрейк. Пилот опытный. Сначала она захочет взглянуть, на чём ты сам летаешь.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0130_l001_vendor.wav" TextArea="Cinematic">Джейн Миллс поможет с грузом. В дальний рейс с ней лучше взять охрану.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0131_l001_vendor.wav" TextArea="Cinematic">Тебе нужен Хью Белл. Слово держит. Только в земляков он стрелять не станет.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0132_l001_vendor.wav" TextArea="Cinematic">Ральф Вейн. Ас из асов. Меня бы больше волновало, на чьей он стороне.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0133_l001_vendor.wav" TextArea="Cinematic">Эми Сато. Прикроет хоть до края Сириуса, если на обратном пути завернёшь домой к ней.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0134_l001_vendor.wav" TextArea="Cinematic">Рэн Аоки. В доках Осаки его даже ночная смена по голосу узнаёт.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0135_l001_vendor.wav" TextArea="Cinematic">Я бы взял Кэя Мори. Любит идти впереди каравана. Первым увидит засаду.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0136_l001_vendor.wav" TextArea="Cinematic">Ая Оно. Если везёшь воду на рудник, она и на обратный путь груз найдёт.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0137_l001_vendor.wav" TextArea="Cinematic">Хару Нода. Золото с рудника под его охраной вывозят. Многое говорит о пилоте, правда?</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0138_l001_vendor.wav" TextArea="Cinematic">Син Ито. Только дай ему подойти к грузу, а там уж можешь выключать свой магнит.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0139_l001_vendor.wav" TextArea="Cinematic">Рика Като. Сотню караванов провела, а я от неё ни одной байки про подвиги не слышал.</Static>
+<Static AudioFile="MOD\RPG\rm0500\rm0500_frag0140_l001_vendor.wav" TextArea="Cinematic">Леон Брандт. За любую работу берётся, пока не заговоришь о Рейнланде.</Static>
+</Subtitles>

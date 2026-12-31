@@ -1,0 +1,35 @@
+; Exterior station launches only. Read at each departure.
+; Tracking begins on departure. Each row sets the finishing arc:
+; seconds, horizontal angle (degrees, +right), lift (degrees).
+; Limits: 0.4..2.5 seconds, -35..35 degrees. Use enabled = false for stock shots.
+; Short exits and fast ships can shorten the move. Player control never waits.
+[Launch]
+enabled = true
+; Length between HpDockPointX01 and X02: below 70 m, 70..199 m, 200 m and up.
+short = 1.05, 4, 6
+medium = 1.30, 8, 10
+long = 1.45, 10, 12
+
+; Optional overrides keyed by solar archetype, shared by every berth.
+[Stations]
+; Stuttgart police station, gentle aft view like the Yokohama hangar
+space_police01 = 1.40, 4, 4
+; Close hangars and liners
+depot = 1.00, 3, 5
+miningbase_small_ice = 1.00, 3, 5
+miningbase_ice_block = 1.25, 0, 4
+luxury_liner = 1.10, 0, 3
+suprise_luxury_liner = 1.10, 0, 3
+suprise_prison_liner = 0.85, 0, 2
+; Large open departures
+space_freeport01 = 1.45, 10, 13
+space_mining01 = 1.40, 8, 12
+space_police01_columbia = 1.55, 9, 12
+space_police01_honshu = 1.50, 8, 10
+; Cameras already looking back at the nose or down a steep departure
+gas_miner_old = 1.80, 0, 4
+mplatform = 1.55, 0, 4
+mplatform_cargo = 1.55, 0, 4
+freeport7_dock = 1.55, 0, 3
+roid_miner2 = 1.20, 0, 5
+space_arch = 1.15, 2, 4

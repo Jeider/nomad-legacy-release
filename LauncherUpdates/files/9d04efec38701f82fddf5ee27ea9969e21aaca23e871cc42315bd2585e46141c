@@ -1,0 +1,71 @@
+[RpgContact]
+nickname = shipyard_br_avl_02_base
+enabled = true
+base = br_avl_02_base
+rtc = RPG\shipyard\br_avl_02_base.ini
+
+[RpgContact]
+nickname = shipyard_br_cam_04_base
+enabled = true
+base = br_cam_04_base
+rtc = RPG\shipyard\br_cam_04_base.ini
+
+[RpgContact]
+nickname = shipyard_br_wrw_05_base
+enabled = true
+base = br_wrw_05_base
+rtc = RPG\shipyard\br_wrw_05_base.ini
+
+[RpgContact]
+nickname = shipyard_ku_hkd_02_base
+enabled = true
+base = ku_hkd_02_base
+rtc = RPG\shipyard\ku_hkd_02_base.ini
+
+[RpgContact]
+nickname = shipyard_ku_hns_03_base
+enabled = true
+base = ku_hns_03_base
+rtc = RPG\shipyard\ku_hns_03_base.ini
+
+[RpgContact]
+nickname = shipyard_ku_ksu_04_base
+enabled = true
+base = ku_ksu_04_base
+rtc = RPG\shipyard\ku_ksu_04_base.ini
+
+[RpgContact]
+nickname = shipyard_li_col_03_base
+enabled = true
+base = li_col_03_base
+rtc = RPG\shipyard\li_col_03_base.ini
+
+[RpgContact]
+nickname = shipyard_li_for_02_base
+enabled = true
+base = li_for_02_base
+rtc = RPG\shipyard\li_for_02_base.ini
+
+[RpgContact]
+nickname = shipyard_li_mnh_03_base
+enabled = true
+base = li_mnh_03_base
+rtc = RPG\shipyard\li_mnh_03_base.ini
+
+[RpgContact]
+nickname = shipyard_rh_ber_03_base
+enabled = true
+base = rh_ber_03_base
+rtc = RPG\shipyard\rh_ber_03_base.ini
+
+[RpgContact]
+nickname = shipyard_rh_biz_06_base
+enabled = true
+base = rh_biz_06_base
+rtc = RPG\shipyard\rh_biz_06_base.ini
+
+[RpgContact]
+nickname = shipyard_rh_stut_03_base
+enabled = true
+base = rh_stut_03_base
+rtc = RPG\shipyard\rh_stut_03_base.ini

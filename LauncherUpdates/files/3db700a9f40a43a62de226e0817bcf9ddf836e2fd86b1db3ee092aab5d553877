@@ -1,0 +1,821 @@
+{
+  "schema": 1,
+  "group": "rm0400",
+  "language": "ru",
+  "runtime_connected": false,
+  "contract": {
+    "actor_binding": {
+      "vendor": "shipyard_master",
+      "player": "Player"
+    },
+    "bind_mode": 2,
+    "require_existing_actors": true,
+    "session_cameras": {
+      "vendor": "RpgCamera_vendor",
+      "player": "RpgCamera_player"
+    },
+    "position_actors_once": true,
+    "skip": "current_fragment_only"
+  },
+  "dialogue": {
+    "schema": 1,
+    "id": "rm0400",
+    "status": "authored",
+    "scenario": "shipyard_transport_upgrades",
+    "start": "greeting",
+    "binding": {
+      "vendor": "shipyard_master",
+      "player": "Player"
+    },
+    "casting": {
+      "vendor": "Shipyard",
+      "player": "Trent"
+    },
+    "rules": {
+      "reputation": {
+        "enabled": false
+      },
+      "first_greeting": "rm0400_frag0001",
+      "rotation": "shuffle_bag_no_immediate_repeat",
+      "escape_during_speech": "skip_current_fragment"
+    },
+    "fragments": [
+      {
+        "id": "rm0400_frag0001",
+        "role": "vendor",
+        "pool": "greeting",
+        "ru": "Я здесь за грузовой флот отвечаю. Какой корабль будем дорабатывать?",
+        "en": "I handle freighter refits here. Which ship do you have in mind?"
+      },
+      {
+        "id": "rm0400_frag0002",
+        "role": "vendor",
+        "pool": "systems",
+        "ru": "Могу усилить обшивку или поставить турели помощнее. С чего начнём?",
+        "en": "I can reinforce the hull or fit heavier turrets. Where do we start?"
+      },
+      {
+        "id": "rm0400_frag0003",
+        "role": "vendor",
+        "pool": "train_systems",
+        "ru": "У локомотива могу усилить и броню вагонов. А вот пушки ставлю только на сам локомотив.",
+        "en": "An armor refit covers the cars too. The guns go on the locomotive alone."
+      },
+      {
+        "id": "rm0400_frag0004",
+        "role": "vendor",
+        "pool": "armor",
+        "ru": "Поставим броню потолще. На сколько рассчитываешь?",
+        "en": "Let's give that hull some extra plating. How far do you want to go?"
+      },
+      {
+        "id": "rm0400_frag0005",
+        "role": "vendor",
+        "pool": "guns",
+        "ru": "С такими турелями пираты дважды подумают. Насколько усиливаем?",
+        "en": "These turrets will give pirates second thoughts. How much firepower do you want?"
+      },
+      {
+        "id": "rm0400_frag0006",
+        "role": "vendor",
+        "pool": "confirm_armor",
+        "ru": "Вот смета на броню. Приступаем?",
+        "en": "Here's the estimate for the armor. Shall I get started?"
+      },
+      {
+        "id": "rm0400_frag0007",
+        "role": "vendor",
+        "pool": "confirm_guns",
+        "ru": "Вот во что обойдётся весь комплект турелей. Ставим?",
+        "en": "Here's the price for a full set of turrets. Shall I fit them?"
+      },
+      {
+        "id": "rm0400_frag0008",
+        "role": "vendor",
+        "pool": "success",
+        "ru": "Готово. Что-нибудь ещё?",
+        "en": "All done. Anything else?"
+      },
+      {
+        "id": "rm0400_frag0009",
+        "role": "vendor",
+        "pool": "limit",
+        "ru": "Пока это лучшее, что я могу тебе предложить.",
+        "en": "That's the best I can offer you for now."
+      },
+      {
+        "id": "rm0400_frag0010",
+        "role": "vendor",
+        "pool": "no_money",
+        "ru": "На такую работу денег не хватит. Зайди после следующего рейса.",
+        "en": "You're a little short. Come see me after your next run."
+      },
+      {
+        "id": "rm0400_frag0011",
+        "role": "vendor",
+        "pool": "no_parts",
+        "ru": "Таких комплектов сейчас нет на складе. Загляни позже.",
+        "en": "We're out of those kits. Try again later."
+      },
+      {
+        "id": "rm0400_frag0012",
+        "role": "vendor",
+        "pool": "changed",
+        "ru": "Погоди. Мне нужно сверить заказ. Давай начнём сначала.",
+        "en": "Hold on. I need to check the order. Let's start again."
+      },
+      {
+        "id": "rm0400_frag0013",
+        "role": "vendor",
+        "pool": "farewell",
+        "ru": "Удачного рейса, Трент.",
+        "en": "Safe travels, Trent."
+      },
+      {
+        "id": "rm0400_frag0014",
+        "role": "player",
+        "pool": "ask_transport",
+        "ru": "Начнём с первого транспорта.",
+        "en": "Let's start with the first transport."
+      },
+      {
+        "id": "rm0400_frag0015",
+        "role": "player",
+        "pool": "ask_large",
+        "ru": "Хочу улучшить второй транспорт.",
+        "en": "I'd like to upgrade the second transport."
+      },
+      {
+        "id": "rm0400_frag0016",
+        "role": "player",
+        "pool": "ask_train",
+        "ru": "Займёмся локомотивом.",
+        "en": "Let's work on the locomotive."
+      },
+      {
+        "id": "rm0400_frag0017",
+        "role": "player",
+        "pool": "ask_armor",
+        "ru": "Усилим броню.",
+        "en": "Let's reinforce the armor."
+      },
+      {
+        "id": "rm0400_frag0018",
+        "role": "player",
+        "pool": "ask_guns",
+        "ru": "Мне нужны турели помощнее.",
+        "en": "I need more firepower."
+      },
+      {
+        "id": "rm0400_frag0019",
+        "role": "player",
+        "pool": "ask_one",
+        "ru": "Пока на один уровень.",
+        "en": "Just one level for now."
+      },
+      {
+        "id": "rm0400_frag0020",
+        "role": "player",
+        "pool": "ask_max",
+        "ru": "Посчитай, на что хватит моих денег.",
+        "en": "Show me the best I can afford."
+      },
+      {
+        "id": "rm0400_frag0021",
+        "role": "player",
+        "pool": "ask_pay",
+        "ru": "По рукам. Приступай.",
+        "en": "Deal. Go ahead."
+      },
+      {
+        "id": "rm0400_frag0022",
+        "role": "player",
+        "pool": "ask_back",
+        "ru": "Давай ещё раз посмотрим на корабли.",
+        "en": "Let's look at the ships again."
+      },
+      {
+        "id": "rm0400_frag0023",
+        "role": "player",
+        "pool": "ask_leave",
+        "ru": "Спасибо. До встречи.",
+        "en": "Thanks. See you around."
+      }
+    ],
+    "nodes": {
+      "greeting": {
+        "pool": "greeting",
+        "choices": "ships",
+        "text_ru": "Улучшу и нынешний корабль, и все следующие той же модели. Что выберешь?",
+        "text_en": "The refit covers your current ship and all future ships of the same model. Which one?"
+      },
+      "systems": {
+        "pool": "systems",
+        "choices": "branches",
+        "text_ru": "Броня D{armor}   ·   Турели D{guns}   ·   Доступно до D{limit}",
+        "text_en": "Armor D{armor}   ·   Turrets D{guns}   ·   Available up to D{limit}"
+      },
+      "train_systems": {
+        "pool": "train_systems",
+        "choices": "branches",
+        "text_ru": "Броня локомотива и вагонов D{armor}   ·   Турели D{guns}   ·   Предел D{limit}",
+        "text_en": "Locomotive and car armor D{armor}   ·   Turrets D{guns}   ·   Limit D{limit}"
+      },
+      "armor": {
+        "pool": "armor",
+        "choices": "levels",
+        "text_ru": "Броня D{level}   ·   Предел D{limit}   ·   Следующий уровень за {price} кр.",
+        "text_en": "Armor D{level}   ·   Limit D{limit}   ·   Next level for {price} credits"
+      },
+      "guns": {
+        "pool": "guns",
+        "choices": "levels",
+        "text_ru": "Турели D{level}   ·   Предел D{limit}   ·   Следующий уровень за {price} кр.",
+        "text_en": "Turrets D{level}   ·   Limit D{limit}   ·   Next level for {price} credits"
+      },
+      "confirm_armor": {
+        "pool": "confirm_armor",
+        "choices": "payment",
+        "text_ru": "Броня D{level} → D{target}   ·   Прочность {whole},{decimal}% от базовой",
+        "text_en": "Armor D{level} → D{target}   ·   Hull strength {whole}.{decimal}% of stock"
+      },
+      "confirm_guns": {
+        "pool": "confirm_guns",
+        "choices": "payment",
+        "text_ru": "Турели D{level} → D{target}   ·   Урон за залп одной турели {damage}",
+        "text_en": "Turrets D{level} → D{target}   ·   Damage per turret volley {damage}"
+      },
+      "success": {
+        "pool": "success",
+        "choices": "again",
+        "text_ru": "Установлен уровень D{target}. Улучшение сохранится при замене корабля.",
+        "text_en": "D{target} installed. Your replacement ships will keep the upgrade."
+      },
+      "limit": {
+        "pool": "limit",
+        "choices": "again",
+        "text_ru": "Достигнут доступный предел D{limit}. Он зависит от уровня пилота и сюжета.",
+        "text_en": "Your current limit is D{limit}. It depends on pilot level and story progress."
+      },
+      "no_money": {
+        "pool": "no_money",
+        "choices": "again",
+        "text_ru": "Для следующего уровня нужно {price} кр.",
+        "text_en": "The next level costs {price} credits."
+      },
+      "no_parts": {
+        "pool": "no_parts",
+        "choices": "again"
+      },
+      "changed": {
+        "pool": "changed",
+        "choices": "again"
+      },
+      "farewell": {
+        "pool": "farewell",
+        "terminal": true
+      }
+    },
+    "choice_sets": {
+      "ships": [
+        "transport",
+        "large",
+        "train",
+        "leave"
+      ],
+      "branches": [
+        "armor",
+        "guns",
+        "back",
+        "leave"
+      ],
+      "levels": [
+        "one",
+        "max",
+        "back",
+        "leave"
+      ],
+      "payment": [
+        "pay",
+        "back",
+        "leave"
+      ],
+      "again": [
+        "back",
+        "leave"
+      ]
+    },
+    "choices": {
+      "transport": {
+        "pool": "ask_transport",
+        "ru": "Транспорт I",
+        "en": "Transport I",
+        "goto": "systems",
+        "action": "select_transport",
+        "upgrade_model": 1
+      },
+      "large": {
+        "pool": "ask_large",
+        "ru": "Транспорт II",
+        "en": "Transport II",
+        "goto": "systems",
+        "action": "select_transport",
+        "upgrade_model": 2
+      },
+      "train": {
+        "pool": "ask_train",
+        "ru": "Локомотив",
+        "en": "Locomotive",
+        "goto": "train_systems",
+        "action": "select_transport",
+        "upgrade_model": 3
+      },
+      "armor": {
+        "pool": "ask_armor",
+        "ru": "Усилить броню",
+        "en": "Reinforce armor",
+        "goto": "armor",
+        "action": "upgrade_armor"
+      },
+      "guns": {
+        "pool": "ask_guns",
+        "ru": "Усилить турели",
+        "en": "Upgrade turrets",
+        "goto": "guns",
+        "action": "upgrade_turrets"
+      },
+      "one": {
+        "pool": "ask_one",
+        "ru": "+1 уровень",
+        "en": "+1 level",
+        "goto": "confirm_armor",
+        "action": "quote_one"
+      },
+      "max": {
+        "pool": "ask_max",
+        "ru": "Максимум в пределах бюджета",
+        "en": "Highest level I can afford",
+        "goto": "confirm_armor",
+        "action": "quote_max"
+      },
+      "pay": {
+        "pool": "ask_pay",
+        "ru": "Заплатить {price} кр.",
+        "en": "Pay {price} credits",
+        "goto": "success",
+        "action": "buy_upgrade"
+      },
+      "back": {
+        "pool": "ask_back",
+        "ru": "К выбору корабля",
+        "en": "Choose another ship",
+        "goto": "greeting"
+      },
+      "leave": {
+        "pool": "ask_leave",
+        "ru": "Завершить разговор",
+        "en": "Leave",
+        "goto": "farewell"
+      }
+    }
+  },
+  "fragments": [
+    {
+      "id": "rm0400_frag0001",
+      "role": "vendor",
+      "pool": "greeting",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0001.thn",
+      "sha256": "5061dbd5dadeb781d803d3884e126313fca02432f958dc30ccb88e8a096fe58a",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0001_l001_vendor.wav",
+      "audio_sha256": "810a4cb243b37ebebcb24c9386c391fb6246ce98b60386f7d1e755a60c5f824f",
+      "sound": "DX_rm0400_frag0001_l001_vendor_ru",
+      "speech_seconds": 5.982833333333334,
+      "scene_seconds": 7.432833333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Я здесь за грузовой флот отвечаю. Какой корабль будем дорабатывать?"
+    },
+    {
+      "id": "rm0400_frag0002",
+      "role": "vendor",
+      "pool": "systems",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0002.thn",
+      "sha256": "b55db15b1c96c351902feb88fb8e15582bee516f020712fbedd93daf26121e91",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0002_l001_vendor.wav",
+      "audio_sha256": "e0d710d722c129c829ee8e7a56f6977b7028263e021c2d53016d44593ea8d3e9",
+      "sound": "DX_rm0400_frag0002_l001_vendor_ru",
+      "speech_seconds": 6.054958333333333,
+      "scene_seconds": 7.504958333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Могу усилить обшивку или поставить турели помощнее. С чего начнём?"
+    },
+    {
+      "id": "rm0400_frag0003",
+      "role": "vendor",
+      "pool": "train_systems",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0003.thn",
+      "sha256": "9d1ce10e427f0215932d02becf11289dd7ff356957a1bfc0206e8c3747bae778",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0003_l001_vendor.wav",
+      "audio_sha256": "657e9b40003f4f86965611b8f34ad90b96c836355c526a4e6539b2098b1b15c6",
+      "sound": "DX_rm0400_frag0003_l001_vendor_ru",
+      "speech_seconds": 7.789333333333333,
+      "scene_seconds": 9.239333333333335,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "У локомотива могу усилить и броню вагонов. А вот пушки ставлю только на сам локомотив."
+    },
+    {
+      "id": "rm0400_frag0004",
+      "role": "vendor",
+      "pool": "armor",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0004.thn",
+      "sha256": "0d330dbb93f662260ac4572c879c4e0026f45660fc02dc4cfd8f2b710cf2f7ad",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0004_l001_vendor.wav",
+      "audio_sha256": "a62398736ee7714f231a01ac0f7ec968812a6211607e4e06c25ae0c149653831",
+      "sound": "DX_rm0400_frag0004_l001_vendor_ru",
+      "speech_seconds": 4.51925,
+      "scene_seconds": 5.969250000000001,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Поставим броню потолще. На сколько рассчитываешь?"
+    },
+    {
+      "id": "rm0400_frag0005",
+      "role": "vendor",
+      "pool": "guns",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0005.thn",
+      "sha256": "35108332016546a2583e95b73cfcc2c3866ad579cacdff7dba72d04467024b4c",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0005_l001_vendor.wav",
+      "audio_sha256": "77319732289fd077944f9c1946c0b42a582d30c5f0a53fada3e29c45dc785992",
+      "sound": "DX_rm0400_frag0005_l001_vendor_ru",
+      "speech_seconds": 5.8933333333333335,
+      "scene_seconds": 7.343333333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "С такими турелями пираты дважды подумают. Насколько усиливаем?"
+    },
+    {
+      "id": "rm0400_frag0006",
+      "role": "vendor",
+      "pool": "confirm_armor",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0006.thn",
+      "sha256": "15c8af6f561539b76b332efd70cb1a6aab2769b5ae593dd71dd76d33ec14058e",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0006_l001_vendor.wav",
+      "audio_sha256": "e29db14cba76539943624246de3a7e1bcb03fd58628d37898d52d18757d71a7f",
+      "sound": "DX_rm0400_frag0006_l001_vendor_ru",
+      "speech_seconds": 2.8437083333333333,
+      "scene_seconds": 4.293708333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Вот смета на броню. Приступаем?"
+    },
+    {
+      "id": "rm0400_frag0007",
+      "role": "vendor",
+      "pool": "confirm_guns",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0007.thn",
+      "sha256": "03d2e19647a9ff8be27291b6615689bd590a5cd61b53b2add2e196549109d8d9",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0007_l001_vendor.wav",
+      "audio_sha256": "02ca02b5bff4f192dde890706b65226f4e39f117c71cacbcd6022135b22b012a",
+      "sound": "DX_rm0400_frag0007_l001_vendor_ru",
+      "speech_seconds": 4.706958333333334,
+      "scene_seconds": 6.156958333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Вот во что обойдётся весь комплект турелей. Ставим?"
+    },
+    {
+      "id": "rm0400_frag0008",
+      "role": "vendor",
+      "pool": "success",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0008.thn",
+      "sha256": "642265176abd16077f0129d0d4677822fcdb809681c27607592dfc8fe7537d9b",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0008_l001_vendor.wav",
+      "audio_sha256": "edddd72c4a8909de115f75ce1ab4c89a3d79fcf0b4e37cc21f75c5f138f482af",
+      "sound": "DX_rm0400_frag0008_l001_vendor_ru",
+      "speech_seconds": 2.2034583333333333,
+      "scene_seconds": 3.653458333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Готово. Что-нибудь ещё?"
+    },
+    {
+      "id": "rm0400_frag0009",
+      "role": "vendor",
+      "pool": "limit",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0009.thn",
+      "sha256": "ebaf66ca1eb61dddeef732dbb8cce5264b9bd555c4eca5fb98450635b42525dc",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0009_l001_vendor.wav",
+      "audio_sha256": "03cf2cd3da12dd0de37e450156ff827516e6abd182de470b4b53f93864cd8a95",
+      "sound": "DX_rm0400_frag0009_l001_vendor_ru",
+      "speech_seconds": 3.6225833333333335,
+      "scene_seconds": 5.072583333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Пока это лучшее, что я могу тебе предложить."
+    },
+    {
+      "id": "rm0400_frag0010",
+      "role": "vendor",
+      "pool": "no_money",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0010.thn",
+      "sha256": "b04a5e43448b969e81122212fb66bb7c177091368c6b6654db88761c6ac24654",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0010_l001_vendor.wav",
+      "audio_sha256": "0e8c700dcaaa5ee9b7a12892d757c193c2da1266e3c7d9912abae08139542c49",
+      "sound": "DX_rm0400_frag0010_l001_vendor_ru",
+      "speech_seconds": 5.764083333333334,
+      "scene_seconds": 7.214083333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "На такую работу денег не хватит. Зайди после следующего рейса."
+    },
+    {
+      "id": "rm0400_frag0011",
+      "role": "vendor",
+      "pool": "no_parts",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0011.thn",
+      "sha256": "623eb5f0636acda054edabceb5e49ceaa5e2e999cd8e9040e6c9324eef8caddf",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0011_l001_vendor.wav",
+      "audio_sha256": "98c43abec0b7413f4f9ed5ae4a790f87b0b58d89e80c2606af10113f91dff6e0",
+      "sound": "DX_rm0400_frag0011_l001_vendor_ru",
+      "speech_seconds": 4.976333333333334,
+      "scene_seconds": 6.426333333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Таких комплектов сейчас нет на складе. Загляни позже."
+    },
+    {
+      "id": "rm0400_frag0012",
+      "role": "vendor",
+      "pool": "changed",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0012.thn",
+      "sha256": "51ba05c38301cd346b61d4de626d53f8984707962b62d2536b32b5d76ae05d22",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0012_l001_vendor.wav",
+      "audio_sha256": "3ab04d66c71c6b69233296758724c55011052c4679af4127a190fe767b3ebfb0",
+      "sound": "DX_rm0400_frag0012_l001_vendor_ru",
+      "speech_seconds": 5.0585,
+      "scene_seconds": 6.508500000000001,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Погоди. Мне нужно сверить заказ. Давай начнём сначала."
+    },
+    {
+      "id": "rm0400_frag0013",
+      "role": "vendor",
+      "pool": "farewell",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0013.thn",
+      "sha256": "77789dfd19e51229c3a6825f0c7b1448c0c48dd558155204f386c1364c1e6150",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0013_l001_vendor.wav",
+      "audio_sha256": "01b46a5e5ae67a1d5fe86853c57bade24ffd3b47c2fe88aa7bb915ddc32f01a1",
+      "sound": "DX_rm0400_frag0013_l001_vendor_ru",
+      "speech_seconds": 2.07825,
+      "scene_seconds": 3.52825,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Удачного рейса, Трент."
+    },
+    {
+      "id": "rm0400_frag0014",
+      "role": "player",
+      "pool": "ask_transport",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0014.thn",
+      "sha256": "c1afece33c6579566b4746d4fa8884ec8fff79ab5b10548bab932f62835d86a6",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0014_l001_player.wav",
+      "audio_sha256": "fe8191da847695db62eb4ba557f8b5b39fc20f19662188ebe7a5eb88b69aa487",
+      "sound": "DX_rm0400_frag0014_l001_player_ru",
+      "speech_seconds": 1.654,
+      "scene_seconds": 3.104,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Начнём с первого транспорта."
+    },
+    {
+      "id": "rm0400_frag0015",
+      "role": "player",
+      "pool": "ask_large",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0015.thn",
+      "sha256": "05f8aca30cb5157f5fc03ed4ead4f9aef6a9c029aa09daf45491e420b0ec875a",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0015_l001_player.wav",
+      "audio_sha256": "a6bc18c8bae08ffc1846b9b4ef4f3de0668f22d9a01c3b9666daea804c3812a6",
+      "sound": "DX_rm0400_frag0015_l001_player_ru",
+      "speech_seconds": 2.4322083333333335,
+      "scene_seconds": 3.8822083333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Хочу улучшить второй транспорт."
+    },
+    {
+      "id": "rm0400_frag0016",
+      "role": "player",
+      "pool": "ask_train",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0016.thn",
+      "sha256": "9511d8cf2321b3a553af210ef6af6a659c3aadb68c8de139428ad92b14f2d502",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0016_l001_player.wav",
+      "audio_sha256": "9bdc7ef61767d95439d8fd7ea97871a5f7710bf85465dd11eea7fb0ad2541e8b",
+      "sound": "DX_rm0400_frag0016_l001_player_ru",
+      "speech_seconds": 1.695375,
+      "scene_seconds": 3.145375,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Займёмся локомотивом."
+    },
+    {
+      "id": "rm0400_frag0017",
+      "role": "player",
+      "pool": "ask_armor",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0017.thn",
+      "sha256": "219e171ac33c075ca1e9a96ea77e9123de5a8e720fdafcd07f596c36ff44f925",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0017_l001_player.wav",
+      "audio_sha256": "dc738558f2ca10fd5dfc6d5a8e5385459baf2fd61d6fe147d0c03c02b2e0e956",
+      "sound": "DX_rm0400_frag0017_l001_player_ru",
+      "speech_seconds": 1.538125,
+      "scene_seconds": 2.988125,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Усилим броню."
+    },
+    {
+      "id": "rm0400_frag0018",
+      "role": "player",
+      "pool": "ask_guns",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0018.thn",
+      "sha256": "9d6f4fbda64802147d9e3820fa2437c7741e3c671812f70fd53a028bbcd46f66",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0018_l001_player.wav",
+      "audio_sha256": "b20698ba0d0042f47eb24c63b65e7aff773135f95e8f375e582e0b700d9bf824",
+      "sound": "DX_rm0400_frag0018_l001_player_ru",
+      "speech_seconds": 1.98825,
+      "scene_seconds": 3.43825,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Мне нужны турели помощнее."
+    },
+    {
+      "id": "rm0400_frag0019",
+      "role": "player",
+      "pool": "ask_one",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0019.thn",
+      "sha256": "addbf6f26191cd69308abc75c544b684081446ef83de1e7f608aa3808ec4b3ac",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0019_l001_player.wav",
+      "audio_sha256": "317fa6b56f89b955fbbfd02614eb46849e6e90fbcebccb6c1ad45672eb170e55",
+      "sound": "DX_rm0400_frag0019_l001_player_ru",
+      "speech_seconds": 1.7690416666666666,
+      "scene_seconds": 3.2190416666666666,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Пока на один уровень."
+    },
+    {
+      "id": "rm0400_frag0020",
+      "role": "player",
+      "pool": "ask_max",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0020.thn",
+      "sha256": "d86b50cfcdb2cd49b286e6b067d70e747c8b811e0b03117734c31e5877975ad9",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0020_l001_player.wav",
+      "audio_sha256": "f9bc87ed13b4f8f65f2b33ef09c1de3795c54e10905e74d14273e18922b1462a",
+      "sound": "DX_rm0400_frag0020_l001_player_ru",
+      "speech_seconds": 2.597125,
+      "scene_seconds": 4.047124999999999,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Посчитай, на что хватит моих денег."
+    },
+    {
+      "id": "rm0400_frag0021",
+      "role": "player",
+      "pool": "ask_pay",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0021.thn",
+      "sha256": "978f2dc3282a620d85a3866c2735425aaf6aad013bfa2416fb130af1886eaf54",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0021_l001_player.wav",
+      "audio_sha256": "2d10acce9ae602f25f1abb72f4de620f6c23842a7fe2bfe10c809d69c608cf75",
+      "sound": "DX_rm0400_frag0021_l001_player_ru",
+      "speech_seconds": 1.7774583333333334,
+      "scene_seconds": 3.2274583333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "По рукам. Приступай."
+    },
+    {
+      "id": "rm0400_frag0022",
+      "role": "player",
+      "pool": "ask_back",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0022.thn",
+      "sha256": "2c074ca05a84d6895a8c55cac4b4994f6e0b3249fdbfbcc8ca3077a6d93a938e",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0022_l001_player.wav",
+      "audio_sha256": "ac8565fb56067b6904cd3f11caaf6ecb1bf29dc553c736ae8d5139db6aa70f60",
+      "sound": "DX_rm0400_frag0022_l001_player_ru",
+      "speech_seconds": 2.5912916666666668,
+      "scene_seconds": 4.041291666666666,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Давай ещё раз посмотрим на корабли."
+    },
+    {
+      "id": "rm0400_frag0023",
+      "role": "player",
+      "pool": "ask_leave",
+      "path": "SCRIPTS/RPG/rm0400/ru/rm0400_frag0023.thn",
+      "sha256": "fb39e5650ab393b25c487ce72bf0fca8f22c414ec0b0c9be8899d39ea51b5f4a",
+      "audio": "AUDIO/MOD/RPG/rm0400/rm0400_frag0023_l001_player.wav",
+      "audio_sha256": "de3148745f25fe27e6981ba6c2bf73da5e73ef6ee5c2443359f56f350f673a2a",
+      "sound": "DX_rm0400_frag0023_l001_player_ru",
+      "speech_seconds": 1.8285416666666667,
+      "scene_seconds": 3.2785416666666665,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Спасибо. До встречи."
+    }
+  ],
+  "gestures": [
+    {
+      "role": "vendor",
+      "step": 0,
+      "path": "SCRIPTS/RPG/rm0400/gestures/vendor_01.thn",
+      "duration": 14.4,
+      "sha256": "c4c762fd081dffdbdbdb890ad866d9f90d75c380c888b6fde1349bf31f10e9dc"
+    },
+    {
+      "role": "vendor",
+      "step": 1,
+      "path": "SCRIPTS/RPG/rm0400/gestures/vendor_02.thn",
+      "duration": 10.15,
+      "sha256": "718eda28bce4f07653774d5afbd91b053d6faed2b96f63944e19fa4dc8195f7a"
+    },
+    {
+      "role": "vendor",
+      "step": 2,
+      "path": "SCRIPTS/RPG/rm0400/gestures/vendor_03.thn",
+      "duration": 10.15,
+      "sha256": "a297c8d5866b075326499bffd10b15d780232e3a4987e0939916e1a79a2ddfaa"
+    },
+    {
+      "role": "vendor",
+      "step": 3,
+      "path": "SCRIPTS/RPG/rm0400/gestures/vendor_04.thn",
+      "duration": 14.4,
+      "sha256": "c4c762fd081dffdbdbdb890ad866d9f90d75c380c888b6fde1349bf31f10e9dc"
+    },
+    {
+      "role": "vendor",
+      "step": 4,
+      "path": "SCRIPTS/RPG/rm0400/gestures/vendor_05.thn",
+      "duration": 10.15,
+      "sha256": "718eda28bce4f07653774d5afbd91b053d6faed2b96f63944e19fa4dc8195f7a"
+    },
+    {
+      "role": "vendor",
+      "step": 5,
+      "path": "SCRIPTS/RPG/rm0400/gestures/vendor_06.thn",
+      "duration": 10.15,
+      "sha256": "a297c8d5866b075326499bffd10b15d780232e3a4987e0939916e1a79a2ddfaa"
+    },
+    {
+      "role": "vendor",
+      "step": 6,
+      "path": "SCRIPTS/RPG/rm0400/gestures/vendor_07.thn",
+      "duration": 10.4,
+      "sha256": "7f75784f9bcc7e26e9cc065811ae393826e5ee544f67f1c64b95bb4fb44c5201"
+    },
+    {
+      "role": "vendor",
+      "step": 7,
+      "path": "SCRIPTS/RPG/rm0400/gestures/vendor_08.thn",
+      "duration": 10.4,
+      "sha256": "1f29f93d413c40d5fe16f13da5f66c004bc07d5fff1b5b2a287d497ac107b09f"
+    },
+    {
+      "role": "player",
+      "step": 0,
+      "path": "SCRIPTS/RPG/rm0400/gestures/player_01.thn",
+      "duration": 14.4,
+      "sha256": "ad101b339a81a29f1dde78cea72f43e7455854d89a3582a4e69e0f3108a815f5"
+    },
+    {
+      "role": "player",
+      "step": 1,
+      "path": "SCRIPTS/RPG/rm0400/gestures/player_02.thn",
+      "duration": 10.15,
+      "sha256": "75894e334c66c5295c28591c58a240451d7e209ab8834d49c570aac3eff958b3"
+    },
+    {
+      "role": "player",
+      "step": 2,
+      "path": "SCRIPTS/RPG/rm0400/gestures/player_03.thn",
+      "duration": 10.15,
+      "sha256": "04c74550bc445148e7e2164d5510b7258905ff5539462fa29249206a29e75213"
+    },
+    {
+      "role": "player",
+      "step": 3,
+      "path": "SCRIPTS/RPG/rm0400/gestures/player_04.thn",
+      "duration": 14.4,
+      "sha256": "ad101b339a81a29f1dde78cea72f43e7455854d89a3582a4e69e0f3108a815f5"
+    },
+    {
+      "role": "player",
+      "step": 4,
+      "path": "SCRIPTS/RPG/rm0400/gestures/player_05.thn",
+      "duration": 10.15,
+      "sha256": "75894e334c66c5295c28591c58a240451d7e209ab8834d49c570aac3eff958b3"
+    },
+    {
+      "role": "player",
+      "step": 5,
+      "path": "SCRIPTS/RPG/rm0400/gestures/player_06.thn",
+      "duration": 10.15,
+      "sha256": "04c74550bc445148e7e2164d5510b7258905ff5539462fa29249206a29e75213"
+    },
+    {
+      "role": "player",
+      "step": 6,
+      "path": "SCRIPTS/RPG/rm0400/gestures/player_07.thn",
+      "duration": 10.4,
+      "sha256": "080ba30e1651912c10e3b56437b8da463a9c1779516fa451665ecf3c29e5e657"
+    },
+    {
+      "role": "player",
+      "step": 7,
+      "path": "SCRIPTS/RPG/rm0400/gestures/player_08.thn",
+      "duration": 10.4,
+      "sha256": "f16fbab30e398535f39f1bade8ae287e742867068e636d8fd4b89b4156506173"
+    }
+  ],
+  "gesture_sequence": "SEQUENCE_MALE_STAND_RHAND_ALT2"
+}

@@ -1,0 +1,710 @@
+{
+  "schema": 1,
+  "group": "rm0502",
+  "language": "en",
+  "runtime_connected": false,
+  "contract": {
+    "actor_binding": {
+      "vendor": "wingman_female",
+      "player": "Player"
+    },
+    "bind_mode": 2,
+    "require_existing_actors": true,
+    "session_cameras": {
+      "vendor": "RpgCamera_vendor",
+      "player": "RpgCamera_player"
+    },
+    "position_actors_once": true,
+    "skip": "current_fragment_only"
+  },
+  "dialogue": {
+    "schema": 1,
+    "id": "rm0502",
+    "status": "authored",
+    "scenario": "wingman_female",
+    "start": "pilot_01",
+    "binding": {
+      "vendor": "wingman_female",
+      "player": "Player"
+    },
+    "casting": {
+      "vendor": "WingmanFemale",
+      "player": "Trent"
+    },
+    "rules": {
+      "reputation": {
+        "enabled": false
+      },
+      "first_greeting": "rm0502_frag0001",
+      "rotation": "shuffle_bag_no_immediate_repeat",
+      "escape_during_speech": "skip_current_fragment"
+    },
+    "fragments": [
+      {
+        "id": "rm0502_frag0001",
+        "role": "vendor",
+        "pool": "pilot_01",
+        "ru": "Если берёшь курс на Берлин, я с тобой. Только не оставляй меня надолго за границей.",
+        "en": "Heading for Berlin? Count me in. Just don't keep me abroad too long."
+      },
+      {
+        "id": "rm0502_frag0004",
+        "role": "vendor",
+        "pool": "pilot_04",
+        "ru": "На рейс за ворота согласна. На полгода за воротами меня не жди.",
+        "en": "A run through the gate is fine. Six months on the other side is out."
+      },
+      {
+        "id": "rm0502_frag0007",
+        "role": "vendor",
+        "pool": "pilot_07",
+        "ru": "Я не стреляю по своим. Герб на борту видишь?",
+        "en": "I won't fire on my own people. See that crest on my hull?"
+      },
+      {
+        "id": "rm0502_frag0009",
+        "role": "vendor",
+        "pool": "pilot_09",
+        "ru": "Надолго от Дрездена не ухожу. У нас с братом своя мастерская.",
+        "en": "I stay close to Dresden. My brother and I own a workshop there."
+      },
+      {
+        "id": "rm0502_frag0011",
+        "role": "vendor",
+        "pool": "pilot_11",
+        "ru": "Два часа в космосе для меня два часа. Без разницы, что ты там везёшь.",
+        "en": "Two hours in space is two hours to me. I don't care what you haul."
+      },
+      {
+        "id": "rm0502_frag0014",
+        "role": "vendor",
+        "pool": "pilot_14",
+        "ru": "Мне всё равно, куда лететь. Только с оплатой не тяни.",
+        "en": "I'll fly anywhere. Just pay me on time."
+      },
+      {
+        "id": "rm0502_frag0016",
+        "role": "vendor",
+        "pool": "pilot_16",
+        "ru": "За чужие секреты платят лучше, чем за контейнеры. Но с чего-то ведь надо начать.",
+        "en": "Secrets pay better than containers. But we all start somewhere."
+      },
+      {
+        "id": "rm0502_frag0017",
+        "role": "vendor",
+        "pool": "pilot_17",
+        "ru": "Доставить до ворот могу. Дежурить на складе я больше не собираюсь.",
+        "en": "I'll get you to the gate. I'm done standing guard at warehouses."
+      },
+      {
+        "id": "rm0502_frag0019",
+        "role": "vendor",
+        "pool": "pilot_19",
+        "ru": "Работаю за часовой тариф. А вот торговаться мы будем здесь.",
+        "en": "I work by the hour. We settle the rate right here."
+      },
+      {
+        "id": "rm0502_frag0022",
+        "role": "vendor",
+        "pool": "pilot_22",
+        "ru": "На датчиках экономить нельзя. Один удар, и получатель разворачивает всю партию.",
+        "en": "Never skimp on sensors. One knock and the customer turns the whole shipment away."
+      },
+      {
+        "id": "rm0502_frag0024",
+        "role": "vendor",
+        "pool": "pilot_24",
+        "ru": "Я из портовых. Люблю видеть, как пустой состав за смену становится полным.",
+        "en": "I grew up at the docks. I like seeing an empty train filled in one shift."
+      },
+      {
+        "id": "rm0502_frag0026",
+        "role": "vendor",
+        "pool": "pilot_26",
+        "ru": "Прикрывать торговцев буду. А работу грузчика оставь тем, кто этому учился.",
+        "en": "I'll cover your merchants. Let the stevedores handle the freight."
+      },
+      {
+        "id": "rm0502_frag0029",
+        "role": "vendor",
+        "pool": "pilot_29",
+        "ru": "Для начала посмотрим, как твой корабль держит удар.",
+        "en": "First let's see how your ship takes a hit."
+      },
+      {
+        "id": "rm0502_frag0030",
+        "role": "vendor",
+        "pool": "pilot_30",
+        "ru": "Возьмусь за короткий рейс. За длинный только с хорошим конвоем.",
+        "en": "I'll do a short run. For a long one I want an escort."
+      },
+      {
+        "id": "rm0502_frag0033",
+        "role": "vendor",
+        "pool": "pilot_33",
+        "ru": "Обратно через Кусю. Это моё единственное условие.",
+        "en": "We go back through Kyushu. That's my only condition."
+      },
+      {
+        "id": "rm0502_frag0036",
+        "role": "vendor",
+        "pool": "pilot_36",
+        "ru": "С рудокопами у меня уговор. Воду им, руду нам, и никакой стрельбы.",
+        "en": "I have a deal with the miners. Water for them, ore for us, no shooting."
+      },
+      {
+        "id": "rm0502_frag0039",
+        "role": "vendor",
+        "pool": "pilot_39",
+        "ru": "Провела здесь больше сотни караванов. Если повезёт, твой тоже пройдёт.",
+        "en": "I've taken a hundred convoys through here. With luck yours will get through too."
+      },
+      {
+        "id": "rm0502_frag0101",
+        "role": "vendor",
+        "pool": "equipment",
+        "ru": "Мне нужно снаряжение получше. Следующий бой могу не пережить.",
+        "en": "I need better equipment. I might not survive the next fight."
+      },
+      {
+        "id": "rm0502_frag0102",
+        "role": "vendor",
+        "pool": "homesick",
+        "ru": "Дом далеко. Когда мы вернёмся?",
+        "en": "We're far from home. When are we heading back?"
+      },
+      {
+        "id": "rm0502_frag0103",
+        "role": "vendor",
+        "pool": "bonus",
+        "ru": "За такую работу я жду премию. Иначе нам пора расстаться.",
+        "en": "I expect a bonus for this. Otherwise we should part ways."
+      },
+      {
+        "id": "rm0502_frag0104",
+        "role": "vendor",
+        "pool": "leaving",
+        "ru": "На следующей базе я сойду. Решение принято.",
+        "en": "I'm leaving at the next base. My mind's made up."
+      },
+      {
+        "id": "rm0502_frag0105",
+        "role": "vendor",
+        "pool": "loyal",
+        "ru": "С такой командой я хоть на край Сириуса.",
+        "en": "I'd follow this crew to the edge of Sirius."
+      },
+      {
+        "id": "rm0502_frag0106",
+        "role": "vendor",
+        "pool": "ready",
+        "ru": "Всё в порядке. Какой у нас следующий рейс?",
+        "en": "All good. Where are we going next?"
+      },
+      {
+        "id": "rm0502_frag0107",
+        "role": "vendor",
+        "pool": "unpaid",
+        "ru": "Оплата не прошла. Я жду свои деньги.",
+        "en": "Payment failed. You still owe me."
+      }
+    ],
+    "nodes": {
+      "pilot_01": {
+        "pool": "pilot_01",
+        "terminal": true
+      },
+      "pilot_04": {
+        "pool": "pilot_04",
+        "terminal": true
+      },
+      "pilot_07": {
+        "pool": "pilot_07",
+        "terminal": true
+      },
+      "pilot_09": {
+        "pool": "pilot_09",
+        "terminal": true
+      },
+      "pilot_11": {
+        "pool": "pilot_11",
+        "terminal": true
+      },
+      "pilot_14": {
+        "pool": "pilot_14",
+        "terminal": true
+      },
+      "pilot_16": {
+        "pool": "pilot_16",
+        "terminal": true
+      },
+      "pilot_17": {
+        "pool": "pilot_17",
+        "terminal": true
+      },
+      "pilot_19": {
+        "pool": "pilot_19",
+        "terminal": true
+      },
+      "pilot_22": {
+        "pool": "pilot_22",
+        "terminal": true
+      },
+      "pilot_24": {
+        "pool": "pilot_24",
+        "terminal": true
+      },
+      "pilot_26": {
+        "pool": "pilot_26",
+        "terminal": true
+      },
+      "pilot_29": {
+        "pool": "pilot_29",
+        "terminal": true
+      },
+      "pilot_30": {
+        "pool": "pilot_30",
+        "terminal": true
+      },
+      "pilot_33": {
+        "pool": "pilot_33",
+        "terminal": true
+      },
+      "pilot_36": {
+        "pool": "pilot_36",
+        "terminal": true
+      },
+      "pilot_39": {
+        "pool": "pilot_39",
+        "terminal": true
+      },
+      "equipment": {
+        "pool": "equipment",
+        "terminal": true
+      },
+      "homesick": {
+        "pool": "homesick",
+        "terminal": true
+      },
+      "bonus": {
+        "pool": "bonus",
+        "terminal": true
+      },
+      "leaving": {
+        "pool": "leaving",
+        "terminal": true
+      },
+      "loyal": {
+        "pool": "loyal",
+        "terminal": true
+      },
+      "ready": {
+        "pool": "ready",
+        "terminal": true
+      },
+      "unpaid": {
+        "pool": "unpaid",
+        "terminal": true
+      }
+    },
+    "choice_sets": {},
+    "choices": {}
+  },
+  "fragments": [
+    {
+      "id": "rm0502_frag0001",
+      "role": "vendor",
+      "pool": "pilot_01",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0001.thn",
+      "sha256": "3d8926e7b934f528cae9fcb7614da7eb02d4811bec86ef1964a28d5109790b7b",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0001_l001_vendor.wav",
+      "audio_sha256": "814716d365ba69e97be120df455bcecf25214fe648bd0ca079c82467b5a6c72c",
+      "sound": "DX_rm0502_frag0001_l001_vendor_en",
+      "speech_seconds": 4.35725,
+      "scene_seconds": 5.80725,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Heading for Berlin? Count me in. Just don't keep me abroad too long."
+    },
+    {
+      "id": "rm0502_frag0004",
+      "role": "vendor",
+      "pool": "pilot_04",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0004.thn",
+      "sha256": "41e1b53d0d2e0ccb780d0f8c0723ea00c04eee7b0ec72ef6b9f0ac21319a5b6b",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0004_l001_vendor.wav",
+      "audio_sha256": "015cf814e369eeebecd8144fd45f3e1fdda45e7d5c9a678db6f5e01141470622",
+      "sound": "DX_rm0502_frag0004_l001_vendor_en",
+      "speech_seconds": 4.2861666666666665,
+      "scene_seconds": 5.736166666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "A run through the gate is fine. Six months on the other side is out."
+    },
+    {
+      "id": "rm0502_frag0007",
+      "role": "vendor",
+      "pool": "pilot_07",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0007.thn",
+      "sha256": "21edeaa11618f68253fefa1d25c775cb7ce47d7f1b83e28831f073d64c433489",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0007_l001_vendor.wav",
+      "audio_sha256": "bd53860a55072134e3b25bb6af56ecfe81f6ea2b2c85c8080f3da89a78baafd7",
+      "sound": "DX_rm0502_frag0007_l001_vendor_en",
+      "speech_seconds": 3.492,
+      "scene_seconds": 4.942,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I won't fire on my own people. See that crest on my hull?"
+    },
+    {
+      "id": "rm0502_frag0009",
+      "role": "vendor",
+      "pool": "pilot_09",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0009.thn",
+      "sha256": "6a11e5846900c2bf718bc7fd82cf8afcf0e9f8d551c5a131feb79dfe317ef2c1",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0009_l001_vendor.wav",
+      "audio_sha256": "70b29e90567c9078990c985ae07b3430c68261f6ab448619376e4b4daf8d4d0b",
+      "sound": "DX_rm0502_frag0009_l001_vendor_en",
+      "speech_seconds": 4.043166666666667,
+      "scene_seconds": 5.493166666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I stay close to Dresden. My brother and I own a workshop there."
+    },
+    {
+      "id": "rm0502_frag0011",
+      "role": "vendor",
+      "pool": "pilot_11",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0011.thn",
+      "sha256": "72dec8e69332205d899c514edc20180d2001db8faf1b4bcf5862e89b56e7eadf",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0011_l001_vendor.wav",
+      "audio_sha256": "8279a1fec8b51b39606f65059014f3f90066b9f1cb5a767bfa08b740e4b845f6",
+      "sound": "DX_rm0502_frag0011_l001_vendor_en",
+      "speech_seconds": 4.097625,
+      "scene_seconds": 5.547625,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Two hours in space is two hours to me. I don't care what you haul."
+    },
+    {
+      "id": "rm0502_frag0014",
+      "role": "vendor",
+      "pool": "pilot_14",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0014.thn",
+      "sha256": "37cacd2e63e3932372d9c9126dbdef06968bc58233f72be319bd0f4a93832c46",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0014_l001_vendor.wav",
+      "audio_sha256": "41ebfe16c0f1900a2042dfe436761f6fef2d4574814bc805710ae679c0a08ec8",
+      "sound": "DX_rm0502_frag0014_l001_vendor_en",
+      "speech_seconds": 2.4194166666666668,
+      "scene_seconds": 3.8694166666666665,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I'll fly anywhere. Just pay me on time."
+    },
+    {
+      "id": "rm0502_frag0016",
+      "role": "vendor",
+      "pool": "pilot_16",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0016.thn",
+      "sha256": "75843a3cb7c2e188a0c5ae4f59352e6b040c424c65ea40ab72ccba89ec6a2897",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0016_l001_vendor.wav",
+      "audio_sha256": "197943e6bf32cf60ef59dc5522d140c6d8d9ffc90b68c08a998a0981e05b7d2e",
+      "sound": "DX_rm0502_frag0016_l001_vendor_en",
+      "speech_seconds": 4.206791666666667,
+      "scene_seconds": 5.656791666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Secrets pay better than containers. But we all start somewhere."
+    },
+    {
+      "id": "rm0502_frag0017",
+      "role": "vendor",
+      "pool": "pilot_17",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0017.thn",
+      "sha256": "d87ce012ec34a5702a2966ef347a32d0f56a63c9f6262c31fa8b201107c7a717",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0017_l001_vendor.wav",
+      "audio_sha256": "f6fa524274d6c76deac6a2b0c85b3624e741e69a4fef2cd27462ed94d6196091",
+      "sound": "DX_rm0502_frag0017_l001_vendor_en",
+      "speech_seconds": 3.7227083333333333,
+      "scene_seconds": 5.1727083333333335,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I'll get you to the gate. I'm done standing guard at warehouses."
+    },
+    {
+      "id": "rm0502_frag0019",
+      "role": "vendor",
+      "pool": "pilot_19",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0019.thn",
+      "sha256": "78f8e0714bf6072c76a65f6581fd0517540b62e934372c57246f2412117224bf",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0019_l001_vendor.wav",
+      "audio_sha256": "53f75d682bbb4bb3c3e422169c19042916584cd25c4f021f42587af958b6894e",
+      "sound": "DX_rm0502_frag0019_l001_vendor_en",
+      "speech_seconds": 2.82025,
+      "scene_seconds": 4.27025,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I work by the hour. We settle the rate right here."
+    },
+    {
+      "id": "rm0502_frag0022",
+      "role": "vendor",
+      "pool": "pilot_22",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0022.thn",
+      "sha256": "50f2ba5d096e1caee055ca74aa260c44c34be341a78d3b0d6df5995574dfa87c",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0022_l001_vendor.wav",
+      "audio_sha256": "9a266b3147aabd4fbf320ef2322b645279a3b0806d60d743ca1913c097a1064e",
+      "sound": "DX_rm0502_frag0022_l001_vendor_en",
+      "speech_seconds": 5.331833333333333,
+      "scene_seconds": 6.781833333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Never skimp on sensors. One knock and the customer turns the whole shipment away."
+    },
+    {
+      "id": "rm0502_frag0024",
+      "role": "vendor",
+      "pool": "pilot_24",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0024.thn",
+      "sha256": "186ce9d08522e89fa0f35b004f17a38df7067a1ed00091ac6755419938a750c0",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0024_l001_vendor.wav",
+      "audio_sha256": "69bc0f6d1eafbf357d3b10bddbb64fa3d218b8bb59c03fa7e8f2029529258d6e",
+      "sound": "DX_rm0502_frag0024_l001_vendor_en",
+      "speech_seconds": 4.614833333333333,
+      "scene_seconds": 6.0648333333333335,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I grew up at the docks. I like seeing an empty train filled in one shift."
+    },
+    {
+      "id": "rm0502_frag0026",
+      "role": "vendor",
+      "pool": "pilot_26",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0026.thn",
+      "sha256": "92665bed9c4b4a0658d7b25d4144cafdca1a4b35aaed41bf2821ceff14e722e6",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0026_l001_vendor.wav",
+      "audio_sha256": "237659e69ad514f865e7e94e90573a2a79fd2ac15ea53e371d6eb21298894f35",
+      "sound": "DX_rm0502_frag0026_l001_vendor_en",
+      "speech_seconds": 4.312583333333333,
+      "scene_seconds": 5.762583333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I'll cover your merchants. Let the stevedores handle the freight."
+    },
+    {
+      "id": "rm0502_frag0029",
+      "role": "vendor",
+      "pool": "pilot_29",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0029.thn",
+      "sha256": "addcc61ce2aaa48e36df62894459dd4b82a8629f734186d0e9ad486be888bfe5",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0029_l001_vendor.wav",
+      "audio_sha256": "2bc483829eb5e8f7497bd1dc43b866063ac7577442087150406fe1e742544b34",
+      "sound": "DX_rm0502_frag0029_l001_vendor_en",
+      "speech_seconds": 2.695291666666667,
+      "scene_seconds": 4.145291666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "First let's see how your ship takes a hit."
+    },
+    {
+      "id": "rm0502_frag0030",
+      "role": "vendor",
+      "pool": "pilot_30",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0030.thn",
+      "sha256": "3be2f088f3e2b733c3087e0d882b8adcfe87edca382e3b435e3bf0bd050dbb53",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0030_l001_vendor.wav",
+      "audio_sha256": "3aa29405f80a81951498a39442b2d6a24a0cb2d08192249c8292563c77d678ff",
+      "sound": "DX_rm0502_frag0030_l001_vendor_en",
+      "speech_seconds": 3.1258333333333335,
+      "scene_seconds": 4.575833333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I'll do a short run. For a long one I want an escort."
+    },
+    {
+      "id": "rm0502_frag0033",
+      "role": "vendor",
+      "pool": "pilot_33",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0033.thn",
+      "sha256": "50daa4fd8cb9610d3f5a3a6af8c3ff3db9b97f31825fe0b5083bfcfc0bd3a869",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0033_l001_vendor.wav",
+      "audio_sha256": "7b88b628f30fc86bbf5a5096dde72856d1e924d08d5555f597554a312e02e8a8",
+      "sound": "DX_rm0502_frag0033_l001_vendor_en",
+      "speech_seconds": 3.426,
+      "scene_seconds": 4.8759999999999994,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "We go back through Kyushu. That's my only condition."
+    },
+    {
+      "id": "rm0502_frag0036",
+      "role": "vendor",
+      "pool": "pilot_36",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0036.thn",
+      "sha256": "58faf5e82aef01c4df4636a3d21a1b1c8b1e9892443e902f5be02be64e67a099",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0036_l001_vendor.wav",
+      "audio_sha256": "adfa0b06cdf84d5a30231b54533071175e5be752a17543905b664e06ef08b3eb",
+      "sound": "DX_rm0502_frag0036_l001_vendor_en",
+      "speech_seconds": 4.4210416666666665,
+      "scene_seconds": 5.871041666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I have a deal with the miners. Water for them, ore for us, no shooting."
+    },
+    {
+      "id": "rm0502_frag0039",
+      "role": "vendor",
+      "pool": "pilot_39",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0039.thn",
+      "sha256": "a7af967fb8bd74ebba70e2325db00ea161d265132e8dfc1ec5dd62a5c3c713d6",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0039_l001_vendor.wav",
+      "audio_sha256": "3259241ea03b11201303b663a99b461e45556f6442c536a7ebc8e89c9c1b3969",
+      "sound": "DX_rm0502_frag0039_l001_vendor_en",
+      "speech_seconds": 5.215416666666667,
+      "scene_seconds": 6.665416666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I've taken a hundred convoys through here. With luck yours will get through too."
+    },
+    {
+      "id": "rm0502_frag0101",
+      "role": "vendor",
+      "pool": "equipment",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0101.thn",
+      "sha256": "74c352feee199ec188b0470bb3d8d49ff17b4019ca5de7740e9a122737f91e32",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0101_l001_vendor.wav",
+      "audio_sha256": "0c0c4433e7377a7be65b1050c7f049fd91ef50b7f37469f0b963c06a013f2dfc",
+      "sound": "DX_rm0502_frag0101_l001_vendor_en",
+      "speech_seconds": 3.945666666666667,
+      "scene_seconds": 5.395666666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I need better equipment. I might not survive the next fight."
+    },
+    {
+      "id": "rm0502_frag0102",
+      "role": "vendor",
+      "pool": "homesick",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0102.thn",
+      "sha256": "f9f3361350aa9fd19b31bad5735217ffa8e128a3357f531c301510acc6b7031b",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0102_l001_vendor.wav",
+      "audio_sha256": "f9eae8341f875ae7478845b03e963a889ccd62f3beb02190d6722fe9078fe89a",
+      "sound": "DX_rm0502_frag0102_l001_vendor_en",
+      "speech_seconds": 2.92625,
+      "scene_seconds": 4.37625,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "We're far from home. When are we heading back?"
+    },
+    {
+      "id": "rm0502_frag0103",
+      "role": "vendor",
+      "pool": "bonus",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0103.thn",
+      "sha256": "f1254e246165057b57c1414d3c5d6b57cc34061cdcc3fe7f537f58ae259572a1",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0103_l001_vendor.wav",
+      "audio_sha256": "8781ad333431bf57b753a0118b5f92dd8b487c98845fef1d258a099818e90cbf",
+      "sound": "DX_rm0502_frag0103_l001_vendor_en",
+      "speech_seconds": 3.368916666666667,
+      "scene_seconds": 4.8189166666666665,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I expect a bonus for this. Otherwise we should part ways."
+    },
+    {
+      "id": "rm0502_frag0104",
+      "role": "vendor",
+      "pool": "leaving",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0104.thn",
+      "sha256": "f47e4a8ac7783336b5a0be4e36e6064d9c1f082dcad4c9a43b8fa95e6073ebee",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0104_l001_vendor.wav",
+      "audio_sha256": "e43aafeae57fdcb9c81542293d08fcbab1c83c3b93122c1ff36632985e226926",
+      "sound": "DX_rm0502_frag0104_l001_vendor_en",
+      "speech_seconds": 2.9410833333333333,
+      "scene_seconds": 4.391083333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I'm leaving at the next base. My mind's made up."
+    },
+    {
+      "id": "rm0502_frag0105",
+      "role": "vendor",
+      "pool": "loyal",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0105.thn",
+      "sha256": "09cfcc1f975a6c311f19c9d7328534e73a78718254e709ffc691380543ca2bee",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0105_l001_vendor.wav",
+      "audio_sha256": "447339a5e56bc59335a2fe73e339c2a2b6119785fe44389c6428e6c629616b60",
+      "sound": "DX_rm0502_frag0105_l001_vendor_en",
+      "speech_seconds": 2.746375,
+      "scene_seconds": 4.196375,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "I'd follow this crew to the edge of Sirius."
+    },
+    {
+      "id": "rm0502_frag0106",
+      "role": "vendor",
+      "pool": "ready",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0106.thn",
+      "sha256": "267ca74fd9018f4b70f71e0c29db74e65f800855ee4b4afe8ad72508a2b513d4",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0106_l001_vendor.wav",
+      "audio_sha256": "513d182068a752d8af183814b5899573992765cd4352516453b0ea9dc2f80bd7",
+      "sound": "DX_rm0502_frag0106_l001_vendor_en",
+      "speech_seconds": 2.1361666666666665,
+      "scene_seconds": 3.5861666666666663,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "All good. Where are we going next?"
+    },
+    {
+      "id": "rm0502_frag0107",
+      "role": "vendor",
+      "pool": "unpaid",
+      "path": "SCRIPTS/RPG/rm0502/en/rm0502_frag0107.thn",
+      "sha256": "040f32c2e6f289abe90e46590f0bf5ba406bcec7eda70379503dbe83c9478009",
+      "audio": "AUDIO/MOD_ENG/RPG/rm0502/rm0502_frag0107_l001_vendor.wav",
+      "audio_sha256": "fc3550130366d0f15b26cdf914939405cd7c941df1d04ec09c4a8313d202c2d4",
+      "sound": "DX_rm0502_frag0107_l001_vendor_en",
+      "speech_seconds": 2.182916666666667,
+      "scene_seconds": 3.6329166666666666,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Payment failed. You still owe me."
+    }
+  ],
+  "gestures": [
+    {
+      "role": "vendor",
+      "step": 0,
+      "path": "SCRIPTS/RPG/rm0502/gestures/vendor_01.thn",
+      "duration": 14.4,
+      "sha256": "16fa1d29e456e5fe9df893d3bb843ba862f4c2d1e4ffdc10621d9bd6bdc318c3"
+    },
+    {
+      "role": "vendor",
+      "step": 1,
+      "path": "SCRIPTS/RPG/rm0502/gestures/vendor_02.thn",
+      "duration": 10.15,
+      "sha256": "e8e6dba12c6d62e9bc32ac82702511be99633b4389f99e6c6b33afab7c46d477"
+    },
+    {
+      "role": "vendor",
+      "step": 2,
+      "path": "SCRIPTS/RPG/rm0502/gestures/vendor_03.thn",
+      "duration": 10.15,
+      "sha256": "c473e37866281a637a6e6674932c2ed77a91ac970617f6db1e3a9d9d315b7a72"
+    },
+    {
+      "role": "vendor",
+      "step": 3,
+      "path": "SCRIPTS/RPG/rm0502/gestures/vendor_04.thn",
+      "duration": 14.4,
+      "sha256": "3a3394c7a567f64494d1707ed1edfe88478a7b7b461d6ed6e170fc6868f6752f"
+    },
+    {
+      "role": "vendor",
+      "step": 4,
+      "path": "SCRIPTS/RPG/rm0502/gestures/vendor_05.thn",
+      "duration": 10.15,
+      "sha256": "88c0c059668a8cc7efc861f80694461a37d8e682061cd5addc04ec509a8d25fa"
+    },
+    {
+      "role": "vendor",
+      "step": 5,
+      "path": "SCRIPTS/RPG/rm0502/gestures/vendor_06.thn",
+      "duration": 10.15,
+      "sha256": "3c1dd11fbc1f7dc9c6cc0bcaf00c0063404cfccc1b6710b064e8e59d726f408f"
+    },
+    {
+      "role": "vendor",
+      "step": 6,
+      "path": "SCRIPTS/RPG/rm0502/gestures/vendor_07.thn",
+      "duration": 10.4,
+      "sha256": "6a77b4044248ebf25e539ab056e61a95ce805e1c10dfb5a68320d2ad76920d22"
+    },
+    {
+      "role": "vendor",
+      "step": 7,
+      "path": "SCRIPTS/RPG/rm0502/gestures/vendor_08.thn",
+      "duration": 10.4,
+      "sha256": "d44bb5e0f2ed42d96223cd0fc94e3264d3fb48fb6cda03a19e8ca2fb5bf442d9"
+    }
+  ],
+  "gesture_sequence": "SEQUENCE_FEMALE_STAND_RHAND_ALT2"
+}

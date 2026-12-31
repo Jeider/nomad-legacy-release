@@ -1,0 +1,244 @@
+; Ship icon lookup by model filename, independent of the ship nickname.
+; Each line maps one .cmp or .3db model to an icon in the section's folder.
+; Restart the client after editing. Unlisted hulls use the goods item_icon.
+
+[Ships]
+; EQUIPMENT\MODELS\ICONS\SHIPS
+
+; Trade fleet. Both the parked and piloted ship use the original hull.
+ge_transport_player.cmp = ge_transport.3db
+ge_large_transport_player.cmp = ge_large_transport.3db
+train_locomotive.cmp = train_locomotive.3db
+train_cargo.cmp = train_cargo.3db
+train_cargo.3db = train_cargo.3db
+train_wagons.cmp = train_cargo.3db
+train_wagons_02.cmp = train_cargo.3db
+train_wagons_03.cmp = train_cargo.3db
+train_wagons_04.cmp = train_cargo.3db
+train_wagons_05.cmp = train_cargo.3db
+train_wagons_06.cmp = train_cargo.3db
+train_wagons_07.cmp = train_cargo.3db
+train_wagons_08.cmp = train_cargo.3db
+train_wagons_09.cmp = train_cargo.3db
+train_wagons_10.cmp = train_cargo.3db
+train_wagons_11.cmp = train_cargo.3db
+train_wagons_12.cmp = train_cargo.3db
+train_wagons_13.cmp = train_cargo.3db
+train_wagons_14.cmp = train_cargo.3db
+train_wagons_15.cmp = train_cargo.3db
+train_wagons_16.cmp = train_cargo.3db
+train_wagons_17.cmp = train_cargo.3db
+train_wagons_18.cmp = train_cargo.3db
+train_wagons_19.cmp = train_cargo.3db
+train_wagons_20.cmp = train_cargo.3db
+
+; Single-piece trains, transports and utility ships
+freight_trainx2.3db = ge_train.3db
+freight_trainx2.cmp = ge_train.3db
+freight_trainx3.3db = ge_large_train.3db
+freight_trainx3.cmp = ge_large_train.3db
+freight_trainx4.cmp = ge_large_train.3db
+train_consist.cmp = ge_large_train.3db
+transport_small.cmp = ge_transport.3db
+transport_large.cmp = ge_large_transport.3db
+transport_armored_beta1.cmp = ge_armored.3db
+transport_armored_nobay.3db = ge_armored_nobay.3db
+csv.cmp = csv.3db
+mining.cmp = ge_miner.3db
+heavy_lifter.cmp = ge_lifter.3db
+repair.cmp = ge_repair.3db
+luxury_liner.cmp = ge_liner.3db
+prison_liner.cmp = ge_prison.3db
+
+; Fighters and freighters with dedicated icons
+li_elite2.cmp = li_elite2.3db
+li_pir_elite2.cmp = li_elite2.3db
+li_nmd_elite2.cmp = li_elite2.3db
+li_pir_fighter.cmp = li_pir_fighter.3db
+li_pir_elite.cmp = li_pir_elite.3db
+li_pir_freighter.cmp = li_pir_freighter.3db
+rh_pir_fighter.cmp = rh_pir_fighter.3db
+rh_pir_elite.cmp = rh_pir_elite.3db
+rh_pir_freighter.cmp = rh_pir_freighter.3db
+bw_pir_fighter.cmp = bw_pir_fighter.3db
+bw_pir_elite.cmp = bw_pir_elite.3db
+bw_pir_vheavy_fighter.cmp = bw_pir_vheavy_fighter.3db
+bw_pir_freighter.cmp = bw_pir_freighter.3db
+bh_freighter.cmp = bh_freighter.3db
+bh_pir_freighter.cmp = bh_pir_freighter.3db
+
+; Liberty and Order
+li_cruiser.cmp = li_cruiser.3db
+li_pir_cruiser.cmp = li_cruiser.3db
+li_nmd_cruiser.cmp = li_cruiser.3db
+li_dreadnought.cmp = li_dreadnought.3db
+li_pir_dreadnought.cmp = li_dreadnought.3db
+li_nmd_dreadnought.cmp = li_dreadnought.3db
+or_osiris.cmp = or_osiris.3db
+or_pir_osiris.cmp = or_osiris.3db
+or_nmd_osiris.cmp = or_osiris.3db
+
+; Bretonia
+br_gunship.cmp = br_gunboat.3db
+br_pir_gunship.cmp = br_gunboat.3db
+br_nmd_gunship.cmp = br_gunboat.3db
+br_destroyer.cmp = br_destroyer.3db
+br_pir_destroyer.cmp = br_destroyer.3db
+br_nmd_destroyer.cmp = br_destroyer.3db
+br_battleship.cmp = br_battleship.3db
+br_pir_battleship.cmp = br_battleship.3db
+br_nmd_battleship.cmp = br_battleship.3db
+
+; Kusari
+ku_gunship.cmp = ku_gunboat.3db
+ku_pir_gunship.cmp = ku_gunboat.3db
+ku_nmd_gunship.cmp = ku_gunboat.3db
+ku_destroyer.cmp = ku_destroyer.3db
+ku_pir_destroyer.cmp = ku_destroyer.3db
+ku_nmd_destroyer.cmp = ku_destroyer.3db
+ku_battleship.cmp = ku_battleship.3db
+ku_pir_battleship.cmp = ku_battleship.3db
+ku_nmd_battleship.cmp = ku_battleship.3db
+
+; Rheinland
+rh_gunship.cmp = rh_gunboat.3db
+rh_pir_gunship.cmp = rh_gunboat.3db
+rh_nmd_gunship.cmp = rh_gunboat.3db
+rh_cruiser.cmp = rh_cruiser.3db
+rh_pir_cruiser.cmp = rh_cruiser.3db
+rh_nmd_cruiser.cmp = rh_cruiser.3db
+rh_battleship.cmp = rh_battleship.3db
+rh_pir_battleship.cmp = rh_battleship.3db
+rh_nmd_battleship.cmp = rh_battleship.3db
+
+; Nomads
+no_fighter.3db = no_fighter.3db
+no_elite.cmp = no_elite.3db
+no_gunship.3db = no_gunboat.3db
+no_battleship.3db = no_battleship.3db
+no2_fighter.3db = no2_fighter.3db
+no2_fighter_alt.3db = no2_fighter_alt.3db
+no2_elite.3db = no2_elite.3db
+no2_bomber.3db = no2_bomber.3db
+no2_gunship.3db = no2_gunship.3db
+no2_gunboat.3db = no2_gunboat.3db
+no2_cruiser.3db = no2_cruiser.3db
+no2_cruiser_alt.cmp = no2_cruiser.3db
+no2_bcruiser.3db = no2_bcruiser.3db
+no2_bcruiser_alt.cmp = no2_bcruiser_alt.3db
+no2_battleship.3db = no2_battleship.3db
+no2_battleship_alt.cmp = no2_battleship.3db
+no2_artillery.3db = no2_artillery.3db
+no2_artillery_alt.3db = no2_artillery_alt.3db
+no2_artillery_alt2.cmp = no2_artillery.3db
+no2_boss.cmp = no2_boss.3db
+no2_boss_static.cmp = no2_boss_static.3db
+
+[NN_Icons]
+; EQUIPMENT\MODELS\COMMODITIES\NN_ICONS
+
+; Liberty and Order
+li_fighter.cmp = li_fighter.3db
+li_nmd_fighter.cmp = li_fighter.3db
+li_elite.cmp = li_elite.3db
+li_nmd_elite.cmp = li_elite.3db
+li_freighter.cmp = li_freighter.3db
+li_nmd_freighter.cmp = li_freighter.3db
+or_elite.cmp = or_fighter.3db
+or_pir_elite.cmp = or_fighter.3db
+or_nmd_elite.cmp = or_fighter.3db
+
+; Rheinland
+rh_fighter.cmp = rh_fighter.3db
+rh_nmd_fighter.cmp = rh_fighter.3db
+rh_elite.cmp = rh_elite.3db
+rh_nmd_elite.cmp = rh_elite.3db
+rh_freighter.cmp = rh_freighter.3db
+rh_nmd_freighter.cmp = rh_freighter.3db
+
+; Bretonia
+br_fighter.cmp = br_fighter.3db
+br_pir_fighter.cmp = br_fighter.3db
+br_nmd_fighter.cmp = br_fighter.3db
+br_elite.cmp = br_elite.3db
+br_elite2.cmp = br_elite.3db
+br_pir_elite.cmp = br_elite.3db
+br_nmd_elite.cmp = br_elite.3db
+br_freighter.cmp = br_freighter.3db
+br_pir_freighter.cmp = br_freighter.3db
+br_nmd_freighter.cmp = br_freighter.3db
+
+; Kusari
+ku_fighter.cmp = ku_fighter.3db
+ku_pir_fighter.cmp = ku_fighter.3db
+ku_nmd_fighter.cmp = ku_fighter.3db
+ku_elite.cmp = ku_elite.3db
+ku_elite2.cmp = ku_elite.3db
+ku_pir_elite.cmp = ku_elite.3db
+ku_nmd_elite.cmp = ku_elite.3db
+ku_dragon.cmp = ku_elite.3db
+ku_freighter.cmp = ku_freighter.3db
+ku_pir_freighter.cmp = ku_freighter.3db
+ku_nmd_freighter.cmp = ku_freighter.3db
+
+; Border Worlds and bounty hunters
+bw_fighter.cmp = bw_fighter.3db
+bw_fighter_rtc.cmp = bw_fighter.3db
+bw_nmd_fighter.cmp = bw_fighter.3db
+bw_elite.cmp = bw_elite.3db
+bw_nmd_elite.cmp = bw_elite.3db
+bw_vheavy_fighter.cmp = bw_heavy.3db
+bw_nmd_vheavy_fighter.cmp = bw_heavy.3db
+bw_freighter.cmp = bw_freighter.3db
+bw_nmd_freighter.cmp = bw_freighter.3db
+bh_fighter.cmp = bh_fighter.3db
+bh_pir_fighter.cmp = bh_fighter.3db
+bh_nmd_fighter.cmp = bh_fighter.3db
+bh_elite.cmp = bh_elite.3db
+bh_pir_elite.cmp = bh_elite.3db
+bh_nmd_elite.cmp = bh_elite.3db
+bh_vheavy_fighter.cmp = bh_heavy.3db
+bh_pir_vheavy_fighter.cmp = bh_heavy.3db
+bh_nmd_vheavy_fighter.cmp = bh_heavy.3db
+
+; Civilian
+cv_starflier.cmp = cv_starflier.3db
+cv_pir_starflier.cmp = cv_starflier.3db
+cv_nmd_starflier.cmp = cv_starflier.3db
+cv_startracker.cmp = cv_startracker.3db
+cv_pir_startracker.cmp = cv_startracker.3db
+cv_nmd_startracker.cmp = cv_startracker.3db
+cv_starblazer.cmp = cv_starblazer.3db
+cv_pir_starblazer.cmp = cv_starblazer.3db
+cv_nmd_starblazer.cmp = cv_starblazer.3db
+cv_fighter.cmp = cv_fighter.3db
+cv_pir_fighter.cmp = cv_fighter.3db
+cv_nmd_fighter.cmp = cv_fighter.3db
+cv_elite.cmp = cv_elite.3db
+cv_pir_elite.cmp = cv_elite.3db
+cv_nmd_elite.cmp = cv_elite.3db
+civ_elite.cmp = cv_heavy.3db
+civ_pir_elite.cmp = cv_heavy.3db
+civ_nmd_elite.cmp = cv_heavy.3db
+cv_vheavy_fighter.cmp = cv_heavy.3db
+
+; Pirate and Corsair
+pi_fighter.cmp = pi_fighter.3db
+pi_pir_fighter.cmp = pi_fighter.3db
+pi_nmd_fighter.cmp = pi_fighter.3db
+pi_elite.cmp = pi_elite.3db
+pi_pir_elite.cmp = pi_elite.3db
+pi_nmd_elite.cmp = pi_elite.3db
+pir_elite.cmp = pi_heavy.3db
+pir_pir_elite.cmp = pi_heavy.3db
+pir_nmd_elite.cmp = pi_heavy.3db
+pi_vheavy_fighter.cmp = pi_heavy.3db
+co_fighter.cmp = co_fighter.3db
+co_pir_fighter.cmp = co_fighter.3db
+co_nmd_fighter.cmp = co_fighter.3db
+co_elite.cmp = co_elite.3db
+co_pir_elite.cmp = co_elite.3db
+co_nmd_elite.cmp = co_elite.3db
+co_freighter.cmp = co_freighter.3db
+co_pir_freighter.cmp = co_freighter.3db
+co_nmd_freighter.cmp = co_freighter.3db

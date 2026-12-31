@@ -1,0 +1,17 @@
+-- Complete authored gesture step; independent of speech fragments.
+duration=10.150000
+entities={
+{entity_name="Char_wingman_female",type=DEFORMABLE,template_name="",flags=LIT_DYNAMIC,lt_grp=0,srt_grp=0,userprops={Actor="wingman_female",category="Character"}}
+}
+events={
+{
+    0.15,
+    START_MOTION,
+    {"Char_wingman_female"},
+    {animation="Sc_FMBODY_STND_GEST_RHNDUP_EMPH_000LV_XA_02",
+     duration=10, time_scale=0.8, start_time=0, weight=1, heading=-1
+       , trans_time=0.5 
+     
+     }
+}
+}
